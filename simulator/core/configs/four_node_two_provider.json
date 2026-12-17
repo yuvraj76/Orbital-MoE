@@ -1,0 +1,99 @@
+{
+  "battery": {
+    "background_power_w": 1.0,
+    "capacity_wh": [
+      50.0,
+      50.0
+    ],
+    "crossing_time_tolerance_s": 1e-05,
+    "eclipse_fraction": 0.3,
+    "initial_soc": [
+      0.8,
+      0.8
+    ],
+    "operation_admission_guard_wh": 0.0001,
+    "orbit_period_s": 60.0,
+    "recheck_s": 0.25,
+    "reserve_fraction": 0.2,
+    "runtime_energy_tolerance_wh": 2e-06,
+    "rx_power_w": 2.0,
+    "solar_power_w": [
+      6.0,
+      6.0
+    ],
+    "tx_power_w": 4.0
+  },
+  "compute": {
+    "active_power_w": 20.0,
+    "heterogeneity": {
+      "enabled": true,
+      "high_multiplier": 1.2,
+      "low_multiplier": 0.8
+    },
+    "nominal_gflops": 80.0
+  },
+  "experiment": {
+    "arrival_horizon_s": 20.0,
+    "common_random_namespace": "small_oracle_physical_v1",
+    "deadline_s": 20.0,
+    "max_rate_rpm": 12.0,
+    "rates_rpm": [
+      1.0,
+      3.0
+    ],
+    "seeds": [
+      101
+    ]
+  },
+  "memory": {
+    "capacity_bytes": 1073741824,
+    "kv_bytes_per_context_token": 1024
+  },
+  "model": {
+    "common_weight_bytes": 1048576,
+    "expert_weight_bytes": 1048576,
+    "experts_per_layer": 2,
+    "layers": 2,
+    "top_k": 2
+  },
+  "name": "four-node-two-provider-two-layer-proof",
+  "profile": "small_oracle",
+  "providers": {
+    "control_delay_s": 0.0,
+    "control_energy_j": 0.0,
+    "controller_selection": "unweighted_hop_medoid",
+    "cooperation_scope": "physical_boundary_peers",
+    "count": 2,
+    "remote_information": "compact_service_quote"
+  },
+  "topology": {
+    "links": [
+      {
+        "bandwidth_mbps": 8.0,
+        "kind": "provider_0",
+        "u": 0,
+        "v": 1
+      },
+      {
+        "bandwidth_mbps": 4.0,
+        "kind": "cross_provider",
+        "u": 1,
+        "v": 2
+      },
+      {
+        "bandwidth_mbps": 8.0,
+        "kind": "provider_1",
+        "u": 2,
+        "v": 3
+      }
+    ],
+    "mode": "explicit",
+    "propagation_s": 0.05,
+    "provider_by_node": [
+      0,
+      0,
+      1,
+      1
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "Observed plotting versions on Linux x86-64. Use paper/requirements.txt to install Matplotlib.",
+  "python": "3.12.16",
+  "backend": "Agg",
+  "packages": {
+    "matplotlib": "3.10.8",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fonttools": "4.61.1",
+    "kiwisolver": "1.4.9",
+    "numpy": "2.3.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pyparsing": "3.3.2",
+    "python-dateutil": "4.0.0"
+  }
+}

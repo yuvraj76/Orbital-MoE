@@ -1,0 +1,596 @@
+[
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 0,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 1,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 2,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 3,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 4,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 5,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 6,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 7,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 8,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 9,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 10,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 11,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 12,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 13,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 14,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 15,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 16,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 17,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 18,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 19,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 20,
+    "provider": 0,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 21,
+    "provider": 0,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 22,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 23,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 24,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 25,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 26,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 27,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 28,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 29,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 30,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 31,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 32,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 33,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 34,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 35,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 36,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 37,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 38,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 39,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 40,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 41,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 42,
+    "provider": 1,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 43,
+    "provider": 1,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 44,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 45,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 46,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 47,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 48,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 49,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 50,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 51,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 52,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 53,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 54,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 55,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 56,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 57,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 58,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 59,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 60,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 61,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 62,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 12,
+    "memory_capacity_bytes": 8589934592,
+    "node": 63,
+    "provider": 2,
+    "static_headroom_bytes": 3264733184,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5325201408
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 64,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  },
+  {
+    "expert_replica_count": 11,
+    "memory_capacity_bytes": 8589934592,
+    "node": 65,
+    "provider": 2,
+    "static_headroom_bytes": 3440893952,
+    "static_memory_feasible": 1,
+    "static_model_bytes": 5149040640
+  }
+]

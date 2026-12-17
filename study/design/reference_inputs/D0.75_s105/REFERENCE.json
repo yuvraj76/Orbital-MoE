@@ -1,0 +1,40 @@
+{
+  "artifact_hashes": {
+    "arrivals.csv.gz": "53a2012b6f52921b65ee3e3d1dbae8288a0a2fd345d10ce6778a92f41098fc60",
+    "config.json": "ec99b620c932c98fac72ac1afc93e06596853c4fc7eae5165fbc9b9b4741b280",
+    "metadata.json": "70c27eee717457329157f93a90e5f6b10ef63c3481444f6ea65705ab8cc63598",
+    "resource_tables.json": "8c60fd43b380c88e2adef6f351ade06b0fa8e914caa737fac55c5544b5428909",
+    "static_memory.json": "574c7e50acf35026620fd9f244f21ef09503c06e210f76892a8747f5db36754a",
+    "trace_audit.json": "99b79c0afaa1e7ba4ed304faed2ec57bbc4cd11c6adf192c0bdb0fabf32ba74c"
+  },
+  "case": "D0.75",
+  "config_template": "../simulator/design/reference_inputs/D0.75_s101/config.json",
+  "expected_input_binding": {
+    "matched_input_sha256": "b6b9395be831a2377515906253171948f89f3561da32fac30e1afa699678100a",
+    "matched_inputs": {
+      "arrival_stream_digest": "aa653f3859f4eb593a359ddf8a8b31cd0ab51d01fd6a529d415e74841b220643",
+      "battery_resource_hash": "1ebac8ef2a814b44f44419b28e9457c92b6012ef433b72a6cfb13bf3f381070b",
+      "compute_resource_hash": "e70a36daae9d43c9bbbcac2c1e1c6f2cfaf8d20a00154f35c40cae2c3ac91b7b",
+      "controller_hash": "cbb6bdb0e75324f3614641d428804028b5eb6389befa08018351c3c3c2a58223",
+      "link_resource_hash": "e84ed3f4299b90b7a3f39164ba62309dd4f8cb4735d03693a39d463c3086bb5a",
+      "max_requests": null,
+      "physical_config_sha256": "f9d3a068be98b3bb5b1d5aa365fdd04f147dd24c816c5c465cfab52fd1f5f27e",
+      "physical_resource_hash": "6fd422ecab16e21aa6af2ec8482d73e514784a6e9e509dea0b24077de809bdf7",
+      "placement_hash": "303c692e427657f6e32f1bfdeadae1fddbf1771fc50108aa227d9d13f2795ec2",
+      "provider_membership_hash": "19ccb112f7cac9f3b0904a56211ed879bc19044db5a480ffadb925c2a5bdb751",
+      "rate_rpm": 2.0,
+      "request_count": 622,
+      "seed": 105,
+      "trace_sha256": "ce1909e812873ac3f0de87dae1c0bbf196add945b8fa298696123aa0a4c41513"
+    }
+  },
+  "expected_request_identity_sha256": "e8a6e65c3727e7a0a6fcb08197358515a89971fd846b64fe0ea836e0c32ec51d",
+  "input_id": "D0.75_s105",
+  "parent_plan_sha256": "b7a63853ff16c1df7a38412e7b04a3405ae854f47c95fb0bee6f786672fe8a42",
+  "parent_source_sha256": "44c3859367a798051aec46670cabf4e330defaf2b7cb6db9cd21ee1f8b04ddbb",
+  "production_simulation_executed": false,
+  "rate_rpm": 2.0,
+  "regenerated_existing_parent_input": false,
+  "schema": "orbital_moe_paper10_input_v1",
+  "seed": 105
+}

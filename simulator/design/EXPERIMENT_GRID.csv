@@ -1,0 +1,826 @@
+index,id,phase,purpose,case,seed,rate_rpm,arm,policy_label,quota_fraction,stage_overhead_s,input_id,config_file
+0,0000_A0.5_s101_local,core,six_policy_matched_comparison,A0.5,101,0.5,local,Local-only,,0.0,A0.5_s101,reference_inputs/A0.5_s101/config.json
+1,0001_A0.5_s101_lf,core,six_policy_matched_comparison,A0.5,101,0.5,lf,Local-first,,0.0,A0.5_s101,reference_inputs/A0.5_s101/config.json
+2,0002_A0.5_s101_eager,core,six_policy_matched_comparison,A0.5,101,0.5,eager,Eager,,0.0,A0.5_s101,reference_inputs/A0.5_s101/config.json
+3,0003_A0.5_s101_random,core,six_policy_matched_comparison,A0.5,101,0.5,random,Random,,0.0,A0.5_s101,reference_inputs/A0.5_s101/config.json
+4,0004_A0.5_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,A0.5,101,0.5,mpo_route_demand_4q,Protected MPO,0.01,0.0,A0.5_s101,reference_inputs/A0.5_s101/config.json
+5,0005_A0.5_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,A0.5,101,0.5,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A0.5_s101,reference_inputs/A0.5_s101/config.json
+6,0006_A0.5_s102_local,core,six_policy_matched_comparison,A0.5,102,0.5,local,Local-only,,0.0,A0.5_s102,reference_inputs/A0.5_s102/config.json
+7,0007_A0.5_s102_lf,core,six_policy_matched_comparison,A0.5,102,0.5,lf,Local-first,,0.0,A0.5_s102,reference_inputs/A0.5_s102/config.json
+8,0008_A0.5_s102_eager,core,six_policy_matched_comparison,A0.5,102,0.5,eager,Eager,,0.0,A0.5_s102,reference_inputs/A0.5_s102/config.json
+9,0009_A0.5_s102_random,core,six_policy_matched_comparison,A0.5,102,0.5,random,Random,,0.0,A0.5_s102,reference_inputs/A0.5_s102/config.json
+10,0010_A0.5_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,A0.5,102,0.5,mpo_route_demand_4q,Protected MPO,0.01,0.0,A0.5_s102,reference_inputs/A0.5_s102/config.json
+11,0011_A0.5_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,A0.5,102,0.5,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A0.5_s102,reference_inputs/A0.5_s102/config.json
+12,0012_A0.5_s103_local,core,six_policy_matched_comparison,A0.5,103,0.5,local,Local-only,,0.0,A0.5_s103,reference_inputs/A0.5_s103/config.json
+13,0013_A0.5_s103_lf,core,six_policy_matched_comparison,A0.5,103,0.5,lf,Local-first,,0.0,A0.5_s103,reference_inputs/A0.5_s103/config.json
+14,0014_A0.5_s103_eager,core,six_policy_matched_comparison,A0.5,103,0.5,eager,Eager,,0.0,A0.5_s103,reference_inputs/A0.5_s103/config.json
+15,0015_A0.5_s103_random,core,six_policy_matched_comparison,A0.5,103,0.5,random,Random,,0.0,A0.5_s103,reference_inputs/A0.5_s103/config.json
+16,0016_A0.5_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,A0.5,103,0.5,mpo_route_demand_4q,Protected MPO,0.01,0.0,A0.5_s103,reference_inputs/A0.5_s103/config.json
+17,0017_A0.5_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,A0.5,103,0.5,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A0.5_s103,reference_inputs/A0.5_s103/config.json
+18,0018_A1_s101_local,core,six_policy_matched_comparison,A1,101,1.0,local,Local-only,,0.0,A1_s101,reference_inputs/A1_s101/config.json
+19,0019_A1_s101_lf,core,six_policy_matched_comparison,A1,101,1.0,lf,Local-first,,0.0,A1_s101,reference_inputs/A1_s101/config.json
+20,0020_A1_s101_eager,core,six_policy_matched_comparison,A1,101,1.0,eager,Eager,,0.0,A1_s101,reference_inputs/A1_s101/config.json
+21,0021_A1_s101_random,core,six_policy_matched_comparison,A1,101,1.0,random,Random,,0.0,A1_s101,reference_inputs/A1_s101/config.json
+22,0022_A1_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,A1,101,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A1_s101,reference_inputs/A1_s101/config.json
+23,0023_A1_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,A1,101,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A1_s101,reference_inputs/A1_s101/config.json
+24,0024_A1_s102_local,core,six_policy_matched_comparison,A1,102,1.0,local,Local-only,,0.0,A1_s102,reference_inputs/A1_s102/config.json
+25,0025_A1_s102_lf,core,six_policy_matched_comparison,A1,102,1.0,lf,Local-first,,0.0,A1_s102,reference_inputs/A1_s102/config.json
+26,0026_A1_s102_eager,core,six_policy_matched_comparison,A1,102,1.0,eager,Eager,,0.0,A1_s102,reference_inputs/A1_s102/config.json
+27,0027_A1_s102_random,core,six_policy_matched_comparison,A1,102,1.0,random,Random,,0.0,A1_s102,reference_inputs/A1_s102/config.json
+28,0028_A1_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,A1,102,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A1_s102,reference_inputs/A1_s102/config.json
+29,0029_A1_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,A1,102,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A1_s102,reference_inputs/A1_s102/config.json
+30,0030_A1_s103_local,core,six_policy_matched_comparison,A1,103,1.0,local,Local-only,,0.0,A1_s103,reference_inputs/A1_s103/config.json
+31,0031_A1_s103_lf,core,six_policy_matched_comparison,A1,103,1.0,lf,Local-first,,0.0,A1_s103,reference_inputs/A1_s103/config.json
+32,0032_A1_s103_eager,core,six_policy_matched_comparison,A1,103,1.0,eager,Eager,,0.0,A1_s103,reference_inputs/A1_s103/config.json
+33,0033_A1_s103_random,core,six_policy_matched_comparison,A1,103,1.0,random,Random,,0.0,A1_s103,reference_inputs/A1_s103/config.json
+34,0034_A1_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,A1,103,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A1_s103,reference_inputs/A1_s103/config.json
+35,0035_A1_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,A1,103,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A1_s103,reference_inputs/A1_s103/config.json
+36,0036_A2_s101_local,core,six_policy_matched_comparison,A2,101,2.0,local,Local-only,,0.0,A2_s101,reference_inputs/A2_s101/config.json
+37,0037_A2_s101_lf,core,six_policy_matched_comparison,A2,101,2.0,lf,Local-first,,0.0,A2_s101,reference_inputs/A2_s101/config.json
+38,0038_A2_s101_eager,core,six_policy_matched_comparison,A2,101,2.0,eager,Eager,,0.0,A2_s101,reference_inputs/A2_s101/config.json
+39,0039_A2_s101_random,core,six_policy_matched_comparison,A2,101,2.0,random,Random,,0.0,A2_s101,reference_inputs/A2_s101/config.json
+40,0040_A2_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s101,reference_inputs/A2_s101/config.json
+41,0041_A2_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s101,reference_inputs/A2_s101/config.json
+42,0042_A2_s102_local,core,six_policy_matched_comparison,A2,102,2.0,local,Local-only,,0.0,A2_s102,reference_inputs/A2_s102/config.json
+43,0043_A2_s102_lf,core,six_policy_matched_comparison,A2,102,2.0,lf,Local-first,,0.0,A2_s102,reference_inputs/A2_s102/config.json
+44,0044_A2_s102_eager,core,six_policy_matched_comparison,A2,102,2.0,eager,Eager,,0.0,A2_s102,reference_inputs/A2_s102/config.json
+45,0045_A2_s102_random,core,six_policy_matched_comparison,A2,102,2.0,random,Random,,0.0,A2_s102,reference_inputs/A2_s102/config.json
+46,0046_A2_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s102,reference_inputs/A2_s102/config.json
+47,0047_A2_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s102,reference_inputs/A2_s102/config.json
+48,0048_A2_s103_local,core,six_policy_matched_comparison,A2,103,2.0,local,Local-only,,0.0,A2_s103,reference_inputs/A2_s103/config.json
+49,0049_A2_s103_lf,core,six_policy_matched_comparison,A2,103,2.0,lf,Local-first,,0.0,A2_s103,reference_inputs/A2_s103/config.json
+50,0050_A2_s103_eager,core,six_policy_matched_comparison,A2,103,2.0,eager,Eager,,0.0,A2_s103,reference_inputs/A2_s103/config.json
+51,0051_A2_s103_random,core,six_policy_matched_comparison,A2,103,2.0,random,Random,,0.0,A2_s103,reference_inputs/A2_s103/config.json
+52,0052_A2_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s103,reference_inputs/A2_s103/config.json
+53,0053_A2_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s103,reference_inputs/A2_s103/config.json
+54,0054_A2_s104_local,core,six_policy_matched_comparison,A2,104,2.0,local,Local-only,,0.0,A2_s104,reference_inputs/A2_s104/config.json
+55,0055_A2_s104_lf,core,six_policy_matched_comparison,A2,104,2.0,lf,Local-first,,0.0,A2_s104,reference_inputs/A2_s104/config.json
+56,0056_A2_s104_eager,core,six_policy_matched_comparison,A2,104,2.0,eager,Eager,,0.0,A2_s104,reference_inputs/A2_s104/config.json
+57,0057_A2_s104_random,core,six_policy_matched_comparison,A2,104,2.0,random,Random,,0.0,A2_s104,reference_inputs/A2_s104/config.json
+58,0058_A2_s104_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,104,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s104,reference_inputs/A2_s104/config.json
+59,0059_A2_s104_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,104,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s104,reference_inputs/A2_s104/config.json
+60,0060_A2_s105_local,core,six_policy_matched_comparison,A2,105,2.0,local,Local-only,,0.0,A2_s105,reference_inputs/A2_s105/config.json
+61,0061_A2_s105_lf,core,six_policy_matched_comparison,A2,105,2.0,lf,Local-first,,0.0,A2_s105,reference_inputs/A2_s105/config.json
+62,0062_A2_s105_eager,core,six_policy_matched_comparison,A2,105,2.0,eager,Eager,,0.0,A2_s105,reference_inputs/A2_s105/config.json
+63,0063_A2_s105_random,core,six_policy_matched_comparison,A2,105,2.0,random,Random,,0.0,A2_s105,reference_inputs/A2_s105/config.json
+64,0064_A2_s105_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,105,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s105,reference_inputs/A2_s105/config.json
+65,0065_A2_s105_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,105,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s105,reference_inputs/A2_s105/config.json
+66,0066_A2_s106_local,core,six_policy_matched_comparison,A2,106,2.0,local,Local-only,,0.0,A2_s106,reference_inputs/A2_s106/config.json
+67,0067_A2_s106_lf,core,six_policy_matched_comparison,A2,106,2.0,lf,Local-first,,0.0,A2_s106,reference_inputs/A2_s106/config.json
+68,0068_A2_s106_eager,core,six_policy_matched_comparison,A2,106,2.0,eager,Eager,,0.0,A2_s106,reference_inputs/A2_s106/config.json
+69,0069_A2_s106_random,core,six_policy_matched_comparison,A2,106,2.0,random,Random,,0.0,A2_s106,reference_inputs/A2_s106/config.json
+70,0070_A2_s106_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,106,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s106,reference_inputs/A2_s106/config.json
+71,0071_A2_s106_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,106,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s106,reference_inputs/A2_s106/config.json
+72,0072_A2_s107_local,core,six_policy_matched_comparison,A2,107,2.0,local,Local-only,,0.0,A2_s107,reference_inputs/A2_s107/config.json
+73,0073_A2_s107_lf,core,six_policy_matched_comparison,A2,107,2.0,lf,Local-first,,0.0,A2_s107,reference_inputs/A2_s107/config.json
+74,0074_A2_s107_eager,core,six_policy_matched_comparison,A2,107,2.0,eager,Eager,,0.0,A2_s107,reference_inputs/A2_s107/config.json
+75,0075_A2_s107_random,core,six_policy_matched_comparison,A2,107,2.0,random,Random,,0.0,A2_s107,reference_inputs/A2_s107/config.json
+76,0076_A2_s107_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,107,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s107,reference_inputs/A2_s107/config.json
+77,0077_A2_s107_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,107,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s107,reference_inputs/A2_s107/config.json
+78,0078_A2_s108_local,core,six_policy_matched_comparison,A2,108,2.0,local,Local-only,,0.0,A2_s108,reference_inputs/A2_s108/config.json
+79,0079_A2_s108_lf,core,six_policy_matched_comparison,A2,108,2.0,lf,Local-first,,0.0,A2_s108,reference_inputs/A2_s108/config.json
+80,0080_A2_s108_eager,core,six_policy_matched_comparison,A2,108,2.0,eager,Eager,,0.0,A2_s108,reference_inputs/A2_s108/config.json
+81,0081_A2_s108_random,core,six_policy_matched_comparison,A2,108,2.0,random,Random,,0.0,A2_s108,reference_inputs/A2_s108/config.json
+82,0082_A2_s108_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,108,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s108,reference_inputs/A2_s108/config.json
+83,0083_A2_s108_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,108,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s108,reference_inputs/A2_s108/config.json
+84,0084_A2_s109_local,core,six_policy_matched_comparison,A2,109,2.0,local,Local-only,,0.0,A2_s109,reference_inputs/A2_s109/config.json
+85,0085_A2_s109_lf,core,six_policy_matched_comparison,A2,109,2.0,lf,Local-first,,0.0,A2_s109,reference_inputs/A2_s109/config.json
+86,0086_A2_s109_eager,core,six_policy_matched_comparison,A2,109,2.0,eager,Eager,,0.0,A2_s109,reference_inputs/A2_s109/config.json
+87,0087_A2_s109_random,core,six_policy_matched_comparison,A2,109,2.0,random,Random,,0.0,A2_s109,reference_inputs/A2_s109/config.json
+88,0088_A2_s109_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,109,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s109,reference_inputs/A2_s109/config.json
+89,0089_A2_s109_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,109,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s109,reference_inputs/A2_s109/config.json
+90,0090_A2_s110_local,core,six_policy_matched_comparison,A2,110,2.0,local,Local-only,,0.0,A2_s110,reference_inputs/A2_s110/config.json
+91,0091_A2_s110_lf,core,six_policy_matched_comparison,A2,110,2.0,lf,Local-first,,0.0,A2_s110,reference_inputs/A2_s110/config.json
+92,0092_A2_s110_eager,core,six_policy_matched_comparison,A2,110,2.0,eager,Eager,,0.0,A2_s110,reference_inputs/A2_s110/config.json
+93,0093_A2_s110_random,core,six_policy_matched_comparison,A2,110,2.0,random,Random,,0.0,A2_s110,reference_inputs/A2_s110/config.json
+94,0094_A2_s110_mpo_route_demand_4q,core,six_policy_matched_comparison,A2,110,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A2_s110,reference_inputs/A2_s110/config.json
+95,0095_A2_s110_mpo_no_protection_wait,core,six_policy_matched_comparison,A2,110,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A2_s110,reference_inputs/A2_s110/config.json
+96,0096_A3_s101_local,core,six_policy_matched_comparison,A3,101,3.0,local,Local-only,,0.0,A3_s101,reference_inputs/A3_s101/config.json
+97,0097_A3_s101_lf,core,six_policy_matched_comparison,A3,101,3.0,lf,Local-first,,0.0,A3_s101,reference_inputs/A3_s101/config.json
+98,0098_A3_s101_eager,core,six_policy_matched_comparison,A3,101,3.0,eager,Eager,,0.0,A3_s101,reference_inputs/A3_s101/config.json
+99,0099_A3_s101_random,core,six_policy_matched_comparison,A3,101,3.0,random,Random,,0.0,A3_s101,reference_inputs/A3_s101/config.json
+100,0100_A3_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,A3,101,3.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A3_s101,reference_inputs/A3_s101/config.json
+101,0101_A3_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,A3,101,3.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A3_s101,reference_inputs/A3_s101/config.json
+102,0102_A3_s102_local,core,six_policy_matched_comparison,A3,102,3.0,local,Local-only,,0.0,A3_s102,reference_inputs/A3_s102/config.json
+103,0103_A3_s102_lf,core,six_policy_matched_comparison,A3,102,3.0,lf,Local-first,,0.0,A3_s102,reference_inputs/A3_s102/config.json
+104,0104_A3_s102_eager,core,six_policy_matched_comparison,A3,102,3.0,eager,Eager,,0.0,A3_s102,reference_inputs/A3_s102/config.json
+105,0105_A3_s102_random,core,six_policy_matched_comparison,A3,102,3.0,random,Random,,0.0,A3_s102,reference_inputs/A3_s102/config.json
+106,0106_A3_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,A3,102,3.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A3_s102,reference_inputs/A3_s102/config.json
+107,0107_A3_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,A3,102,3.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A3_s102,reference_inputs/A3_s102/config.json
+108,0108_A3_s103_local,core,six_policy_matched_comparison,A3,103,3.0,local,Local-only,,0.0,A3_s103,reference_inputs/A3_s103/config.json
+109,0109_A3_s103_lf,core,six_policy_matched_comparison,A3,103,3.0,lf,Local-first,,0.0,A3_s103,reference_inputs/A3_s103/config.json
+110,0110_A3_s103_eager,core,six_policy_matched_comparison,A3,103,3.0,eager,Eager,,0.0,A3_s103,reference_inputs/A3_s103/config.json
+111,0111_A3_s103_random,core,six_policy_matched_comparison,A3,103,3.0,random,Random,,0.0,A3_s103,reference_inputs/A3_s103/config.json
+112,0112_A3_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,A3,103,3.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A3_s103,reference_inputs/A3_s103/config.json
+113,0113_A3_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,A3,103,3.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A3_s103,reference_inputs/A3_s103/config.json
+114,0114_A4_s101_local,core,six_policy_matched_comparison,A4,101,4.0,local,Local-only,,0.0,A4_s101,reference_inputs/A4_s101/config.json
+115,0115_A4_s101_lf,core,six_policy_matched_comparison,A4,101,4.0,lf,Local-first,,0.0,A4_s101,reference_inputs/A4_s101/config.json
+116,0116_A4_s101_eager,core,six_policy_matched_comparison,A4,101,4.0,eager,Eager,,0.0,A4_s101,reference_inputs/A4_s101/config.json
+117,0117_A4_s101_random,core,six_policy_matched_comparison,A4,101,4.0,random,Random,,0.0,A4_s101,reference_inputs/A4_s101/config.json
+118,0118_A4_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,A4,101,4.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A4_s101,reference_inputs/A4_s101/config.json
+119,0119_A4_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,A4,101,4.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A4_s101,reference_inputs/A4_s101/config.json
+120,0120_A4_s102_local,core,six_policy_matched_comparison,A4,102,4.0,local,Local-only,,0.0,A4_s102,reference_inputs/A4_s102/config.json
+121,0121_A4_s102_lf,core,six_policy_matched_comparison,A4,102,4.0,lf,Local-first,,0.0,A4_s102,reference_inputs/A4_s102/config.json
+122,0122_A4_s102_eager,core,six_policy_matched_comparison,A4,102,4.0,eager,Eager,,0.0,A4_s102,reference_inputs/A4_s102/config.json
+123,0123_A4_s102_random,core,six_policy_matched_comparison,A4,102,4.0,random,Random,,0.0,A4_s102,reference_inputs/A4_s102/config.json
+124,0124_A4_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,A4,102,4.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A4_s102,reference_inputs/A4_s102/config.json
+125,0125_A4_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,A4,102,4.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A4_s102,reference_inputs/A4_s102/config.json
+126,0126_A4_s103_local,core,six_policy_matched_comparison,A4,103,4.0,local,Local-only,,0.0,A4_s103,reference_inputs/A4_s103/config.json
+127,0127_A4_s103_lf,core,six_policy_matched_comparison,A4,103,4.0,lf,Local-first,,0.0,A4_s103,reference_inputs/A4_s103/config.json
+128,0128_A4_s103_eager,core,six_policy_matched_comparison,A4,103,4.0,eager,Eager,,0.0,A4_s103,reference_inputs/A4_s103/config.json
+129,0129_A4_s103_random,core,six_policy_matched_comparison,A4,103,4.0,random,Random,,0.0,A4_s103,reference_inputs/A4_s103/config.json
+130,0130_A4_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,A4,103,4.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A4_s103,reference_inputs/A4_s103/config.json
+131,0131_A4_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,A4,103,4.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A4_s103,reference_inputs/A4_s103/config.json
+132,0132_A6_s101_local,core,six_policy_matched_comparison,A6,101,6.0,local,Local-only,,0.0,A6_s101,reference_inputs/A6_s101/config.json
+133,0133_A6_s101_lf,core,six_policy_matched_comparison,A6,101,6.0,lf,Local-first,,0.0,A6_s101,reference_inputs/A6_s101/config.json
+134,0134_A6_s101_eager,core,six_policy_matched_comparison,A6,101,6.0,eager,Eager,,0.0,A6_s101,reference_inputs/A6_s101/config.json
+135,0135_A6_s101_random,core,six_policy_matched_comparison,A6,101,6.0,random,Random,,0.0,A6_s101,reference_inputs/A6_s101/config.json
+136,0136_A6_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,101,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s101,reference_inputs/A6_s101/config.json
+137,0137_A6_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,101,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s101,reference_inputs/A6_s101/config.json
+138,0138_A6_s102_local,core,six_policy_matched_comparison,A6,102,6.0,local,Local-only,,0.0,A6_s102,reference_inputs/A6_s102/config.json
+139,0139_A6_s102_lf,core,six_policy_matched_comparison,A6,102,6.0,lf,Local-first,,0.0,A6_s102,reference_inputs/A6_s102/config.json
+140,0140_A6_s102_eager,core,six_policy_matched_comparison,A6,102,6.0,eager,Eager,,0.0,A6_s102,reference_inputs/A6_s102/config.json
+141,0141_A6_s102_random,core,six_policy_matched_comparison,A6,102,6.0,random,Random,,0.0,A6_s102,reference_inputs/A6_s102/config.json
+142,0142_A6_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,102,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s102,reference_inputs/A6_s102/config.json
+143,0143_A6_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,102,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s102,reference_inputs/A6_s102/config.json
+144,0144_A6_s103_local,core,six_policy_matched_comparison,A6,103,6.0,local,Local-only,,0.0,A6_s103,reference_inputs/A6_s103/config.json
+145,0145_A6_s103_lf,core,six_policy_matched_comparison,A6,103,6.0,lf,Local-first,,0.0,A6_s103,reference_inputs/A6_s103/config.json
+146,0146_A6_s103_eager,core,six_policy_matched_comparison,A6,103,6.0,eager,Eager,,0.0,A6_s103,reference_inputs/A6_s103/config.json
+147,0147_A6_s103_random,core,six_policy_matched_comparison,A6,103,6.0,random,Random,,0.0,A6_s103,reference_inputs/A6_s103/config.json
+148,0148_A6_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,103,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s103,reference_inputs/A6_s103/config.json
+149,0149_A6_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,103,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s103,reference_inputs/A6_s103/config.json
+150,0150_A6_s104_local,core,six_policy_matched_comparison,A6,104,6.0,local,Local-only,,0.0,A6_s104,reference_inputs/A6_s104/config.json
+151,0151_A6_s104_lf,core,six_policy_matched_comparison,A6,104,6.0,lf,Local-first,,0.0,A6_s104,reference_inputs/A6_s104/config.json
+152,0152_A6_s104_eager,core,six_policy_matched_comparison,A6,104,6.0,eager,Eager,,0.0,A6_s104,reference_inputs/A6_s104/config.json
+153,0153_A6_s104_random,core,six_policy_matched_comparison,A6,104,6.0,random,Random,,0.0,A6_s104,reference_inputs/A6_s104/config.json
+154,0154_A6_s104_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,104,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s104,reference_inputs/A6_s104/config.json
+155,0155_A6_s104_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,104,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s104,reference_inputs/A6_s104/config.json
+156,0156_A6_s105_local,core,six_policy_matched_comparison,A6,105,6.0,local,Local-only,,0.0,A6_s105,reference_inputs/A6_s105/config.json
+157,0157_A6_s105_lf,core,six_policy_matched_comparison,A6,105,6.0,lf,Local-first,,0.0,A6_s105,reference_inputs/A6_s105/config.json
+158,0158_A6_s105_eager,core,six_policy_matched_comparison,A6,105,6.0,eager,Eager,,0.0,A6_s105,reference_inputs/A6_s105/config.json
+159,0159_A6_s105_random,core,six_policy_matched_comparison,A6,105,6.0,random,Random,,0.0,A6_s105,reference_inputs/A6_s105/config.json
+160,0160_A6_s105_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,105,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s105,reference_inputs/A6_s105/config.json
+161,0161_A6_s105_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,105,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s105,reference_inputs/A6_s105/config.json
+162,0162_A6_s106_local,core,six_policy_matched_comparison,A6,106,6.0,local,Local-only,,0.0,A6_s106,reference_inputs/A6_s106/config.json
+163,0163_A6_s106_lf,core,six_policy_matched_comparison,A6,106,6.0,lf,Local-first,,0.0,A6_s106,reference_inputs/A6_s106/config.json
+164,0164_A6_s106_eager,core,six_policy_matched_comparison,A6,106,6.0,eager,Eager,,0.0,A6_s106,reference_inputs/A6_s106/config.json
+165,0165_A6_s106_random,core,six_policy_matched_comparison,A6,106,6.0,random,Random,,0.0,A6_s106,reference_inputs/A6_s106/config.json
+166,0166_A6_s106_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,106,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s106,reference_inputs/A6_s106/config.json
+167,0167_A6_s106_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,106,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s106,reference_inputs/A6_s106/config.json
+168,0168_A6_s107_local,core,six_policy_matched_comparison,A6,107,6.0,local,Local-only,,0.0,A6_s107,reference_inputs/A6_s107/config.json
+169,0169_A6_s107_lf,core,six_policy_matched_comparison,A6,107,6.0,lf,Local-first,,0.0,A6_s107,reference_inputs/A6_s107/config.json
+170,0170_A6_s107_eager,core,six_policy_matched_comparison,A6,107,6.0,eager,Eager,,0.0,A6_s107,reference_inputs/A6_s107/config.json
+171,0171_A6_s107_random,core,six_policy_matched_comparison,A6,107,6.0,random,Random,,0.0,A6_s107,reference_inputs/A6_s107/config.json
+172,0172_A6_s107_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,107,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s107,reference_inputs/A6_s107/config.json
+173,0173_A6_s107_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,107,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s107,reference_inputs/A6_s107/config.json
+174,0174_A6_s108_local,core,six_policy_matched_comparison,A6,108,6.0,local,Local-only,,0.0,A6_s108,reference_inputs/A6_s108/config.json
+175,0175_A6_s108_lf,core,six_policy_matched_comparison,A6,108,6.0,lf,Local-first,,0.0,A6_s108,reference_inputs/A6_s108/config.json
+176,0176_A6_s108_eager,core,six_policy_matched_comparison,A6,108,6.0,eager,Eager,,0.0,A6_s108,reference_inputs/A6_s108/config.json
+177,0177_A6_s108_random,core,six_policy_matched_comparison,A6,108,6.0,random,Random,,0.0,A6_s108,reference_inputs/A6_s108/config.json
+178,0178_A6_s108_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,108,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s108,reference_inputs/A6_s108/config.json
+179,0179_A6_s108_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,108,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s108,reference_inputs/A6_s108/config.json
+180,0180_A6_s109_local,core,six_policy_matched_comparison,A6,109,6.0,local,Local-only,,0.0,A6_s109,reference_inputs/A6_s109/config.json
+181,0181_A6_s109_lf,core,six_policy_matched_comparison,A6,109,6.0,lf,Local-first,,0.0,A6_s109,reference_inputs/A6_s109/config.json
+182,0182_A6_s109_eager,core,six_policy_matched_comparison,A6,109,6.0,eager,Eager,,0.0,A6_s109,reference_inputs/A6_s109/config.json
+183,0183_A6_s109_random,core,six_policy_matched_comparison,A6,109,6.0,random,Random,,0.0,A6_s109,reference_inputs/A6_s109/config.json
+184,0184_A6_s109_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,109,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s109,reference_inputs/A6_s109/config.json
+185,0185_A6_s109_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,109,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s109,reference_inputs/A6_s109/config.json
+186,0186_A6_s110_local,core,six_policy_matched_comparison,A6,110,6.0,local,Local-only,,0.0,A6_s110,reference_inputs/A6_s110/config.json
+187,0187_A6_s110_lf,core,six_policy_matched_comparison,A6,110,6.0,lf,Local-first,,0.0,A6_s110,reference_inputs/A6_s110/config.json
+188,0188_A6_s110_eager,core,six_policy_matched_comparison,A6,110,6.0,eager,Eager,,0.0,A6_s110,reference_inputs/A6_s110/config.json
+189,0189_A6_s110_random,core,six_policy_matched_comparison,A6,110,6.0,random,Random,,0.0,A6_s110,reference_inputs/A6_s110/config.json
+190,0190_A6_s110_mpo_route_demand_4q,core,six_policy_matched_comparison,A6,110,6.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,A6_s110,reference_inputs/A6_s110/config.json
+191,0191_A6_s110_mpo_no_protection_wait,core,six_policy_matched_comparison,A6,110,6.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,A6_s110,reference_inputs/A6_s110/config.json
+192,0192_B33_s101_local,core,six_policy_matched_comparison,B33,101,2.0,local,Local-only,,0.0,B33_s101,reference_inputs/B33_s101/config.json
+193,0193_B33_s101_lf,core,six_policy_matched_comparison,B33,101,2.0,lf,Local-first,,0.0,B33_s101,reference_inputs/B33_s101/config.json
+194,0194_B33_s101_eager,core,six_policy_matched_comparison,B33,101,2.0,eager,Eager,,0.0,B33_s101,reference_inputs/B33_s101/config.json
+195,0195_B33_s101_random,core,six_policy_matched_comparison,B33,101,2.0,random,Random,,0.0,B33_s101,reference_inputs/B33_s101/config.json
+196,0196_B33_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,B33,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B33_s101,reference_inputs/B33_s101/config.json
+197,0197_B33_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,B33,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B33_s101,reference_inputs/B33_s101/config.json
+198,0198_B33_s102_local,core,six_policy_matched_comparison,B33,102,2.0,local,Local-only,,0.0,B33_s102,reference_inputs/B33_s102/config.json
+199,0199_B33_s102_lf,core,six_policy_matched_comparison,B33,102,2.0,lf,Local-first,,0.0,B33_s102,reference_inputs/B33_s102/config.json
+200,0200_B33_s102_eager,core,six_policy_matched_comparison,B33,102,2.0,eager,Eager,,0.0,B33_s102,reference_inputs/B33_s102/config.json
+201,0201_B33_s102_random,core,six_policy_matched_comparison,B33,102,2.0,random,Random,,0.0,B33_s102,reference_inputs/B33_s102/config.json
+202,0202_B33_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,B33,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B33_s102,reference_inputs/B33_s102/config.json
+203,0203_B33_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,B33,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B33_s102,reference_inputs/B33_s102/config.json
+204,0204_B33_s103_local,core,six_policy_matched_comparison,B33,103,2.0,local,Local-only,,0.0,B33_s103,reference_inputs/B33_s103/config.json
+205,0205_B33_s103_lf,core,six_policy_matched_comparison,B33,103,2.0,lf,Local-first,,0.0,B33_s103,reference_inputs/B33_s103/config.json
+206,0206_B33_s103_eager,core,six_policy_matched_comparison,B33,103,2.0,eager,Eager,,0.0,B33_s103,reference_inputs/B33_s103/config.json
+207,0207_B33_s103_random,core,six_policy_matched_comparison,B33,103,2.0,random,Random,,0.0,B33_s103,reference_inputs/B33_s103/config.json
+208,0208_B33_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,B33,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B33_s103,reference_inputs/B33_s103/config.json
+209,0209_B33_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,B33,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B33_s103,reference_inputs/B33_s103/config.json
+210,0210_B45_s101_local,core,six_policy_matched_comparison,B45,101,2.0,local,Local-only,,0.0,B45_s101,reference_inputs/B45_s101/config.json
+211,0211_B45_s101_lf,core,six_policy_matched_comparison,B45,101,2.0,lf,Local-first,,0.0,B45_s101,reference_inputs/B45_s101/config.json
+212,0212_B45_s101_eager,core,six_policy_matched_comparison,B45,101,2.0,eager,Eager,,0.0,B45_s101,reference_inputs/B45_s101/config.json
+213,0213_B45_s101_random,core,six_policy_matched_comparison,B45,101,2.0,random,Random,,0.0,B45_s101,reference_inputs/B45_s101/config.json
+214,0214_B45_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,B45,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B45_s101,reference_inputs/B45_s101/config.json
+215,0215_B45_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,B45,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B45_s101,reference_inputs/B45_s101/config.json
+216,0216_B45_s102_local,core,six_policy_matched_comparison,B45,102,2.0,local,Local-only,,0.0,B45_s102,reference_inputs/B45_s102/config.json
+217,0217_B45_s102_lf,core,six_policy_matched_comparison,B45,102,2.0,lf,Local-first,,0.0,B45_s102,reference_inputs/B45_s102/config.json
+218,0218_B45_s102_eager,core,six_policy_matched_comparison,B45,102,2.0,eager,Eager,,0.0,B45_s102,reference_inputs/B45_s102/config.json
+219,0219_B45_s102_random,core,six_policy_matched_comparison,B45,102,2.0,random,Random,,0.0,B45_s102,reference_inputs/B45_s102/config.json
+220,0220_B45_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,B45,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B45_s102,reference_inputs/B45_s102/config.json
+221,0221_B45_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,B45,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B45_s102,reference_inputs/B45_s102/config.json
+222,0222_B45_s103_local,core,six_policy_matched_comparison,B45,103,2.0,local,Local-only,,0.0,B45_s103,reference_inputs/B45_s103/config.json
+223,0223_B45_s103_lf,core,six_policy_matched_comparison,B45,103,2.0,lf,Local-first,,0.0,B45_s103,reference_inputs/B45_s103/config.json
+224,0224_B45_s103_eager,core,six_policy_matched_comparison,B45,103,2.0,eager,Eager,,0.0,B45_s103,reference_inputs/B45_s103/config.json
+225,0225_B45_s103_random,core,six_policy_matched_comparison,B45,103,2.0,random,Random,,0.0,B45_s103,reference_inputs/B45_s103/config.json
+226,0226_B45_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,B45,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B45_s103,reference_inputs/B45_s103/config.json
+227,0227_B45_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,B45,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B45_s103,reference_inputs/B45_s103/config.json
+228,0228_B60_s101_local,core,six_policy_matched_comparison,B60,101,2.0,local,Local-only,,0.0,B60_s101,reference_inputs/B60_s101/config.json
+229,0229_B60_s101_lf,core,six_policy_matched_comparison,B60,101,2.0,lf,Local-first,,0.0,B60_s101,reference_inputs/B60_s101/config.json
+230,0230_B60_s101_eager,core,six_policy_matched_comparison,B60,101,2.0,eager,Eager,,0.0,B60_s101,reference_inputs/B60_s101/config.json
+231,0231_B60_s101_random,core,six_policy_matched_comparison,B60,101,2.0,random,Random,,0.0,B60_s101,reference_inputs/B60_s101/config.json
+232,0232_B60_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,B60,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B60_s101,reference_inputs/B60_s101/config.json
+233,0233_B60_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,B60,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B60_s101,reference_inputs/B60_s101/config.json
+234,0234_B60_s102_local,core,six_policy_matched_comparison,B60,102,2.0,local,Local-only,,0.0,B60_s102,reference_inputs/B60_s102/config.json
+235,0235_B60_s102_lf,core,six_policy_matched_comparison,B60,102,2.0,lf,Local-first,,0.0,B60_s102,reference_inputs/B60_s102/config.json
+236,0236_B60_s102_eager,core,six_policy_matched_comparison,B60,102,2.0,eager,Eager,,0.0,B60_s102,reference_inputs/B60_s102/config.json
+237,0237_B60_s102_random,core,six_policy_matched_comparison,B60,102,2.0,random,Random,,0.0,B60_s102,reference_inputs/B60_s102/config.json
+238,0238_B60_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,B60,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B60_s102,reference_inputs/B60_s102/config.json
+239,0239_B60_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,B60,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B60_s102,reference_inputs/B60_s102/config.json
+240,0240_B60_s103_local,core,six_policy_matched_comparison,B60,103,2.0,local,Local-only,,0.0,B60_s103,reference_inputs/B60_s103/config.json
+241,0241_B60_s103_lf,core,six_policy_matched_comparison,B60,103,2.0,lf,Local-first,,0.0,B60_s103,reference_inputs/B60_s103/config.json
+242,0242_B60_s103_eager,core,six_policy_matched_comparison,B60,103,2.0,eager,Eager,,0.0,B60_s103,reference_inputs/B60_s103/config.json
+243,0243_B60_s103_random,core,six_policy_matched_comparison,B60,103,2.0,random,Random,,0.0,B60_s103,reference_inputs/B60_s103/config.json
+244,0244_B60_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,B60,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B60_s103,reference_inputs/B60_s103/config.json
+245,0245_B60_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,B60,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B60_s103,reference_inputs/B60_s103/config.json
+246,0246_B75_s101_local,core,six_policy_matched_comparison,B75,101,2.0,local,Local-only,,0.0,B75_s101,reference_inputs/B75_s101/config.json
+247,0247_B75_s101_lf,core,six_policy_matched_comparison,B75,101,2.0,lf,Local-first,,0.0,B75_s101,reference_inputs/B75_s101/config.json
+248,0248_B75_s101_eager,core,six_policy_matched_comparison,B75,101,2.0,eager,Eager,,0.0,B75_s101,reference_inputs/B75_s101/config.json
+249,0249_B75_s101_random,core,six_policy_matched_comparison,B75,101,2.0,random,Random,,0.0,B75_s101,reference_inputs/B75_s101/config.json
+250,0250_B75_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,B75,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B75_s101,reference_inputs/B75_s101/config.json
+251,0251_B75_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,B75,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B75_s101,reference_inputs/B75_s101/config.json
+252,0252_B75_s102_local,core,six_policy_matched_comparison,B75,102,2.0,local,Local-only,,0.0,B75_s102,reference_inputs/B75_s102/config.json
+253,0253_B75_s102_lf,core,six_policy_matched_comparison,B75,102,2.0,lf,Local-first,,0.0,B75_s102,reference_inputs/B75_s102/config.json
+254,0254_B75_s102_eager,core,six_policy_matched_comparison,B75,102,2.0,eager,Eager,,0.0,B75_s102,reference_inputs/B75_s102/config.json
+255,0255_B75_s102_random,core,six_policy_matched_comparison,B75,102,2.0,random,Random,,0.0,B75_s102,reference_inputs/B75_s102/config.json
+256,0256_B75_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,B75,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B75_s102,reference_inputs/B75_s102/config.json
+257,0257_B75_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,B75,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B75_s102,reference_inputs/B75_s102/config.json
+258,0258_B75_s103_local,core,six_policy_matched_comparison,B75,103,2.0,local,Local-only,,0.0,B75_s103,reference_inputs/B75_s103/config.json
+259,0259_B75_s103_lf,core,six_policy_matched_comparison,B75,103,2.0,lf,Local-first,,0.0,B75_s103,reference_inputs/B75_s103/config.json
+260,0260_B75_s103_eager,core,six_policy_matched_comparison,B75,103,2.0,eager,Eager,,0.0,B75_s103,reference_inputs/B75_s103/config.json
+261,0261_B75_s103_random,core,six_policy_matched_comparison,B75,103,2.0,random,Random,,0.0,B75_s103,reference_inputs/B75_s103/config.json
+262,0262_B75_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,B75,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B75_s103,reference_inputs/B75_s103/config.json
+263,0263_B75_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,B75,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B75_s103,reference_inputs/B75_s103/config.json
+264,0264_B90_s101_local,core,six_policy_matched_comparison,B90,101,2.0,local,Local-only,,0.0,B90_s101,reference_inputs/B90_s101/config.json
+265,0265_B90_s101_lf,core,six_policy_matched_comparison,B90,101,2.0,lf,Local-first,,0.0,B90_s101,reference_inputs/B90_s101/config.json
+266,0266_B90_s101_eager,core,six_policy_matched_comparison,B90,101,2.0,eager,Eager,,0.0,B90_s101,reference_inputs/B90_s101/config.json
+267,0267_B90_s101_random,core,six_policy_matched_comparison,B90,101,2.0,random,Random,,0.0,B90_s101,reference_inputs/B90_s101/config.json
+268,0268_B90_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s101,reference_inputs/B90_s101/config.json
+269,0269_B90_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s101,reference_inputs/B90_s101/config.json
+270,0270_B90_s102_local,core,six_policy_matched_comparison,B90,102,2.0,local,Local-only,,0.0,B90_s102,reference_inputs/B90_s102/config.json
+271,0271_B90_s102_lf,core,six_policy_matched_comparison,B90,102,2.0,lf,Local-first,,0.0,B90_s102,reference_inputs/B90_s102/config.json
+272,0272_B90_s102_eager,core,six_policy_matched_comparison,B90,102,2.0,eager,Eager,,0.0,B90_s102,reference_inputs/B90_s102/config.json
+273,0273_B90_s102_random,core,six_policy_matched_comparison,B90,102,2.0,random,Random,,0.0,B90_s102,reference_inputs/B90_s102/config.json
+274,0274_B90_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s102,reference_inputs/B90_s102/config.json
+275,0275_B90_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s102,reference_inputs/B90_s102/config.json
+276,0276_B90_s103_local,core,six_policy_matched_comparison,B90,103,2.0,local,Local-only,,0.0,B90_s103,reference_inputs/B90_s103/config.json
+277,0277_B90_s103_lf,core,six_policy_matched_comparison,B90,103,2.0,lf,Local-first,,0.0,B90_s103,reference_inputs/B90_s103/config.json
+278,0278_B90_s103_eager,core,six_policy_matched_comparison,B90,103,2.0,eager,Eager,,0.0,B90_s103,reference_inputs/B90_s103/config.json
+279,0279_B90_s103_random,core,six_policy_matched_comparison,B90,103,2.0,random,Random,,0.0,B90_s103,reference_inputs/B90_s103/config.json
+280,0280_B90_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s103,reference_inputs/B90_s103/config.json
+281,0281_B90_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s103,reference_inputs/B90_s103/config.json
+282,0282_B90_s104_local,core,six_policy_matched_comparison,B90,104,2.0,local,Local-only,,0.0,B90_s104,reference_inputs/B90_s104/config.json
+283,0283_B90_s104_lf,core,six_policy_matched_comparison,B90,104,2.0,lf,Local-first,,0.0,B90_s104,reference_inputs/B90_s104/config.json
+284,0284_B90_s104_eager,core,six_policy_matched_comparison,B90,104,2.0,eager,Eager,,0.0,B90_s104,reference_inputs/B90_s104/config.json
+285,0285_B90_s104_random,core,six_policy_matched_comparison,B90,104,2.0,random,Random,,0.0,B90_s104,reference_inputs/B90_s104/config.json
+286,0286_B90_s104_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,104,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s104,reference_inputs/B90_s104/config.json
+287,0287_B90_s104_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,104,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s104,reference_inputs/B90_s104/config.json
+288,0288_B90_s105_local,core,six_policy_matched_comparison,B90,105,2.0,local,Local-only,,0.0,B90_s105,reference_inputs/B90_s105/config.json
+289,0289_B90_s105_lf,core,six_policy_matched_comparison,B90,105,2.0,lf,Local-first,,0.0,B90_s105,reference_inputs/B90_s105/config.json
+290,0290_B90_s105_eager,core,six_policy_matched_comparison,B90,105,2.0,eager,Eager,,0.0,B90_s105,reference_inputs/B90_s105/config.json
+291,0291_B90_s105_random,core,six_policy_matched_comparison,B90,105,2.0,random,Random,,0.0,B90_s105,reference_inputs/B90_s105/config.json
+292,0292_B90_s105_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,105,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s105,reference_inputs/B90_s105/config.json
+293,0293_B90_s105_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,105,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s105,reference_inputs/B90_s105/config.json
+294,0294_B90_s106_local,core,six_policy_matched_comparison,B90,106,2.0,local,Local-only,,0.0,B90_s106,reference_inputs/B90_s106/config.json
+295,0295_B90_s106_lf,core,six_policy_matched_comparison,B90,106,2.0,lf,Local-first,,0.0,B90_s106,reference_inputs/B90_s106/config.json
+296,0296_B90_s106_eager,core,six_policy_matched_comparison,B90,106,2.0,eager,Eager,,0.0,B90_s106,reference_inputs/B90_s106/config.json
+297,0297_B90_s106_random,core,six_policy_matched_comparison,B90,106,2.0,random,Random,,0.0,B90_s106,reference_inputs/B90_s106/config.json
+298,0298_B90_s106_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,106,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s106,reference_inputs/B90_s106/config.json
+299,0299_B90_s106_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,106,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s106,reference_inputs/B90_s106/config.json
+300,0300_B90_s107_local,core,six_policy_matched_comparison,B90,107,2.0,local,Local-only,,0.0,B90_s107,reference_inputs/B90_s107/config.json
+301,0301_B90_s107_lf,core,six_policy_matched_comparison,B90,107,2.0,lf,Local-first,,0.0,B90_s107,reference_inputs/B90_s107/config.json
+302,0302_B90_s107_eager,core,six_policy_matched_comparison,B90,107,2.0,eager,Eager,,0.0,B90_s107,reference_inputs/B90_s107/config.json
+303,0303_B90_s107_random,core,six_policy_matched_comparison,B90,107,2.0,random,Random,,0.0,B90_s107,reference_inputs/B90_s107/config.json
+304,0304_B90_s107_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,107,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s107,reference_inputs/B90_s107/config.json
+305,0305_B90_s107_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,107,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s107,reference_inputs/B90_s107/config.json
+306,0306_B90_s108_local,core,six_policy_matched_comparison,B90,108,2.0,local,Local-only,,0.0,B90_s108,reference_inputs/B90_s108/config.json
+307,0307_B90_s108_lf,core,six_policy_matched_comparison,B90,108,2.0,lf,Local-first,,0.0,B90_s108,reference_inputs/B90_s108/config.json
+308,0308_B90_s108_eager,core,six_policy_matched_comparison,B90,108,2.0,eager,Eager,,0.0,B90_s108,reference_inputs/B90_s108/config.json
+309,0309_B90_s108_random,core,six_policy_matched_comparison,B90,108,2.0,random,Random,,0.0,B90_s108,reference_inputs/B90_s108/config.json
+310,0310_B90_s108_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,108,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s108,reference_inputs/B90_s108/config.json
+311,0311_B90_s108_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,108,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s108,reference_inputs/B90_s108/config.json
+312,0312_B90_s109_local,core,six_policy_matched_comparison,B90,109,2.0,local,Local-only,,0.0,B90_s109,reference_inputs/B90_s109/config.json
+313,0313_B90_s109_lf,core,six_policy_matched_comparison,B90,109,2.0,lf,Local-first,,0.0,B90_s109,reference_inputs/B90_s109/config.json
+314,0314_B90_s109_eager,core,six_policy_matched_comparison,B90,109,2.0,eager,Eager,,0.0,B90_s109,reference_inputs/B90_s109/config.json
+315,0315_B90_s109_random,core,six_policy_matched_comparison,B90,109,2.0,random,Random,,0.0,B90_s109,reference_inputs/B90_s109/config.json
+316,0316_B90_s109_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,109,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s109,reference_inputs/B90_s109/config.json
+317,0317_B90_s109_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,109,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s109,reference_inputs/B90_s109/config.json
+318,0318_B90_s110_local,core,six_policy_matched_comparison,B90,110,2.0,local,Local-only,,0.0,B90_s110,reference_inputs/B90_s110/config.json
+319,0319_B90_s110_lf,core,six_policy_matched_comparison,B90,110,2.0,lf,Local-first,,0.0,B90_s110,reference_inputs/B90_s110/config.json
+320,0320_B90_s110_eager,core,six_policy_matched_comparison,B90,110,2.0,eager,Eager,,0.0,B90_s110,reference_inputs/B90_s110/config.json
+321,0321_B90_s110_random,core,six_policy_matched_comparison,B90,110,2.0,random,Random,,0.0,B90_s110,reference_inputs/B90_s110/config.json
+322,0322_B90_s110_mpo_route_demand_4q,core,six_policy_matched_comparison,B90,110,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,B90_s110,reference_inputs/B90_s110/config.json
+323,0323_B90_s110_mpo_no_protection_wait,core,six_policy_matched_comparison,B90,110,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,B90_s110,reference_inputs/B90_s110/config.json
+324,0324_C0.20_s101_local,core,six_policy_matched_comparison,C0.20,101,1.0,local,Local-only,,0.0,C0.20_s101,reference_inputs/C0.20_s101/config.json
+325,0325_C0.20_s101_lf,core,six_policy_matched_comparison,C0.20,101,1.0,lf,Local-first,,0.0,C0.20_s101,reference_inputs/C0.20_s101/config.json
+326,0326_C0.20_s101_eager,core,six_policy_matched_comparison,C0.20,101,1.0,eager,Eager,,0.0,C0.20_s101,reference_inputs/C0.20_s101/config.json
+327,0327_C0.20_s101_random,core,six_policy_matched_comparison,C0.20,101,1.0,random,Random,,0.0,C0.20_s101,reference_inputs/C0.20_s101/config.json
+328,0328_C0.20_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,101,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s101,reference_inputs/C0.20_s101/config.json
+329,0329_C0.20_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,101,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s101,reference_inputs/C0.20_s101/config.json
+330,0330_C0.20_s102_local,core,six_policy_matched_comparison,C0.20,102,1.0,local,Local-only,,0.0,C0.20_s102,reference_inputs/C0.20_s102/config.json
+331,0331_C0.20_s102_lf,core,six_policy_matched_comparison,C0.20,102,1.0,lf,Local-first,,0.0,C0.20_s102,reference_inputs/C0.20_s102/config.json
+332,0332_C0.20_s102_eager,core,six_policy_matched_comparison,C0.20,102,1.0,eager,Eager,,0.0,C0.20_s102,reference_inputs/C0.20_s102/config.json
+333,0333_C0.20_s102_random,core,six_policy_matched_comparison,C0.20,102,1.0,random,Random,,0.0,C0.20_s102,reference_inputs/C0.20_s102/config.json
+334,0334_C0.20_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,102,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s102,reference_inputs/C0.20_s102/config.json
+335,0335_C0.20_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,102,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s102,reference_inputs/C0.20_s102/config.json
+336,0336_C0.20_s103_local,core,six_policy_matched_comparison,C0.20,103,1.0,local,Local-only,,0.0,C0.20_s103,reference_inputs/C0.20_s103/config.json
+337,0337_C0.20_s103_lf,core,six_policy_matched_comparison,C0.20,103,1.0,lf,Local-first,,0.0,C0.20_s103,reference_inputs/C0.20_s103/config.json
+338,0338_C0.20_s103_eager,core,six_policy_matched_comparison,C0.20,103,1.0,eager,Eager,,0.0,C0.20_s103,reference_inputs/C0.20_s103/config.json
+339,0339_C0.20_s103_random,core,six_policy_matched_comparison,C0.20,103,1.0,random,Random,,0.0,C0.20_s103,reference_inputs/C0.20_s103/config.json
+340,0340_C0.20_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,103,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s103,reference_inputs/C0.20_s103/config.json
+341,0341_C0.20_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,103,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s103,reference_inputs/C0.20_s103/config.json
+342,0342_C0.20_s104_local,core,six_policy_matched_comparison,C0.20,104,1.0,local,Local-only,,0.0,C0.20_s104,reference_inputs/C0.20_s104/config.json
+343,0343_C0.20_s104_lf,core,six_policy_matched_comparison,C0.20,104,1.0,lf,Local-first,,0.0,C0.20_s104,reference_inputs/C0.20_s104/config.json
+344,0344_C0.20_s104_eager,core,six_policy_matched_comparison,C0.20,104,1.0,eager,Eager,,0.0,C0.20_s104,reference_inputs/C0.20_s104/config.json
+345,0345_C0.20_s104_random,core,six_policy_matched_comparison,C0.20,104,1.0,random,Random,,0.0,C0.20_s104,reference_inputs/C0.20_s104/config.json
+346,0346_C0.20_s104_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,104,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s104,reference_inputs/C0.20_s104/config.json
+347,0347_C0.20_s104_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,104,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s104,reference_inputs/C0.20_s104/config.json
+348,0348_C0.20_s105_local,core,six_policy_matched_comparison,C0.20,105,1.0,local,Local-only,,0.0,C0.20_s105,reference_inputs/C0.20_s105/config.json
+349,0349_C0.20_s105_lf,core,six_policy_matched_comparison,C0.20,105,1.0,lf,Local-first,,0.0,C0.20_s105,reference_inputs/C0.20_s105/config.json
+350,0350_C0.20_s105_eager,core,six_policy_matched_comparison,C0.20,105,1.0,eager,Eager,,0.0,C0.20_s105,reference_inputs/C0.20_s105/config.json
+351,0351_C0.20_s105_random,core,six_policy_matched_comparison,C0.20,105,1.0,random,Random,,0.0,C0.20_s105,reference_inputs/C0.20_s105/config.json
+352,0352_C0.20_s105_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,105,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s105,reference_inputs/C0.20_s105/config.json
+353,0353_C0.20_s105_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,105,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s105,reference_inputs/C0.20_s105/config.json
+354,0354_C0.20_s106_local,core,six_policy_matched_comparison,C0.20,106,1.0,local,Local-only,,0.0,C0.20_s106,reference_inputs/C0.20_s106/config.json
+355,0355_C0.20_s106_lf,core,six_policy_matched_comparison,C0.20,106,1.0,lf,Local-first,,0.0,C0.20_s106,reference_inputs/C0.20_s106/config.json
+356,0356_C0.20_s106_eager,core,six_policy_matched_comparison,C0.20,106,1.0,eager,Eager,,0.0,C0.20_s106,reference_inputs/C0.20_s106/config.json
+357,0357_C0.20_s106_random,core,six_policy_matched_comparison,C0.20,106,1.0,random,Random,,0.0,C0.20_s106,reference_inputs/C0.20_s106/config.json
+358,0358_C0.20_s106_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,106,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s106,reference_inputs/C0.20_s106/config.json
+359,0359_C0.20_s106_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,106,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s106,reference_inputs/C0.20_s106/config.json
+360,0360_C0.20_s107_local,core,six_policy_matched_comparison,C0.20,107,1.0,local,Local-only,,0.0,C0.20_s107,reference_inputs/C0.20_s107/config.json
+361,0361_C0.20_s107_lf,core,six_policy_matched_comparison,C0.20,107,1.0,lf,Local-first,,0.0,C0.20_s107,reference_inputs/C0.20_s107/config.json
+362,0362_C0.20_s107_eager,core,six_policy_matched_comparison,C0.20,107,1.0,eager,Eager,,0.0,C0.20_s107,reference_inputs/C0.20_s107/config.json
+363,0363_C0.20_s107_random,core,six_policy_matched_comparison,C0.20,107,1.0,random,Random,,0.0,C0.20_s107,reference_inputs/C0.20_s107/config.json
+364,0364_C0.20_s107_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,107,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s107,reference_inputs/C0.20_s107/config.json
+365,0365_C0.20_s107_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,107,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s107,reference_inputs/C0.20_s107/config.json
+366,0366_C0.20_s108_local,core,six_policy_matched_comparison,C0.20,108,1.0,local,Local-only,,0.0,C0.20_s108,reference_inputs/C0.20_s108/config.json
+367,0367_C0.20_s108_lf,core,six_policy_matched_comparison,C0.20,108,1.0,lf,Local-first,,0.0,C0.20_s108,reference_inputs/C0.20_s108/config.json
+368,0368_C0.20_s108_eager,core,six_policy_matched_comparison,C0.20,108,1.0,eager,Eager,,0.0,C0.20_s108,reference_inputs/C0.20_s108/config.json
+369,0369_C0.20_s108_random,core,six_policy_matched_comparison,C0.20,108,1.0,random,Random,,0.0,C0.20_s108,reference_inputs/C0.20_s108/config.json
+370,0370_C0.20_s108_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,108,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s108,reference_inputs/C0.20_s108/config.json
+371,0371_C0.20_s108_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,108,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s108,reference_inputs/C0.20_s108/config.json
+372,0372_C0.20_s109_local,core,six_policy_matched_comparison,C0.20,109,1.0,local,Local-only,,0.0,C0.20_s109,reference_inputs/C0.20_s109/config.json
+373,0373_C0.20_s109_lf,core,six_policy_matched_comparison,C0.20,109,1.0,lf,Local-first,,0.0,C0.20_s109,reference_inputs/C0.20_s109/config.json
+374,0374_C0.20_s109_eager,core,six_policy_matched_comparison,C0.20,109,1.0,eager,Eager,,0.0,C0.20_s109,reference_inputs/C0.20_s109/config.json
+375,0375_C0.20_s109_random,core,six_policy_matched_comparison,C0.20,109,1.0,random,Random,,0.0,C0.20_s109,reference_inputs/C0.20_s109/config.json
+376,0376_C0.20_s109_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,109,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s109,reference_inputs/C0.20_s109/config.json
+377,0377_C0.20_s109_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,109,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s109,reference_inputs/C0.20_s109/config.json
+378,0378_C0.20_s110_local,core,six_policy_matched_comparison,C0.20,110,1.0,local,Local-only,,0.0,C0.20_s110,reference_inputs/C0.20_s110/config.json
+379,0379_C0.20_s110_lf,core,six_policy_matched_comparison,C0.20,110,1.0,lf,Local-first,,0.0,C0.20_s110,reference_inputs/C0.20_s110/config.json
+380,0380_C0.20_s110_eager,core,six_policy_matched_comparison,C0.20,110,1.0,eager,Eager,,0.0,C0.20_s110,reference_inputs/C0.20_s110/config.json
+381,0381_C0.20_s110_random,core,six_policy_matched_comparison,C0.20,110,1.0,random,Random,,0.0,C0.20_s110,reference_inputs/C0.20_s110/config.json
+382,0382_C0.20_s110_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.20,110,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.20_s110,reference_inputs/C0.20_s110/config.json
+383,0383_C0.20_s110_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.20,110,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.20_s110,reference_inputs/C0.20_s110/config.json
+384,0384_C0.40_s101_local,core,six_policy_matched_comparison,C0.40,101,1.0,local,Local-only,,0.0,C0.40_s101,reference_inputs/C0.40_s101/config.json
+385,0385_C0.40_s101_lf,core,six_policy_matched_comparison,C0.40,101,1.0,lf,Local-first,,0.0,C0.40_s101,reference_inputs/C0.40_s101/config.json
+386,0386_C0.40_s101_eager,core,six_policy_matched_comparison,C0.40,101,1.0,eager,Eager,,0.0,C0.40_s101,reference_inputs/C0.40_s101/config.json
+387,0387_C0.40_s101_random,core,six_policy_matched_comparison,C0.40,101,1.0,random,Random,,0.0,C0.40_s101,reference_inputs/C0.40_s101/config.json
+388,0388_C0.40_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.40,101,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.40_s101,reference_inputs/C0.40_s101/config.json
+389,0389_C0.40_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.40,101,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.40_s101,reference_inputs/C0.40_s101/config.json
+390,0390_C0.40_s102_local,core,six_policy_matched_comparison,C0.40,102,1.0,local,Local-only,,0.0,C0.40_s102,reference_inputs/C0.40_s102/config.json
+391,0391_C0.40_s102_lf,core,six_policy_matched_comparison,C0.40,102,1.0,lf,Local-first,,0.0,C0.40_s102,reference_inputs/C0.40_s102/config.json
+392,0392_C0.40_s102_eager,core,six_policy_matched_comparison,C0.40,102,1.0,eager,Eager,,0.0,C0.40_s102,reference_inputs/C0.40_s102/config.json
+393,0393_C0.40_s102_random,core,six_policy_matched_comparison,C0.40,102,1.0,random,Random,,0.0,C0.40_s102,reference_inputs/C0.40_s102/config.json
+394,0394_C0.40_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.40,102,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.40_s102,reference_inputs/C0.40_s102/config.json
+395,0395_C0.40_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.40,102,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.40_s102,reference_inputs/C0.40_s102/config.json
+396,0396_C0.40_s103_local,core,six_policy_matched_comparison,C0.40,103,1.0,local,Local-only,,0.0,C0.40_s103,reference_inputs/C0.40_s103/config.json
+397,0397_C0.40_s103_lf,core,six_policy_matched_comparison,C0.40,103,1.0,lf,Local-first,,0.0,C0.40_s103,reference_inputs/C0.40_s103/config.json
+398,0398_C0.40_s103_eager,core,six_policy_matched_comparison,C0.40,103,1.0,eager,Eager,,0.0,C0.40_s103,reference_inputs/C0.40_s103/config.json
+399,0399_C0.40_s103_random,core,six_policy_matched_comparison,C0.40,103,1.0,random,Random,,0.0,C0.40_s103,reference_inputs/C0.40_s103/config.json
+400,0400_C0.40_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.40,103,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.40_s103,reference_inputs/C0.40_s103/config.json
+401,0401_C0.40_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.40,103,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.40_s103,reference_inputs/C0.40_s103/config.json
+402,0402_C0.60_s101_local,core,six_policy_matched_comparison,C0.60,101,1.0,local,Local-only,,0.0,C0.60_s101,reference_inputs/C0.60_s101/config.json
+403,0403_C0.60_s101_lf,core,six_policy_matched_comparison,C0.60,101,1.0,lf,Local-first,,0.0,C0.60_s101,reference_inputs/C0.60_s101/config.json
+404,0404_C0.60_s101_eager,core,six_policy_matched_comparison,C0.60,101,1.0,eager,Eager,,0.0,C0.60_s101,reference_inputs/C0.60_s101/config.json
+405,0405_C0.60_s101_random,core,six_policy_matched_comparison,C0.60,101,1.0,random,Random,,0.0,C0.60_s101,reference_inputs/C0.60_s101/config.json
+406,0406_C0.60_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.60,101,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.60_s101,reference_inputs/C0.60_s101/config.json
+407,0407_C0.60_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.60,101,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.60_s101,reference_inputs/C0.60_s101/config.json
+408,0408_C0.60_s102_local,core,six_policy_matched_comparison,C0.60,102,1.0,local,Local-only,,0.0,C0.60_s102,reference_inputs/C0.60_s102/config.json
+409,0409_C0.60_s102_lf,core,six_policy_matched_comparison,C0.60,102,1.0,lf,Local-first,,0.0,C0.60_s102,reference_inputs/C0.60_s102/config.json
+410,0410_C0.60_s102_eager,core,six_policy_matched_comparison,C0.60,102,1.0,eager,Eager,,0.0,C0.60_s102,reference_inputs/C0.60_s102/config.json
+411,0411_C0.60_s102_random,core,six_policy_matched_comparison,C0.60,102,1.0,random,Random,,0.0,C0.60_s102,reference_inputs/C0.60_s102/config.json
+412,0412_C0.60_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.60,102,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.60_s102,reference_inputs/C0.60_s102/config.json
+413,0413_C0.60_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.60,102,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.60_s102,reference_inputs/C0.60_s102/config.json
+414,0414_C0.60_s103_local,core,six_policy_matched_comparison,C0.60,103,1.0,local,Local-only,,0.0,C0.60_s103,reference_inputs/C0.60_s103/config.json
+415,0415_C0.60_s103_lf,core,six_policy_matched_comparison,C0.60,103,1.0,lf,Local-first,,0.0,C0.60_s103,reference_inputs/C0.60_s103/config.json
+416,0416_C0.60_s103_eager,core,six_policy_matched_comparison,C0.60,103,1.0,eager,Eager,,0.0,C0.60_s103,reference_inputs/C0.60_s103/config.json
+417,0417_C0.60_s103_random,core,six_policy_matched_comparison,C0.60,103,1.0,random,Random,,0.0,C0.60_s103,reference_inputs/C0.60_s103/config.json
+418,0418_C0.60_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.60,103,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.60_s103,reference_inputs/C0.60_s103/config.json
+419,0419_C0.60_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.60,103,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.60_s103,reference_inputs/C0.60_s103/config.json
+420,0420_C0.80_s101_local,core,six_policy_matched_comparison,C0.80,101,1.0,local,Local-only,,0.0,C0.80_s101,reference_inputs/C0.80_s101/config.json
+421,0421_C0.80_s101_lf,core,six_policy_matched_comparison,C0.80,101,1.0,lf,Local-first,,0.0,C0.80_s101,reference_inputs/C0.80_s101/config.json
+422,0422_C0.80_s101_eager,core,six_policy_matched_comparison,C0.80,101,1.0,eager,Eager,,0.0,C0.80_s101,reference_inputs/C0.80_s101/config.json
+423,0423_C0.80_s101_random,core,six_policy_matched_comparison,C0.80,101,1.0,random,Random,,0.0,C0.80_s101,reference_inputs/C0.80_s101/config.json
+424,0424_C0.80_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.80,101,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.80_s101,reference_inputs/C0.80_s101/config.json
+425,0425_C0.80_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.80,101,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.80_s101,reference_inputs/C0.80_s101/config.json
+426,0426_C0.80_s102_local,core,six_policy_matched_comparison,C0.80,102,1.0,local,Local-only,,0.0,C0.80_s102,reference_inputs/C0.80_s102/config.json
+427,0427_C0.80_s102_lf,core,six_policy_matched_comparison,C0.80,102,1.0,lf,Local-first,,0.0,C0.80_s102,reference_inputs/C0.80_s102/config.json
+428,0428_C0.80_s102_eager,core,six_policy_matched_comparison,C0.80,102,1.0,eager,Eager,,0.0,C0.80_s102,reference_inputs/C0.80_s102/config.json
+429,0429_C0.80_s102_random,core,six_policy_matched_comparison,C0.80,102,1.0,random,Random,,0.0,C0.80_s102,reference_inputs/C0.80_s102/config.json
+430,0430_C0.80_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.80,102,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.80_s102,reference_inputs/C0.80_s102/config.json
+431,0431_C0.80_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.80,102,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.80_s102,reference_inputs/C0.80_s102/config.json
+432,0432_C0.80_s103_local,core,six_policy_matched_comparison,C0.80,103,1.0,local,Local-only,,0.0,C0.80_s103,reference_inputs/C0.80_s103/config.json
+433,0433_C0.80_s103_lf,core,six_policy_matched_comparison,C0.80,103,1.0,lf,Local-first,,0.0,C0.80_s103,reference_inputs/C0.80_s103/config.json
+434,0434_C0.80_s103_eager,core,six_policy_matched_comparison,C0.80,103,1.0,eager,Eager,,0.0,C0.80_s103,reference_inputs/C0.80_s103/config.json
+435,0435_C0.80_s103_random,core,six_policy_matched_comparison,C0.80,103,1.0,random,Random,,0.0,C0.80_s103,reference_inputs/C0.80_s103/config.json
+436,0436_C0.80_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,C0.80,103,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C0.80_s103,reference_inputs/C0.80_s103/config.json
+437,0437_C0.80_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,C0.80,103,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C0.80_s103,reference_inputs/C0.80_s103/config.json
+438,0438_C1.00_s101_local,core,six_policy_matched_comparison,C1.00,101,1.0,local,Local-only,,0.0,C1.00_s101,reference_inputs/C1.00_s101/config.json
+439,0439_C1.00_s101_lf,core,six_policy_matched_comparison,C1.00,101,1.0,lf,Local-first,,0.0,C1.00_s101,reference_inputs/C1.00_s101/config.json
+440,0440_C1.00_s101_eager,core,six_policy_matched_comparison,C1.00,101,1.0,eager,Eager,,0.0,C1.00_s101,reference_inputs/C1.00_s101/config.json
+441,0441_C1.00_s101_random,core,six_policy_matched_comparison,C1.00,101,1.0,random,Random,,0.0,C1.00_s101,reference_inputs/C1.00_s101/config.json
+442,0442_C1.00_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,C1.00,101,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C1.00_s101,reference_inputs/C1.00_s101/config.json
+443,0443_C1.00_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,C1.00,101,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C1.00_s101,reference_inputs/C1.00_s101/config.json
+444,0444_C1.00_s102_local,core,six_policy_matched_comparison,C1.00,102,1.0,local,Local-only,,0.0,C1.00_s102,reference_inputs/C1.00_s102/config.json
+445,0445_C1.00_s102_lf,core,six_policy_matched_comparison,C1.00,102,1.0,lf,Local-first,,0.0,C1.00_s102,reference_inputs/C1.00_s102/config.json
+446,0446_C1.00_s102_eager,core,six_policy_matched_comparison,C1.00,102,1.0,eager,Eager,,0.0,C1.00_s102,reference_inputs/C1.00_s102/config.json
+447,0447_C1.00_s102_random,core,six_policy_matched_comparison,C1.00,102,1.0,random,Random,,0.0,C1.00_s102,reference_inputs/C1.00_s102/config.json
+448,0448_C1.00_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,C1.00,102,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C1.00_s102,reference_inputs/C1.00_s102/config.json
+449,0449_C1.00_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,C1.00,102,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C1.00_s102,reference_inputs/C1.00_s102/config.json
+450,0450_C1.00_s103_local,core,six_policy_matched_comparison,C1.00,103,1.0,local,Local-only,,0.0,C1.00_s103,reference_inputs/C1.00_s103/config.json
+451,0451_C1.00_s103_lf,core,six_policy_matched_comparison,C1.00,103,1.0,lf,Local-first,,0.0,C1.00_s103,reference_inputs/C1.00_s103/config.json
+452,0452_C1.00_s103_eager,core,six_policy_matched_comparison,C1.00,103,1.0,eager,Eager,,0.0,C1.00_s103,reference_inputs/C1.00_s103/config.json
+453,0453_C1.00_s103_random,core,six_policy_matched_comparison,C1.00,103,1.0,random,Random,,0.0,C1.00_s103,reference_inputs/C1.00_s103/config.json
+454,0454_C1.00_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,C1.00,103,1.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,C1.00_s103,reference_inputs/C1.00_s103/config.json
+455,0455_C1.00_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,C1.00,103,1.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,C1.00_s103,reference_inputs/C1.00_s103/config.json
+456,0456_D0.25_s101_local,core,six_policy_matched_comparison,D0.25,101,2.0,local,Local-only,,0.0,D0.25_s101,reference_inputs/D0.25_s101/config.json
+457,0457_D0.25_s101_lf,core,six_policy_matched_comparison,D0.25,101,2.0,lf,Local-first,,0.0,D0.25_s101,reference_inputs/D0.25_s101/config.json
+458,0458_D0.25_s101_eager,core,six_policy_matched_comparison,D0.25,101,2.0,eager,Eager,,0.0,D0.25_s101,reference_inputs/D0.25_s101/config.json
+459,0459_D0.25_s101_random,core,six_policy_matched_comparison,D0.25,101,2.0,random,Random,,0.0,D0.25_s101,reference_inputs/D0.25_s101/config.json
+460,0460_D0.25_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.25,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.25_s101,reference_inputs/D0.25_s101/config.json
+461,0461_D0.25_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.25,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.25_s101,reference_inputs/D0.25_s101/config.json
+462,0462_D0.25_s102_local,core,six_policy_matched_comparison,D0.25,102,2.0,local,Local-only,,0.0,D0.25_s102,reference_inputs/D0.25_s102/config.json
+463,0463_D0.25_s102_lf,core,six_policy_matched_comparison,D0.25,102,2.0,lf,Local-first,,0.0,D0.25_s102,reference_inputs/D0.25_s102/config.json
+464,0464_D0.25_s102_eager,core,six_policy_matched_comparison,D0.25,102,2.0,eager,Eager,,0.0,D0.25_s102,reference_inputs/D0.25_s102/config.json
+465,0465_D0.25_s102_random,core,six_policy_matched_comparison,D0.25,102,2.0,random,Random,,0.0,D0.25_s102,reference_inputs/D0.25_s102/config.json
+466,0466_D0.25_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.25,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.25_s102,reference_inputs/D0.25_s102/config.json
+467,0467_D0.25_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.25,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.25_s102,reference_inputs/D0.25_s102/config.json
+468,0468_D0.25_s103_local,core,six_policy_matched_comparison,D0.25,103,2.0,local,Local-only,,0.0,D0.25_s103,reference_inputs/D0.25_s103/config.json
+469,0469_D0.25_s103_lf,core,six_policy_matched_comparison,D0.25,103,2.0,lf,Local-first,,0.0,D0.25_s103,reference_inputs/D0.25_s103/config.json
+470,0470_D0.25_s103_eager,core,six_policy_matched_comparison,D0.25,103,2.0,eager,Eager,,0.0,D0.25_s103,reference_inputs/D0.25_s103/config.json
+471,0471_D0.25_s103_random,core,six_policy_matched_comparison,D0.25,103,2.0,random,Random,,0.0,D0.25_s103,reference_inputs/D0.25_s103/config.json
+472,0472_D0.25_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.25,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.25_s103,reference_inputs/D0.25_s103/config.json
+473,0473_D0.25_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.25,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.25_s103,reference_inputs/D0.25_s103/config.json
+474,0474_D0.50_s101_local,core,six_policy_matched_comparison,D0.50,101,2.0,local,Local-only,,0.0,D0.50_s101,reference_inputs/D0.50_s101/config.json
+475,0475_D0.50_s101_lf,core,six_policy_matched_comparison,D0.50,101,2.0,lf,Local-first,,0.0,D0.50_s101,reference_inputs/D0.50_s101/config.json
+476,0476_D0.50_s101_eager,core,six_policy_matched_comparison,D0.50,101,2.0,eager,Eager,,0.0,D0.50_s101,reference_inputs/D0.50_s101/config.json
+477,0477_D0.50_s101_random,core,six_policy_matched_comparison,D0.50,101,2.0,random,Random,,0.0,D0.50_s101,reference_inputs/D0.50_s101/config.json
+478,0478_D0.50_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.50,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.50_s101,reference_inputs/D0.50_s101/config.json
+479,0479_D0.50_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.50,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.50_s101,reference_inputs/D0.50_s101/config.json
+480,0480_D0.50_s102_local,core,six_policy_matched_comparison,D0.50,102,2.0,local,Local-only,,0.0,D0.50_s102,reference_inputs/D0.50_s102/config.json
+481,0481_D0.50_s102_lf,core,six_policy_matched_comparison,D0.50,102,2.0,lf,Local-first,,0.0,D0.50_s102,reference_inputs/D0.50_s102/config.json
+482,0482_D0.50_s102_eager,core,six_policy_matched_comparison,D0.50,102,2.0,eager,Eager,,0.0,D0.50_s102,reference_inputs/D0.50_s102/config.json
+483,0483_D0.50_s102_random,core,six_policy_matched_comparison,D0.50,102,2.0,random,Random,,0.0,D0.50_s102,reference_inputs/D0.50_s102/config.json
+484,0484_D0.50_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.50,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.50_s102,reference_inputs/D0.50_s102/config.json
+485,0485_D0.50_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.50,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.50_s102,reference_inputs/D0.50_s102/config.json
+486,0486_D0.50_s103_local,core,six_policy_matched_comparison,D0.50,103,2.0,local,Local-only,,0.0,D0.50_s103,reference_inputs/D0.50_s103/config.json
+487,0487_D0.50_s103_lf,core,six_policy_matched_comparison,D0.50,103,2.0,lf,Local-first,,0.0,D0.50_s103,reference_inputs/D0.50_s103/config.json
+488,0488_D0.50_s103_eager,core,six_policy_matched_comparison,D0.50,103,2.0,eager,Eager,,0.0,D0.50_s103,reference_inputs/D0.50_s103/config.json
+489,0489_D0.50_s103_random,core,six_policy_matched_comparison,D0.50,103,2.0,random,Random,,0.0,D0.50_s103,reference_inputs/D0.50_s103/config.json
+490,0490_D0.50_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.50,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.50_s103,reference_inputs/D0.50_s103/config.json
+491,0491_D0.50_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.50,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.50_s103,reference_inputs/D0.50_s103/config.json
+492,0492_D0.75_s101_local,core,six_policy_matched_comparison,D0.75,101,2.0,local,Local-only,,0.0,D0.75_s101,reference_inputs/D0.75_s101/config.json
+493,0493_D0.75_s101_lf,core,six_policy_matched_comparison,D0.75,101,2.0,lf,Local-first,,0.0,D0.75_s101,reference_inputs/D0.75_s101/config.json
+494,0494_D0.75_s101_eager,core,six_policy_matched_comparison,D0.75,101,2.0,eager,Eager,,0.0,D0.75_s101,reference_inputs/D0.75_s101/config.json
+495,0495_D0.75_s101_random,core,six_policy_matched_comparison,D0.75,101,2.0,random,Random,,0.0,D0.75_s101,reference_inputs/D0.75_s101/config.json
+496,0496_D0.75_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.75,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.75_s101,reference_inputs/D0.75_s101/config.json
+497,0497_D0.75_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.75,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.75_s101,reference_inputs/D0.75_s101/config.json
+498,0498_D0.75_s102_local,core,six_policy_matched_comparison,D0.75,102,2.0,local,Local-only,,0.0,D0.75_s102,reference_inputs/D0.75_s102/config.json
+499,0499_D0.75_s102_lf,core,six_policy_matched_comparison,D0.75,102,2.0,lf,Local-first,,0.0,D0.75_s102,reference_inputs/D0.75_s102/config.json
+500,0500_D0.75_s102_eager,core,six_policy_matched_comparison,D0.75,102,2.0,eager,Eager,,0.0,D0.75_s102,reference_inputs/D0.75_s102/config.json
+501,0501_D0.75_s102_random,core,six_policy_matched_comparison,D0.75,102,2.0,random,Random,,0.0,D0.75_s102,reference_inputs/D0.75_s102/config.json
+502,0502_D0.75_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.75,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.75_s102,reference_inputs/D0.75_s102/config.json
+503,0503_D0.75_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.75,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.75_s102,reference_inputs/D0.75_s102/config.json
+504,0504_D0.75_s103_local,core,six_policy_matched_comparison,D0.75,103,2.0,local,Local-only,,0.0,D0.75_s103,reference_inputs/D0.75_s103/config.json
+505,0505_D0.75_s103_lf,core,six_policy_matched_comparison,D0.75,103,2.0,lf,Local-first,,0.0,D0.75_s103,reference_inputs/D0.75_s103/config.json
+506,0506_D0.75_s103_eager,core,six_policy_matched_comparison,D0.75,103,2.0,eager,Eager,,0.0,D0.75_s103,reference_inputs/D0.75_s103/config.json
+507,0507_D0.75_s103_random,core,six_policy_matched_comparison,D0.75,103,2.0,random,Random,,0.0,D0.75_s103,reference_inputs/D0.75_s103/config.json
+508,0508_D0.75_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D0.75,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D0.75_s103,reference_inputs/D0.75_s103/config.json
+509,0509_D0.75_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D0.75,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D0.75_s103,reference_inputs/D0.75_s103/config.json
+510,0510_D1.00_s101_local,core,six_policy_matched_comparison,D1.00,101,2.0,local,Local-only,,0.0,D1.00_s101,reference_inputs/D1.00_s101/config.json
+511,0511_D1.00_s101_lf,core,six_policy_matched_comparison,D1.00,101,2.0,lf,Local-first,,0.0,D1.00_s101,reference_inputs/D1.00_s101/config.json
+512,0512_D1.00_s101_eager,core,six_policy_matched_comparison,D1.00,101,2.0,eager,Eager,,0.0,D1.00_s101,reference_inputs/D1.00_s101/config.json
+513,0513_D1.00_s101_random,core,six_policy_matched_comparison,D1.00,101,2.0,random,Random,,0.0,D1.00_s101,reference_inputs/D1.00_s101/config.json
+514,0514_D1.00_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D1.00,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D1.00_s101,reference_inputs/D1.00_s101/config.json
+515,0515_D1.00_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D1.00,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D1.00_s101,reference_inputs/D1.00_s101/config.json
+516,0516_D1.00_s102_local,core,six_policy_matched_comparison,D1.00,102,2.0,local,Local-only,,0.0,D1.00_s102,reference_inputs/D1.00_s102/config.json
+517,0517_D1.00_s102_lf,core,six_policy_matched_comparison,D1.00,102,2.0,lf,Local-first,,0.0,D1.00_s102,reference_inputs/D1.00_s102/config.json
+518,0518_D1.00_s102_eager,core,six_policy_matched_comparison,D1.00,102,2.0,eager,Eager,,0.0,D1.00_s102,reference_inputs/D1.00_s102/config.json
+519,0519_D1.00_s102_random,core,six_policy_matched_comparison,D1.00,102,2.0,random,Random,,0.0,D1.00_s102,reference_inputs/D1.00_s102/config.json
+520,0520_D1.00_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D1.00,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D1.00_s102,reference_inputs/D1.00_s102/config.json
+521,0521_D1.00_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D1.00,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D1.00_s102,reference_inputs/D1.00_s102/config.json
+522,0522_D1.00_s103_local,core,six_policy_matched_comparison,D1.00,103,2.0,local,Local-only,,0.0,D1.00_s103,reference_inputs/D1.00_s103/config.json
+523,0523_D1.00_s103_lf,core,six_policy_matched_comparison,D1.00,103,2.0,lf,Local-first,,0.0,D1.00_s103,reference_inputs/D1.00_s103/config.json
+524,0524_D1.00_s103_eager,core,six_policy_matched_comparison,D1.00,103,2.0,eager,Eager,,0.0,D1.00_s103,reference_inputs/D1.00_s103/config.json
+525,0525_D1.00_s103_random,core,six_policy_matched_comparison,D1.00,103,2.0,random,Random,,0.0,D1.00_s103,reference_inputs/D1.00_s103/config.json
+526,0526_D1.00_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D1.00,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D1.00_s103,reference_inputs/D1.00_s103/config.json
+527,0527_D1.00_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D1.00,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D1.00_s103,reference_inputs/D1.00_s103/config.json
+528,0528_D1.50_s101_local,core,six_policy_matched_comparison,D1.50,101,2.0,local,Local-only,,0.0,D1.50_s101,reference_inputs/D1.50_s101/config.json
+529,0529_D1.50_s101_lf,core,six_policy_matched_comparison,D1.50,101,2.0,lf,Local-first,,0.0,D1.50_s101,reference_inputs/D1.50_s101/config.json
+530,0530_D1.50_s101_eager,core,six_policy_matched_comparison,D1.50,101,2.0,eager,Eager,,0.0,D1.50_s101,reference_inputs/D1.50_s101/config.json
+531,0531_D1.50_s101_random,core,six_policy_matched_comparison,D1.50,101,2.0,random,Random,,0.0,D1.50_s101,reference_inputs/D1.50_s101/config.json
+532,0532_D1.50_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D1.50,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D1.50_s101,reference_inputs/D1.50_s101/config.json
+533,0533_D1.50_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D1.50,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D1.50_s101,reference_inputs/D1.50_s101/config.json
+534,0534_D1.50_s102_local,core,six_policy_matched_comparison,D1.50,102,2.0,local,Local-only,,0.0,D1.50_s102,reference_inputs/D1.50_s102/config.json
+535,0535_D1.50_s102_lf,core,six_policy_matched_comparison,D1.50,102,2.0,lf,Local-first,,0.0,D1.50_s102,reference_inputs/D1.50_s102/config.json
+536,0536_D1.50_s102_eager,core,six_policy_matched_comparison,D1.50,102,2.0,eager,Eager,,0.0,D1.50_s102,reference_inputs/D1.50_s102/config.json
+537,0537_D1.50_s102_random,core,six_policy_matched_comparison,D1.50,102,2.0,random,Random,,0.0,D1.50_s102,reference_inputs/D1.50_s102/config.json
+538,0538_D1.50_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D1.50,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D1.50_s102,reference_inputs/D1.50_s102/config.json
+539,0539_D1.50_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D1.50,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D1.50_s102,reference_inputs/D1.50_s102/config.json
+540,0540_D1.50_s103_local,core,six_policy_matched_comparison,D1.50,103,2.0,local,Local-only,,0.0,D1.50_s103,reference_inputs/D1.50_s103/config.json
+541,0541_D1.50_s103_lf,core,six_policy_matched_comparison,D1.50,103,2.0,lf,Local-first,,0.0,D1.50_s103,reference_inputs/D1.50_s103/config.json
+542,0542_D1.50_s103_eager,core,six_policy_matched_comparison,D1.50,103,2.0,eager,Eager,,0.0,D1.50_s103,reference_inputs/D1.50_s103/config.json
+543,0543_D1.50_s103_random,core,six_policy_matched_comparison,D1.50,103,2.0,random,Random,,0.0,D1.50_s103,reference_inputs/D1.50_s103/config.json
+544,0544_D1.50_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D1.50,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D1.50_s103,reference_inputs/D1.50_s103/config.json
+545,0545_D1.50_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D1.50,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D1.50_s103,reference_inputs/D1.50_s103/config.json
+546,0546_D2.00_s101_local,core,six_policy_matched_comparison,D2.00,101,2.0,local,Local-only,,0.0,D2.00_s101,reference_inputs/D2.00_s101/config.json
+547,0547_D2.00_s101_lf,core,six_policy_matched_comparison,D2.00,101,2.0,lf,Local-first,,0.0,D2.00_s101,reference_inputs/D2.00_s101/config.json
+548,0548_D2.00_s101_eager,core,six_policy_matched_comparison,D2.00,101,2.0,eager,Eager,,0.0,D2.00_s101,reference_inputs/D2.00_s101/config.json
+549,0549_D2.00_s101_random,core,six_policy_matched_comparison,D2.00,101,2.0,random,Random,,0.0,D2.00_s101,reference_inputs/D2.00_s101/config.json
+550,0550_D2.00_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D2.00,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D2.00_s101,reference_inputs/D2.00_s101/config.json
+551,0551_D2.00_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D2.00,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D2.00_s101,reference_inputs/D2.00_s101/config.json
+552,0552_D2.00_s102_local,core,six_policy_matched_comparison,D2.00,102,2.0,local,Local-only,,0.0,D2.00_s102,reference_inputs/D2.00_s102/config.json
+553,0553_D2.00_s102_lf,core,six_policy_matched_comparison,D2.00,102,2.0,lf,Local-first,,0.0,D2.00_s102,reference_inputs/D2.00_s102/config.json
+554,0554_D2.00_s102_eager,core,six_policy_matched_comparison,D2.00,102,2.0,eager,Eager,,0.0,D2.00_s102,reference_inputs/D2.00_s102/config.json
+555,0555_D2.00_s102_random,core,six_policy_matched_comparison,D2.00,102,2.0,random,Random,,0.0,D2.00_s102,reference_inputs/D2.00_s102/config.json
+556,0556_D2.00_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D2.00,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D2.00_s102,reference_inputs/D2.00_s102/config.json
+557,0557_D2.00_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D2.00,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D2.00_s102,reference_inputs/D2.00_s102/config.json
+558,0558_D2.00_s103_local,core,six_policy_matched_comparison,D2.00,103,2.0,local,Local-only,,0.0,D2.00_s103,reference_inputs/D2.00_s103/config.json
+559,0559_D2.00_s103_lf,core,six_policy_matched_comparison,D2.00,103,2.0,lf,Local-first,,0.0,D2.00_s103,reference_inputs/D2.00_s103/config.json
+560,0560_D2.00_s103_eager,core,six_policy_matched_comparison,D2.00,103,2.0,eager,Eager,,0.0,D2.00_s103,reference_inputs/D2.00_s103/config.json
+561,0561_D2.00_s103_random,core,six_policy_matched_comparison,D2.00,103,2.0,random,Random,,0.0,D2.00_s103,reference_inputs/D2.00_s103/config.json
+562,0562_D2.00_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D2.00,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D2.00_s103,reference_inputs/D2.00_s103/config.json
+563,0563_D2.00_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D2.00,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D2.00_s103,reference_inputs/D2.00_s103/config.json
+564,0564_D+0.025_s101_local,core,six_policy_matched_comparison,D+0.025,101,2.0,local,Local-only,,0.0,D+0.025_s101,reference_inputs/D+0.025_s101/config.json
+565,0565_D+0.025_s101_lf,core,six_policy_matched_comparison,D+0.025,101,2.0,lf,Local-first,,0.0,D+0.025_s101,reference_inputs/D+0.025_s101/config.json
+566,0566_D+0.025_s101_eager,core,six_policy_matched_comparison,D+0.025,101,2.0,eager,Eager,,0.0,D+0.025_s101,reference_inputs/D+0.025_s101/config.json
+567,0567_D+0.025_s101_random,core,six_policy_matched_comparison,D+0.025,101,2.0,random,Random,,0.0,D+0.025_s101,reference_inputs/D+0.025_s101/config.json
+568,0568_D+0.025_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.025,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.025_s101,reference_inputs/D+0.025_s101/config.json
+569,0569_D+0.025_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.025,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.025_s101,reference_inputs/D+0.025_s101/config.json
+570,0570_D+0.025_s102_local,core,six_policy_matched_comparison,D+0.025,102,2.0,local,Local-only,,0.0,D+0.025_s102,reference_inputs/D+0.025_s102/config.json
+571,0571_D+0.025_s102_lf,core,six_policy_matched_comparison,D+0.025,102,2.0,lf,Local-first,,0.0,D+0.025_s102,reference_inputs/D+0.025_s102/config.json
+572,0572_D+0.025_s102_eager,core,six_policy_matched_comparison,D+0.025,102,2.0,eager,Eager,,0.0,D+0.025_s102,reference_inputs/D+0.025_s102/config.json
+573,0573_D+0.025_s102_random,core,six_policy_matched_comparison,D+0.025,102,2.0,random,Random,,0.0,D+0.025_s102,reference_inputs/D+0.025_s102/config.json
+574,0574_D+0.025_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.025,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.025_s102,reference_inputs/D+0.025_s102/config.json
+575,0575_D+0.025_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.025,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.025_s102,reference_inputs/D+0.025_s102/config.json
+576,0576_D+0.025_s103_local,core,six_policy_matched_comparison,D+0.025,103,2.0,local,Local-only,,0.0,D+0.025_s103,reference_inputs/D+0.025_s103/config.json
+577,0577_D+0.025_s103_lf,core,six_policy_matched_comparison,D+0.025,103,2.0,lf,Local-first,,0.0,D+0.025_s103,reference_inputs/D+0.025_s103/config.json
+578,0578_D+0.025_s103_eager,core,six_policy_matched_comparison,D+0.025,103,2.0,eager,Eager,,0.0,D+0.025_s103,reference_inputs/D+0.025_s103/config.json
+579,0579_D+0.025_s103_random,core,six_policy_matched_comparison,D+0.025,103,2.0,random,Random,,0.0,D+0.025_s103,reference_inputs/D+0.025_s103/config.json
+580,0580_D+0.025_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.025,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.025_s103,reference_inputs/D+0.025_s103/config.json
+581,0581_D+0.025_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.025,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.025_s103,reference_inputs/D+0.025_s103/config.json
+582,0582_D+0.05_s101_local,core,six_policy_matched_comparison,D+0.05,101,2.0,local,Local-only,,0.0,D+0.05_s101,reference_inputs/D+0.05_s101/config.json
+583,0583_D+0.05_s101_lf,core,six_policy_matched_comparison,D+0.05,101,2.0,lf,Local-first,,0.0,D+0.05_s101,reference_inputs/D+0.05_s101/config.json
+584,0584_D+0.05_s101_eager,core,six_policy_matched_comparison,D+0.05,101,2.0,eager,Eager,,0.0,D+0.05_s101,reference_inputs/D+0.05_s101/config.json
+585,0585_D+0.05_s101_random,core,six_policy_matched_comparison,D+0.05,101,2.0,random,Random,,0.0,D+0.05_s101,reference_inputs/D+0.05_s101/config.json
+586,0586_D+0.05_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.05,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.05_s101,reference_inputs/D+0.05_s101/config.json
+587,0587_D+0.05_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.05,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.05_s101,reference_inputs/D+0.05_s101/config.json
+588,0588_D+0.05_s102_local,core,six_policy_matched_comparison,D+0.05,102,2.0,local,Local-only,,0.0,D+0.05_s102,reference_inputs/D+0.05_s102/config.json
+589,0589_D+0.05_s102_lf,core,six_policy_matched_comparison,D+0.05,102,2.0,lf,Local-first,,0.0,D+0.05_s102,reference_inputs/D+0.05_s102/config.json
+590,0590_D+0.05_s102_eager,core,six_policy_matched_comparison,D+0.05,102,2.0,eager,Eager,,0.0,D+0.05_s102,reference_inputs/D+0.05_s102/config.json
+591,0591_D+0.05_s102_random,core,six_policy_matched_comparison,D+0.05,102,2.0,random,Random,,0.0,D+0.05_s102,reference_inputs/D+0.05_s102/config.json
+592,0592_D+0.05_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.05,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.05_s102,reference_inputs/D+0.05_s102/config.json
+593,0593_D+0.05_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.05,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.05_s102,reference_inputs/D+0.05_s102/config.json
+594,0594_D+0.05_s103_local,core,six_policy_matched_comparison,D+0.05,103,2.0,local,Local-only,,0.0,D+0.05_s103,reference_inputs/D+0.05_s103/config.json
+595,0595_D+0.05_s103_lf,core,six_policy_matched_comparison,D+0.05,103,2.0,lf,Local-first,,0.0,D+0.05_s103,reference_inputs/D+0.05_s103/config.json
+596,0596_D+0.05_s103_eager,core,six_policy_matched_comparison,D+0.05,103,2.0,eager,Eager,,0.0,D+0.05_s103,reference_inputs/D+0.05_s103/config.json
+597,0597_D+0.05_s103_random,core,six_policy_matched_comparison,D+0.05,103,2.0,random,Random,,0.0,D+0.05_s103,reference_inputs/D+0.05_s103/config.json
+598,0598_D+0.05_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.05,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.05_s103,reference_inputs/D+0.05_s103/config.json
+599,0599_D+0.05_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.05,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.05_s103,reference_inputs/D+0.05_s103/config.json
+600,0600_D+0.075_s101_local,core,six_policy_matched_comparison,D+0.075,101,2.0,local,Local-only,,0.0,D+0.075_s101,reference_inputs/D+0.075_s101/config.json
+601,0601_D+0.075_s101_lf,core,six_policy_matched_comparison,D+0.075,101,2.0,lf,Local-first,,0.0,D+0.075_s101,reference_inputs/D+0.075_s101/config.json
+602,0602_D+0.075_s101_eager,core,six_policy_matched_comparison,D+0.075,101,2.0,eager,Eager,,0.0,D+0.075_s101,reference_inputs/D+0.075_s101/config.json
+603,0603_D+0.075_s101_random,core,six_policy_matched_comparison,D+0.075,101,2.0,random,Random,,0.0,D+0.075_s101,reference_inputs/D+0.075_s101/config.json
+604,0604_D+0.075_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.075,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.075_s101,reference_inputs/D+0.075_s101/config.json
+605,0605_D+0.075_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.075,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.075_s101,reference_inputs/D+0.075_s101/config.json
+606,0606_D+0.075_s102_local,core,six_policy_matched_comparison,D+0.075,102,2.0,local,Local-only,,0.0,D+0.075_s102,reference_inputs/D+0.075_s102/config.json
+607,0607_D+0.075_s102_lf,core,six_policy_matched_comparison,D+0.075,102,2.0,lf,Local-first,,0.0,D+0.075_s102,reference_inputs/D+0.075_s102/config.json
+608,0608_D+0.075_s102_eager,core,six_policy_matched_comparison,D+0.075,102,2.0,eager,Eager,,0.0,D+0.075_s102,reference_inputs/D+0.075_s102/config.json
+609,0609_D+0.075_s102_random,core,six_policy_matched_comparison,D+0.075,102,2.0,random,Random,,0.0,D+0.075_s102,reference_inputs/D+0.075_s102/config.json
+610,0610_D+0.075_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.075,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.075_s102,reference_inputs/D+0.075_s102/config.json
+611,0611_D+0.075_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.075,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.075_s102,reference_inputs/D+0.075_s102/config.json
+612,0612_D+0.075_s103_local,core,six_policy_matched_comparison,D+0.075,103,2.0,local,Local-only,,0.0,D+0.075_s103,reference_inputs/D+0.075_s103/config.json
+613,0613_D+0.075_s103_lf,core,six_policy_matched_comparison,D+0.075,103,2.0,lf,Local-first,,0.0,D+0.075_s103,reference_inputs/D+0.075_s103/config.json
+614,0614_D+0.075_s103_eager,core,six_policy_matched_comparison,D+0.075,103,2.0,eager,Eager,,0.0,D+0.075_s103,reference_inputs/D+0.075_s103/config.json
+615,0615_D+0.075_s103_random,core,six_policy_matched_comparison,D+0.075,103,2.0,random,Random,,0.0,D+0.075_s103,reference_inputs/D+0.075_s103/config.json
+616,0616_D+0.075_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.075,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.075_s103,reference_inputs/D+0.075_s103/config.json
+617,0617_D+0.075_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.075,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.075_s103,reference_inputs/D+0.075_s103/config.json
+618,0618_D+0.10_s101_local,core,six_policy_matched_comparison,D+0.10,101,2.0,local,Local-only,,0.0,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+619,0619_D+0.10_s101_lf,core,six_policy_matched_comparison,D+0.10,101,2.0,lf,Local-first,,0.0,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+620,0620_D+0.10_s101_eager,core,six_policy_matched_comparison,D+0.10,101,2.0,eager,Eager,,0.0,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+621,0621_D+0.10_s101_random,core,six_policy_matched_comparison,D+0.10,101,2.0,random,Random,,0.0,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+622,0622_D+0.10_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+623,0623_D+0.10_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+624,0624_D+0.10_s102_local,core,six_policy_matched_comparison,D+0.10,102,2.0,local,Local-only,,0.0,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+625,0625_D+0.10_s102_lf,core,six_policy_matched_comparison,D+0.10,102,2.0,lf,Local-first,,0.0,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+626,0626_D+0.10_s102_eager,core,six_policy_matched_comparison,D+0.10,102,2.0,eager,Eager,,0.0,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+627,0627_D+0.10_s102_random,core,six_policy_matched_comparison,D+0.10,102,2.0,random,Random,,0.0,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+628,0628_D+0.10_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+629,0629_D+0.10_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+630,0630_D+0.10_s103_local,core,six_policy_matched_comparison,D+0.10,103,2.0,local,Local-only,,0.0,D+0.10_s103,reference_inputs/D+0.10_s103/config.json
+631,0631_D+0.10_s103_lf,core,six_policy_matched_comparison,D+0.10,103,2.0,lf,Local-first,,0.0,D+0.10_s103,reference_inputs/D+0.10_s103/config.json
+632,0632_D+0.10_s103_eager,core,six_policy_matched_comparison,D+0.10,103,2.0,eager,Eager,,0.0,D+0.10_s103,reference_inputs/D+0.10_s103/config.json
+633,0633_D+0.10_s103_random,core,six_policy_matched_comparison,D+0.10,103,2.0,random,Random,,0.0,D+0.10_s103,reference_inputs/D+0.10_s103/config.json
+634,0634_D+0.10_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s103,reference_inputs/D+0.10_s103/config.json
+635,0635_D+0.10_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s103,reference_inputs/D+0.10_s103/config.json
+636,0636_D+0.10_s104_local,core,six_policy_matched_comparison,D+0.10,104,2.0,local,Local-only,,0.0,D+0.10_s104,reference_inputs/D+0.10_s104/config.json
+637,0637_D+0.10_s104_lf,core,six_policy_matched_comparison,D+0.10,104,2.0,lf,Local-first,,0.0,D+0.10_s104,reference_inputs/D+0.10_s104/config.json
+638,0638_D+0.10_s104_eager,core,six_policy_matched_comparison,D+0.10,104,2.0,eager,Eager,,0.0,D+0.10_s104,reference_inputs/D+0.10_s104/config.json
+639,0639_D+0.10_s104_random,core,six_policy_matched_comparison,D+0.10,104,2.0,random,Random,,0.0,D+0.10_s104,reference_inputs/D+0.10_s104/config.json
+640,0640_D+0.10_s104_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,104,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s104,reference_inputs/D+0.10_s104/config.json
+641,0641_D+0.10_s104_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,104,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s104,reference_inputs/D+0.10_s104/config.json
+642,0642_D+0.10_s105_local,core,six_policy_matched_comparison,D+0.10,105,2.0,local,Local-only,,0.0,D+0.10_s105,reference_inputs/D+0.10_s105/config.json
+643,0643_D+0.10_s105_lf,core,six_policy_matched_comparison,D+0.10,105,2.0,lf,Local-first,,0.0,D+0.10_s105,reference_inputs/D+0.10_s105/config.json
+644,0644_D+0.10_s105_eager,core,six_policy_matched_comparison,D+0.10,105,2.0,eager,Eager,,0.0,D+0.10_s105,reference_inputs/D+0.10_s105/config.json
+645,0645_D+0.10_s105_random,core,six_policy_matched_comparison,D+0.10,105,2.0,random,Random,,0.0,D+0.10_s105,reference_inputs/D+0.10_s105/config.json
+646,0646_D+0.10_s105_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,105,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s105,reference_inputs/D+0.10_s105/config.json
+647,0647_D+0.10_s105_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,105,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s105,reference_inputs/D+0.10_s105/config.json
+648,0648_D+0.10_s106_local,core,six_policy_matched_comparison,D+0.10,106,2.0,local,Local-only,,0.0,D+0.10_s106,reference_inputs/D+0.10_s106/config.json
+649,0649_D+0.10_s106_lf,core,six_policy_matched_comparison,D+0.10,106,2.0,lf,Local-first,,0.0,D+0.10_s106,reference_inputs/D+0.10_s106/config.json
+650,0650_D+0.10_s106_eager,core,six_policy_matched_comparison,D+0.10,106,2.0,eager,Eager,,0.0,D+0.10_s106,reference_inputs/D+0.10_s106/config.json
+651,0651_D+0.10_s106_random,core,six_policy_matched_comparison,D+0.10,106,2.0,random,Random,,0.0,D+0.10_s106,reference_inputs/D+0.10_s106/config.json
+652,0652_D+0.10_s106_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,106,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s106,reference_inputs/D+0.10_s106/config.json
+653,0653_D+0.10_s106_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,106,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s106,reference_inputs/D+0.10_s106/config.json
+654,0654_D+0.10_s107_local,core,six_policy_matched_comparison,D+0.10,107,2.0,local,Local-only,,0.0,D+0.10_s107,reference_inputs/D+0.10_s107/config.json
+655,0655_D+0.10_s107_lf,core,six_policy_matched_comparison,D+0.10,107,2.0,lf,Local-first,,0.0,D+0.10_s107,reference_inputs/D+0.10_s107/config.json
+656,0656_D+0.10_s107_eager,core,six_policy_matched_comparison,D+0.10,107,2.0,eager,Eager,,0.0,D+0.10_s107,reference_inputs/D+0.10_s107/config.json
+657,0657_D+0.10_s107_random,core,six_policy_matched_comparison,D+0.10,107,2.0,random,Random,,0.0,D+0.10_s107,reference_inputs/D+0.10_s107/config.json
+658,0658_D+0.10_s107_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,107,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s107,reference_inputs/D+0.10_s107/config.json
+659,0659_D+0.10_s107_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,107,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s107,reference_inputs/D+0.10_s107/config.json
+660,0660_D+0.10_s108_local,core,six_policy_matched_comparison,D+0.10,108,2.0,local,Local-only,,0.0,D+0.10_s108,reference_inputs/D+0.10_s108/config.json
+661,0661_D+0.10_s108_lf,core,six_policy_matched_comparison,D+0.10,108,2.0,lf,Local-first,,0.0,D+0.10_s108,reference_inputs/D+0.10_s108/config.json
+662,0662_D+0.10_s108_eager,core,six_policy_matched_comparison,D+0.10,108,2.0,eager,Eager,,0.0,D+0.10_s108,reference_inputs/D+0.10_s108/config.json
+663,0663_D+0.10_s108_random,core,six_policy_matched_comparison,D+0.10,108,2.0,random,Random,,0.0,D+0.10_s108,reference_inputs/D+0.10_s108/config.json
+664,0664_D+0.10_s108_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,108,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s108,reference_inputs/D+0.10_s108/config.json
+665,0665_D+0.10_s108_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,108,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s108,reference_inputs/D+0.10_s108/config.json
+666,0666_D+0.10_s109_local,core,six_policy_matched_comparison,D+0.10,109,2.0,local,Local-only,,0.0,D+0.10_s109,reference_inputs/D+0.10_s109/config.json
+667,0667_D+0.10_s109_lf,core,six_policy_matched_comparison,D+0.10,109,2.0,lf,Local-first,,0.0,D+0.10_s109,reference_inputs/D+0.10_s109/config.json
+668,0668_D+0.10_s109_eager,core,six_policy_matched_comparison,D+0.10,109,2.0,eager,Eager,,0.0,D+0.10_s109,reference_inputs/D+0.10_s109/config.json
+669,0669_D+0.10_s109_random,core,six_policy_matched_comparison,D+0.10,109,2.0,random,Random,,0.0,D+0.10_s109,reference_inputs/D+0.10_s109/config.json
+670,0670_D+0.10_s109_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,109,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s109,reference_inputs/D+0.10_s109/config.json
+671,0671_D+0.10_s109_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,109,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s109,reference_inputs/D+0.10_s109/config.json
+672,0672_D+0.10_s110_local,core,six_policy_matched_comparison,D+0.10,110,2.0,local,Local-only,,0.0,D+0.10_s110,reference_inputs/D+0.10_s110/config.json
+673,0673_D+0.10_s110_lf,core,six_policy_matched_comparison,D+0.10,110,2.0,lf,Local-first,,0.0,D+0.10_s110,reference_inputs/D+0.10_s110/config.json
+674,0674_D+0.10_s110_eager,core,six_policy_matched_comparison,D+0.10,110,2.0,eager,Eager,,0.0,D+0.10_s110,reference_inputs/D+0.10_s110/config.json
+675,0675_D+0.10_s110_random,core,six_policy_matched_comparison,D+0.10,110,2.0,random,Random,,0.0,D+0.10_s110,reference_inputs/D+0.10_s110/config.json
+676,0676_D+0.10_s110_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.10,110,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.10_s110,reference_inputs/D+0.10_s110/config.json
+677,0677_D+0.10_s110_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.10,110,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.10_s110,reference_inputs/D+0.10_s110/config.json
+678,0678_D+0.15_s101_local,core,six_policy_matched_comparison,D+0.15,101,2.0,local,Local-only,,0.0,D+0.15_s101,reference_inputs/D+0.15_s101/config.json
+679,0679_D+0.15_s101_lf,core,six_policy_matched_comparison,D+0.15,101,2.0,lf,Local-first,,0.0,D+0.15_s101,reference_inputs/D+0.15_s101/config.json
+680,0680_D+0.15_s101_eager,core,six_policy_matched_comparison,D+0.15,101,2.0,eager,Eager,,0.0,D+0.15_s101,reference_inputs/D+0.15_s101/config.json
+681,0681_D+0.15_s101_random,core,six_policy_matched_comparison,D+0.15,101,2.0,random,Random,,0.0,D+0.15_s101,reference_inputs/D+0.15_s101/config.json
+682,0682_D+0.15_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.15,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.15_s101,reference_inputs/D+0.15_s101/config.json
+683,0683_D+0.15_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.15,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.15_s101,reference_inputs/D+0.15_s101/config.json
+684,0684_D+0.15_s102_local,core,six_policy_matched_comparison,D+0.15,102,2.0,local,Local-only,,0.0,D+0.15_s102,reference_inputs/D+0.15_s102/config.json
+685,0685_D+0.15_s102_lf,core,six_policy_matched_comparison,D+0.15,102,2.0,lf,Local-first,,0.0,D+0.15_s102,reference_inputs/D+0.15_s102/config.json
+686,0686_D+0.15_s102_eager,core,six_policy_matched_comparison,D+0.15,102,2.0,eager,Eager,,0.0,D+0.15_s102,reference_inputs/D+0.15_s102/config.json
+687,0687_D+0.15_s102_random,core,six_policy_matched_comparison,D+0.15,102,2.0,random,Random,,0.0,D+0.15_s102,reference_inputs/D+0.15_s102/config.json
+688,0688_D+0.15_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.15,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.15_s102,reference_inputs/D+0.15_s102/config.json
+689,0689_D+0.15_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.15,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.15_s102,reference_inputs/D+0.15_s102/config.json
+690,0690_D+0.15_s103_local,core,six_policy_matched_comparison,D+0.15,103,2.0,local,Local-only,,0.0,D+0.15_s103,reference_inputs/D+0.15_s103/config.json
+691,0691_D+0.15_s103_lf,core,six_policy_matched_comparison,D+0.15,103,2.0,lf,Local-first,,0.0,D+0.15_s103,reference_inputs/D+0.15_s103/config.json
+692,0692_D+0.15_s103_eager,core,six_policy_matched_comparison,D+0.15,103,2.0,eager,Eager,,0.0,D+0.15_s103,reference_inputs/D+0.15_s103/config.json
+693,0693_D+0.15_s103_random,core,six_policy_matched_comparison,D+0.15,103,2.0,random,Random,,0.0,D+0.15_s103,reference_inputs/D+0.15_s103/config.json
+694,0694_D+0.15_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.15,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.15_s103,reference_inputs/D+0.15_s103/config.json
+695,0695_D+0.15_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.15,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.15_s103,reference_inputs/D+0.15_s103/config.json
+696,0696_D+0.20_s101_local,core,six_policy_matched_comparison,D+0.20,101,2.0,local,Local-only,,0.0,D+0.20_s101,reference_inputs/D+0.20_s101/config.json
+697,0697_D+0.20_s101_lf,core,six_policy_matched_comparison,D+0.20,101,2.0,lf,Local-first,,0.0,D+0.20_s101,reference_inputs/D+0.20_s101/config.json
+698,0698_D+0.20_s101_eager,core,six_policy_matched_comparison,D+0.20,101,2.0,eager,Eager,,0.0,D+0.20_s101,reference_inputs/D+0.20_s101/config.json
+699,0699_D+0.20_s101_random,core,six_policy_matched_comparison,D+0.20,101,2.0,random,Random,,0.0,D+0.20_s101,reference_inputs/D+0.20_s101/config.json
+700,0700_D+0.20_s101_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.20,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.20_s101,reference_inputs/D+0.20_s101/config.json
+701,0701_D+0.20_s101_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.20,101,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.20_s101,reference_inputs/D+0.20_s101/config.json
+702,0702_D+0.20_s102_local,core,six_policy_matched_comparison,D+0.20,102,2.0,local,Local-only,,0.0,D+0.20_s102,reference_inputs/D+0.20_s102/config.json
+703,0703_D+0.20_s102_lf,core,six_policy_matched_comparison,D+0.20,102,2.0,lf,Local-first,,0.0,D+0.20_s102,reference_inputs/D+0.20_s102/config.json
+704,0704_D+0.20_s102_eager,core,six_policy_matched_comparison,D+0.20,102,2.0,eager,Eager,,0.0,D+0.20_s102,reference_inputs/D+0.20_s102/config.json
+705,0705_D+0.20_s102_random,core,six_policy_matched_comparison,D+0.20,102,2.0,random,Random,,0.0,D+0.20_s102,reference_inputs/D+0.20_s102/config.json
+706,0706_D+0.20_s102_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.20,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.20_s102,reference_inputs/D+0.20_s102/config.json
+707,0707_D+0.20_s102_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.20,102,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.20_s102,reference_inputs/D+0.20_s102/config.json
+708,0708_D+0.20_s103_local,core,six_policy_matched_comparison,D+0.20,103,2.0,local,Local-only,,0.0,D+0.20_s103,reference_inputs/D+0.20_s103/config.json
+709,0709_D+0.20_s103_lf,core,six_policy_matched_comparison,D+0.20,103,2.0,lf,Local-first,,0.0,D+0.20_s103,reference_inputs/D+0.20_s103/config.json
+710,0710_D+0.20_s103_eager,core,six_policy_matched_comparison,D+0.20,103,2.0,eager,Eager,,0.0,D+0.20_s103,reference_inputs/D+0.20_s103/config.json
+711,0711_D+0.20_s103_random,core,six_policy_matched_comparison,D+0.20,103,2.0,random,Random,,0.0,D+0.20_s103,reference_inputs/D+0.20_s103/config.json
+712,0712_D+0.20_s103_mpo_route_demand_4q,core,six_policy_matched_comparison,D+0.20,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.0,D+0.20_s103,reference_inputs/D+0.20_s103/config.json
+713,0713_D+0.20_s103_mpo_no_protection_wait,core,six_policy_matched_comparison,D+0.20,103,2.0,mpo_no_protection_wait,MPO-NoProtection-Wait,,0.0,D+0.20_s103,reference_inputs/D+0.20_s103/config.json
+714,0714_A2_s101_mpo_route_lf_4q,support,demand_gate_ablation,A2,101,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s101,reference_inputs/A2_s101/config.json
+715,0715_A2_s102_mpo_route_lf_4q,support,demand_gate_ablation,A2,102,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s102,reference_inputs/A2_s102/config.json
+716,0716_A2_s103_mpo_route_lf_4q,support,demand_gate_ablation,A2,103,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s103,reference_inputs/A2_s103/config.json
+717,0717_A2_s104_mpo_route_lf_4q,support,demand_gate_ablation,A2,104,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s104,reference_inputs/A2_s104/config.json
+718,0718_A2_s105_mpo_route_lf_4q,support,demand_gate_ablation,A2,105,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s105,reference_inputs/A2_s105/config.json
+719,0719_A2_s106_mpo_route_lf_4q,support,demand_gate_ablation,A2,106,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s106,reference_inputs/A2_s106/config.json
+720,0720_A2_s107_mpo_route_lf_4q,support,demand_gate_ablation,A2,107,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s107,reference_inputs/A2_s107/config.json
+721,0721_A2_s108_mpo_route_lf_4q,support,demand_gate_ablation,A2,108,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s108,reference_inputs/A2_s108/config.json
+722,0722_A2_s109_mpo_route_lf_4q,support,demand_gate_ablation,A2,109,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s109,reference_inputs/A2_s109/config.json
+723,0723_A2_s110_mpo_route_lf_4q,support,demand_gate_ablation,A2,110,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,A2_s110,reference_inputs/A2_s110/config.json
+724,0724_B90_s101_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,101,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s101,reference_inputs/B90_s101/config.json
+725,0725_B90_s101_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,101,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s101,reference_inputs/B90_s101/config.json
+726,0726_B90_s101_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,101,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s101,reference_inputs/B90_s101/config.json
+727,0727_B90_s101_mpo_route_lf_4q,support,demand_gate_ablation,B90,101,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s101,reference_inputs/B90_s101/config.json
+728,0728_B90_s101_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,101,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s101,reference_inputs/B90_s101/config.json
+729,0729_B90_s101_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,101,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s101,reference_inputs/B90_s101/config.json
+730,0730_B90_s101_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,101,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s101,reference_inputs/B90_s101/config.json
+731,0731_B90_s101_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,101,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s101,reference_inputs/B90_s101/config.json
+732,0732_B90_s102_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,102,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s102,reference_inputs/B90_s102/config.json
+733,0733_B90_s102_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,102,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s102,reference_inputs/B90_s102/config.json
+734,0734_B90_s102_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,102,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s102,reference_inputs/B90_s102/config.json
+735,0735_B90_s102_mpo_route_lf_4q,support,demand_gate_ablation,B90,102,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s102,reference_inputs/B90_s102/config.json
+736,0736_B90_s102_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,102,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s102,reference_inputs/B90_s102/config.json
+737,0737_B90_s102_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,102,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s102,reference_inputs/B90_s102/config.json
+738,0738_B90_s102_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,102,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s102,reference_inputs/B90_s102/config.json
+739,0739_B90_s102_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,102,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s102,reference_inputs/B90_s102/config.json
+740,0740_B90_s103_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,103,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s103,reference_inputs/B90_s103/config.json
+741,0741_B90_s103_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,103,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s103,reference_inputs/B90_s103/config.json
+742,0742_B90_s103_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,103,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s103,reference_inputs/B90_s103/config.json
+743,0743_B90_s103_mpo_route_lf_4q,support,demand_gate_ablation,B90,103,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s103,reference_inputs/B90_s103/config.json
+744,0744_B90_s103_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,103,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s103,reference_inputs/B90_s103/config.json
+745,0745_B90_s103_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,103,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s103,reference_inputs/B90_s103/config.json
+746,0746_B90_s103_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,103,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s103,reference_inputs/B90_s103/config.json
+747,0747_B90_s103_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,103,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s103,reference_inputs/B90_s103/config.json
+748,0748_B90_s104_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,104,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s104,reference_inputs/B90_s104/config.json
+749,0749_B90_s104_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,104,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s104,reference_inputs/B90_s104/config.json
+750,0750_B90_s104_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,104,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s104,reference_inputs/B90_s104/config.json
+751,0751_B90_s104_mpo_route_lf_4q,support,demand_gate_ablation,B90,104,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s104,reference_inputs/B90_s104/config.json
+752,0752_B90_s104_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,104,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s104,reference_inputs/B90_s104/config.json
+753,0753_B90_s104_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,104,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s104,reference_inputs/B90_s104/config.json
+754,0754_B90_s104_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,104,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s104,reference_inputs/B90_s104/config.json
+755,0755_B90_s104_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,104,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s104,reference_inputs/B90_s104/config.json
+756,0756_B90_s105_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,105,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s105,reference_inputs/B90_s105/config.json
+757,0757_B90_s105_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,105,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s105,reference_inputs/B90_s105/config.json
+758,0758_B90_s105_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,105,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s105,reference_inputs/B90_s105/config.json
+759,0759_B90_s105_mpo_route_lf_4q,support,demand_gate_ablation,B90,105,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s105,reference_inputs/B90_s105/config.json
+760,0760_B90_s105_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,105,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s105,reference_inputs/B90_s105/config.json
+761,0761_B90_s105_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,105,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s105,reference_inputs/B90_s105/config.json
+762,0762_B90_s105_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,105,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s105,reference_inputs/B90_s105/config.json
+763,0763_B90_s105_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,105,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s105,reference_inputs/B90_s105/config.json
+764,0764_B90_s106_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,106,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s106,reference_inputs/B90_s106/config.json
+765,0765_B90_s106_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,106,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s106,reference_inputs/B90_s106/config.json
+766,0766_B90_s106_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,106,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s106,reference_inputs/B90_s106/config.json
+767,0767_B90_s106_mpo_route_lf_4q,support,demand_gate_ablation,B90,106,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s106,reference_inputs/B90_s106/config.json
+768,0768_B90_s106_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,106,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s106,reference_inputs/B90_s106/config.json
+769,0769_B90_s106_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,106,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s106,reference_inputs/B90_s106/config.json
+770,0770_B90_s106_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,106,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s106,reference_inputs/B90_s106/config.json
+771,0771_B90_s106_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,106,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s106,reference_inputs/B90_s106/config.json
+772,0772_B90_s107_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,107,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s107,reference_inputs/B90_s107/config.json
+773,0773_B90_s107_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,107,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s107,reference_inputs/B90_s107/config.json
+774,0774_B90_s107_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,107,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s107,reference_inputs/B90_s107/config.json
+775,0775_B90_s107_mpo_route_lf_4q,support,demand_gate_ablation,B90,107,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s107,reference_inputs/B90_s107/config.json
+776,0776_B90_s107_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,107,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s107,reference_inputs/B90_s107/config.json
+777,0777_B90_s107_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,107,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s107,reference_inputs/B90_s107/config.json
+778,0778_B90_s107_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,107,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s107,reference_inputs/B90_s107/config.json
+779,0779_B90_s107_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,107,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s107,reference_inputs/B90_s107/config.json
+780,0780_B90_s108_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,108,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s108,reference_inputs/B90_s108/config.json
+781,0781_B90_s108_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,108,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s108,reference_inputs/B90_s108/config.json
+782,0782_B90_s108_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,108,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s108,reference_inputs/B90_s108/config.json
+783,0783_B90_s108_mpo_route_lf_4q,support,demand_gate_ablation,B90,108,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s108,reference_inputs/B90_s108/config.json
+784,0784_B90_s108_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,108,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s108,reference_inputs/B90_s108/config.json
+785,0785_B90_s108_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,108,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s108,reference_inputs/B90_s108/config.json
+786,0786_B90_s108_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,108,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s108,reference_inputs/B90_s108/config.json
+787,0787_B90_s108_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,108,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s108,reference_inputs/B90_s108/config.json
+788,0788_B90_s109_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,109,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s109,reference_inputs/B90_s109/config.json
+789,0789_B90_s109_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,109,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s109,reference_inputs/B90_s109/config.json
+790,0790_B90_s109_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,109,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s109,reference_inputs/B90_s109/config.json
+791,0791_B90_s109_mpo_route_lf_4q,support,demand_gate_ablation,B90,109,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s109,reference_inputs/B90_s109/config.json
+792,0792_B90_s109_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,109,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s109,reference_inputs/B90_s109/config.json
+793,0793_B90_s109_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,109,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s109,reference_inputs/B90_s109/config.json
+794,0794_B90_s109_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,109,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s109,reference_inputs/B90_s109/config.json
+795,0795_B90_s109_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,109,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s109,reference_inputs/B90_s109/config.json
+796,0796_B90_s110_mpo_route_demand_q005,support,ranking_and_quota_ablation,B90,110,2.0,mpo_route_demand_q005,mpo_route_demand_q005,0.005,0.0,B90_s110,reference_inputs/B90_s110/config.json
+797,0797_B90_s110_mpo_route_demand_q020,support,ranking_and_quota_ablation,B90,110,2.0,mpo_route_demand_q020,mpo_route_demand_q020,0.02,0.0,B90_s110,reference_inputs/B90_s110/config.json
+798,0798_B90_s110_mpo_route_demand_q050,support,ranking_and_quota_ablation,B90,110,2.0,mpo_route_demand_q050,mpo_route_demand_q050,0.05,0.0,B90_s110,reference_inputs/B90_s110/config.json
+799,0799_B90_s110_mpo_route_lf_4q,support,demand_gate_ablation,B90,110,2.0,mpo_route_lf_4q,Route-aware Local-first,0.01,0.0,B90_s110,reference_inputs/B90_s110/config.json
+800,0800_B90_s110_mpo_route_random_q005,support,ranking_and_quota_ablation,B90,110,2.0,mpo_route_random_q005,mpo_route_random_q005,0.005,0.0,B90_s110,reference_inputs/B90_s110/config.json
+801,0801_B90_s110_mpo_route_random_q010,support,ranking_and_quota_ablation,B90,110,2.0,mpo_route_random_q010,mpo_route_random_q010,0.01,0.0,B90_s110,reference_inputs/B90_s110/config.json
+802,0802_B90_s110_mpo_route_random_q020,support,ranking_and_quota_ablation,B90,110,2.0,mpo_route_random_q020,mpo_route_random_q020,0.02,0.0,B90_s110,reference_inputs/B90_s110/config.json
+803,0803_B90_s110_mpo_route_random_q050,support,ranking_and_quota_ablation,B90,110,2.0,mpo_route_random_q050,mpo_route_random_q050,0.05,0.0,B90_s110,reference_inputs/B90_s110/config.json
+804,0804_B90_s104_route_aware_eager,support,readiness_mechanism_control,B90,104,2.0,route_aware_eager,Route-aware Eager,,0.0,B90_s104,reference_inputs/B90_s104/config.json
+805,0805_B90_s105_route_aware_eager,support,readiness_mechanism_control,B90,105,2.0,route_aware_eager,Route-aware Eager,,0.0,B90_s105,reference_inputs/B90_s105/config.json
+806,0806_B90_s106_route_aware_eager,support,readiness_mechanism_control,B90,106,2.0,route_aware_eager,Route-aware Eager,,0.0,B90_s106,reference_inputs/B90_s106/config.json
+807,0807_C0.20_s104_route_aware_eager,support,readiness_mechanism_control,C0.20,104,1.0,route_aware_eager,Route-aware Eager,,0.0,C0.20_s104,reference_inputs/C0.20_s104/config.json
+808,0808_C0.20_s105_route_aware_eager,support,readiness_mechanism_control,C0.20,105,1.0,route_aware_eager,Route-aware Eager,,0.0,C0.20_s105,reference_inputs/C0.20_s105/config.json
+809,0809_C0.20_s106_route_aware_eager,support,readiness_mechanism_control,C0.20,106,1.0,route_aware_eager,Route-aware Eager,,0.0,C0.20_s106,reference_inputs/C0.20_s106/config.json
+810,0810_D+0.10_s104_route_aware_eager,support,readiness_mechanism_control,D+0.10,104,2.0,route_aware_eager,Route-aware Eager,,0.0,D+0.10_s104,reference_inputs/D+0.10_s104/config.json
+811,0811_D+0.10_s105_route_aware_eager,support,readiness_mechanism_control,D+0.10,105,2.0,route_aware_eager,Route-aware Eager,,0.0,D+0.10_s105,reference_inputs/D+0.10_s105/config.json
+812,0812_D+0.10_s106_route_aware_eager,support,readiness_mechanism_control,D+0.10,106,2.0,route_aware_eager,Route-aware Eager,,0.0,D+0.10_s106,reference_inputs/D+0.10_s106/config.json
+813,0813_B90_s101_mpo_route_demand_4q_delay020ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,B90,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.02,B90_s101,reference_inputs/B90_s101/config.json
+814,0814_B90_s101_mpo_route_demand_4q_delay050ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,B90,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.05,B90_s101,reference_inputs/B90_s101/config.json
+815,0815_B90_s102_mpo_route_demand_4q_delay020ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,B90,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.02,B90_s102,reference_inputs/B90_s102/config.json
+816,0816_B90_s102_mpo_route_demand_4q_delay050ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,B90,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.05,B90_s102,reference_inputs/B90_s102/config.json
+817,0817_B90_s103_mpo_route_demand_4q_delay020ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,B90,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.02,B90_s103,reference_inputs/B90_s103/config.json
+818,0818_B90_s103_mpo_route_demand_4q_delay050ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,B90,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.05,B90_s103,reference_inputs/B90_s103/config.json
+819,0819_D+0.10_s101_mpo_route_demand_4q_delay020ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,D+0.10,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.02,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+820,0820_D+0.10_s101_mpo_route_demand_4q_delay050ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,D+0.10,101,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.05,D+0.10_s101,reference_inputs/D+0.10_s101/config.json
+821,0821_D+0.10_s102_mpo_route_demand_4q_delay020ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,D+0.10,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.02,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+822,0822_D+0.10_s102_mpo_route_demand_4q_delay050ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,D+0.10,102,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.05,D+0.10_s102,reference_inputs/D+0.10_s102/config.json
+823,0823_D+0.10_s103_mpo_route_demand_4q_delay020ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,D+0.10,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.02,D+0.10_s103,reference_inputs/D+0.10_s103/config.json
+824,0824_D+0.10_s103_mpo_route_demand_4q_delay050ms,delay,fresh_quote_fixed_stage_overhead_sensitivity,D+0.10,103,2.0,mpo_route_demand_4q,Protected MPO,0.01,0.05,D+0.10_s103,reference_inputs/D+0.10_s103/config.json

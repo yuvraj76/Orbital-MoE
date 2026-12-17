@@ -1,0 +1,8 @@
+# Dependencies declared by the supplied extraction source.
+# These are compatibility lower bounds; use a separate extraction environment.
+torch>=2.2
+transformers>=4.41
+accelerate>=0.30
+bitsandbytes>=0.43
+datasets>=2.19
+sentencepiece>=0.2

@@ -1,0 +1,135 @@
+{
+  "baseline_catalog_sha256": "012168214a1c7441c834353e0ca073f1228de16b067263383ce73a0a9aea6735",
+  "catalog_sha256": "03dbe2425186740ff6762315e83d69a286ef2d611c2013eab46d4e87e7815332",
+  "files": {
+    "PLAN.json": {
+      "bytes": 751707,
+      "sha256": "04b4dc69f507317343ec7233311f5a551c0db98592375558d8eb9f30b2831f07",
+      "source_member": "PLAN.json",
+      "source_member_sha256": "04b4dc69f507317343ec7233311f5a551c0db98592375558d8eb9f30b2831f07",
+      "transformations": []
+    },
+    "analysis/link_resources.csv.gz": {
+      "bytes": 2605434,
+      "rows": 39732,
+      "sha256": "966d5aa34b9b668067fb066f10c7f6f20e227d9837fce42db5fb363895172dac",
+      "source_member": "analysis/link_resources.csv.gz",
+      "source_member_sha256": "966d5aa34b9b668067fb066f10c7f6f20e227d9837fce42db5fb363895172dac",
+      "transformations": []
+    },
+    "analysis/node_resources.csv.gz": {
+      "bytes": 2446404,
+      "rows": 19866,
+      "sha256": "883abbdf4554a3db5a6c865ac62b08602f8a53fbcc79fcf74658ad069a0be86a",
+      "source_member": "analysis/node_resources.csv.gz",
+      "source_member_sha256": "883abbdf4554a3db5a6c865ac62b08602f8a53fbcc79fcf74658ad069a0be86a",
+      "transformations": []
+    },
+    "analysis/policy_counters.csv": {
+      "bytes": 702137,
+      "rows": 4214,
+      "sha256": "4b48970cf9775d4a7d207c48710c04676905b6ee16c58654f85f65ec653a4bec",
+      "source_member": "analysis/policy_counters.csv",
+      "source_member_sha256": "4b48970cf9775d4a7d207c48710c04676905b6ee16c58654f85f65ec653a4bec",
+      "transformations": []
+    },
+    "analysis/provider_resources.csv": {
+      "bytes": 278183,
+      "rows": 903,
+      "sha256": "8306e12910442d3899a852215a88ab86d99d63b58654e965655b530b51c69fec",
+      "source_member": "analysis/provider_resources.csv",
+      "source_member_sha256": "8306e12910442d3899a852215a88ab86d99d63b58654e965655b530b51c69fec",
+      "transformations": []
+    },
+    "analysis/request_records.csv.gz": {
+      "bytes": 6611524,
+      "rows": 157025,
+      "sha256": "d5ef1fb80fb95f26cbd9135f34a56f045c386486c711c797b3a3fafbcc891543",
+      "source_member": "analysis/request_records.csv.gz",
+      "source_member_sha256": "d5ef1fb80fb95f26cbd9135f34a56f045c386486c711c797b3a3fafbcc891543",
+      "transformations": []
+    },
+    "analysis/service.csv": {
+      "bytes": 267859,
+      "rows": 1204,
+      "sha256": "d2e20ddf8ea53483cfe335d7c4c976b2611c44a863261375993b52ef7ba55017",
+      "source_member": "analysis/service.csv",
+      "source_member_sha256": "d2e20ddf8ea53483cfe335d7c4c976b2611c44a863261375993b52ef7ba55017",
+      "transformations": []
+    },
+    "analysis/system_costs.csv": {
+      "bytes": 121969,
+      "rows": 301,
+      "sha256": "52f5fd346e91740a437cbd229702ef81c1a559ee1e6c6920185dbb49b9e4504e",
+      "source_member": "analysis/system_costs.csv",
+      "source_member_sha256": "52f5fd346e91740a437cbd229702ef81c1a559ee1e6c6920185dbb49b9e4504e",
+      "transformations": []
+    },
+    "paper_10seeds/cell_provenance.csv": {
+      "bytes": 122074,
+      "rows": 580,
+      "sha256": "c19733675f15984e14ff98141b958daaace008ce3d571b25fa2bd4ac57410df1",
+      "source_member": "paper_10seeds/cell_provenance.csv",
+      "source_member_sha256": "c19733675f15984e14ff98141b958daaace008ce3d571b25fa2bd4ac57410df1",
+      "transformations": []
+    },
+    "paper_10seeds/paired_contrasts.csv": {
+      "bytes": 22190,
+      "rows": 160,
+      "sha256": "75e832608428e8d7607024c283cb430f1179ab5199346bde62fc5438f600769d",
+      "source_member": "paper_10seeds/paired_contrasts.csv",
+      "source_member_sha256": "75e832608428e8d7607024c283cb430f1179ab5199346bde62fc5438f600769d",
+      "transformations": []
+    },
+    "paper_10seeds/seed_metrics.csv": {
+      "bytes": 85383,
+      "rows": 580,
+      "sha256": "6d02b0671afa618a6809f5178d14654266382c4f753d2169ff9e6af8ac67d83a",
+      "source_member": "paper_10seeds/seed_metrics.csv",
+      "source_member_sha256": "6d02b0671afa618a6809f5178d14654266382c4f753d2169ff9e6af8ac67d83a",
+      "transformations": []
+    },
+    "paper_10seeds/ten_seed_summary.csv": {
+      "bytes": 28220,
+      "rows": 232,
+      "sha256": "8a99ce2c2fb352873f06dc7e9dacba68667b8d643bd9439405bc52b432b85a35",
+      "source_member": "paper_10seeds/ten_seed_summary.csv",
+      "source_member_sha256": "8a99ce2c2fb352873f06dc7e9dacba68667b8d643bd9439405bc52b432b85a35",
+      "transformations": []
+    }
+  },
+  "parent_source_sha256": "ad90a42869eeccbb1a3bea02ff9ffd118af195ea6a0055e39bc2abb8c2fb48b9",
+  "schema": "orbital_moe_retained_study_records_v1",
+  "scope": {
+    "evidence_kind": "retained per-request and per-resource summaries plus source-bound cell tables",
+    "link_records": 39732,
+    "native_cell_receipts_included": false,
+    "native_event_histories_revalidated": false,
+    "new_simulations_executed": false,
+    "node_records": 19866,
+    "paired_contrasts": 160,
+    "per_request_records": 157025,
+    "raw_activity_event_streams_included": false,
+    "record_level_cells": 301,
+    "retained_baseline_cells": 237,
+    "retained_figure2_cells": 42,
+    "ten_seed_cells": 580,
+    "ten_seed_metric_summaries": 232
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "source_archive_member_manifest_sha256": "f9c51d844ff9a0047e8cd5140c2f1340c8dc4eb5417639fd362e99780f165246",
+  "source_paper_ready_sha256": "e28e5d504ceb9a08148767f5f2b5eb4efcb07360b003714ad67e649bd11f8fca",
+  "source_plan_sha256": "57db56d5d365c2741288160aba5957d5eeebd9a3457082a4181d086fe2a77af3",
+  "source_release_sha256": "8269b73490c3bee590e4b34fd23357760f05886de54da46d5a01075bbaf68591"
+}

@@ -1,0 +1,48 @@
+name: Reproduce paper results
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13"]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check the full distribution
+        run: python -B verify_package.py --strict
+      - name: Recompute results and test all policies
+        run: python -B reproduce_paper.py --output "$RUNNER_TEMP/numbers" --smoke
+      - name: Render the paper figures
+        if: matrix.python == '3.12'
+        run: |
+          python -m pip install -r paper/requirements.txt
+          python -B reproduce_paper.py --output "$RUNNER_TEMP/plots" --plots
+      - name: Test paper workflows
+        run: python -B -m unittest discover -s paper/tests -v
+      - name: Test simulator
+        working-directory: simulator
+        run: python -B -m unittest discover -s tests -v
+      - name: Test study
+        working-directory: study
+        run: python -B -m unittest discover -s tests -v
+      - name: Check for source changes
+        run: |
+          python -B verify_package.py --strict
+          git diff --exit-code

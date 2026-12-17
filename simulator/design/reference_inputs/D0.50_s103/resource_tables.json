@@ -1,0 +1,3075 @@
+{
+  "controllers": {
+    "0": 0,
+    "1": 22,
+    "2": 44
+  },
+  "links": [
+    {
+      "bandwidth_mbps": 599.0133728571407,
+      "kind": "intra_plane",
+      "link_id": 0,
+      "propagation_s": 0.003,
+      "u": 0,
+      "v": 1
+    },
+    {
+      "bandwidth_mbps": 412.9353946361674,
+      "kind": "intra_plane",
+      "link_id": 1,
+      "propagation_s": 0.003,
+      "u": 0,
+      "v": 10
+    },
+    {
+      "bandwidth_mbps": 258.6685777921192,
+      "kind": "inter_plane",
+      "link_id": 2,
+      "propagation_s": 0.003,
+      "u": 0,
+      "v": 11
+    },
+    {
+      "bandwidth_mbps": 269.6219482745919,
+      "kind": "inter_plane",
+      "link_id": 3,
+      "propagation_s": 0.003,
+      "u": 0,
+      "v": 55
+    },
+    {
+      "bandwidth_mbps": 506.4319631496039,
+      "kind": "intra_plane",
+      "link_id": 4,
+      "propagation_s": 0.003,
+      "u": 1,
+      "v": 2
+    },
+    {
+      "bandwidth_mbps": 222.45766055591284,
+      "kind": "inter_plane",
+      "link_id": 5,
+      "propagation_s": 0.003,
+      "u": 1,
+      "v": 12
+    },
+    {
+      "bandwidth_mbps": 202.59517065412385,
+      "kind": "inter_plane",
+      "link_id": 6,
+      "propagation_s": 0.003,
+      "u": 1,
+      "v": 56
+    },
+    {
+      "bandwidth_mbps": 550.3681428566435,
+      "kind": "intra_plane",
+      "link_id": 7,
+      "propagation_s": 0.003,
+      "u": 2,
+      "v": 3
+    },
+    {
+      "bandwidth_mbps": 298.9857466571058,
+      "kind": "inter_plane",
+      "link_id": 8,
+      "propagation_s": 0.003,
+      "u": 2,
+      "v": 13
+    },
+    {
+      "bandwidth_mbps": 254.36535030505462,
+      "kind": "inter_plane",
+      "link_id": 9,
+      "propagation_s": 0.003,
+      "u": 2,
+      "v": 57
+    },
+    {
+      "bandwidth_mbps": 432.6900714444952,
+      "kind": "intra_plane",
+      "link_id": 10,
+      "propagation_s": 0.003,
+      "u": 3,
+      "v": 4
+    },
+    {
+      "bandwidth_mbps": 285.18247194951914,
+      "kind": "inter_plane",
+      "link_id": 11,
+      "propagation_s": 0.003,
+      "u": 3,
+      "v": 14
+    },
+    {
+      "bandwidth_mbps": 264.4663772714176,
+      "kind": "inter_plane",
+      "link_id": 12,
+      "propagation_s": 0.003,
+      "u": 3,
+      "v": 58
+    },
+    {
+      "bandwidth_mbps": 436.1957755043451,
+      "kind": "intra_plane",
+      "link_id": 13,
+      "propagation_s": 0.003,
+      "u": 4,
+      "v": 5
+    },
+    {
+      "bandwidth_mbps": 251.12469536930848,
+      "kind": "inter_plane",
+      "link_id": 14,
+      "propagation_s": 0.003,
+      "u": 4,
+      "v": 15
+    },
+    {
+      "bandwidth_mbps": 259.48658508147923,
+      "kind": "inter_plane",
+      "link_id": 15,
+      "propagation_s": 0.003,
+      "u": 4,
+      "v": 59
+    },
+    {
+      "bandwidth_mbps": 463.7263340288287,
+      "kind": "intra_plane",
+      "link_id": 16,
+      "propagation_s": 0.003,
+      "u": 5,
+      "v": 6
+    },
+    {
+      "bandwidth_mbps": 285.40506489732047,
+      "kind": "inter_plane",
+      "link_id": 17,
+      "propagation_s": 0.003,
+      "u": 5,
+      "v": 16
+    },
+    {
+      "bandwidth_mbps": 219.8931272680496,
+      "kind": "inter_plane",
+      "link_id": 18,
+      "propagation_s": 0.003,
+      "u": 5,
+      "v": 60
+    },
+    {
+      "bandwidth_mbps": 457.6208076279649,
+      "kind": "intra_plane",
+      "link_id": 19,
+      "propagation_s": 0.003,
+      "u": 6,
+      "v": 7
+    },
+    {
+      "bandwidth_mbps": 219.96237116984602,
+      "kind": "inter_plane",
+      "link_id": 20,
+      "propagation_s": 0.003,
+      "u": 6,
+      "v": 17
+    },
+    {
+      "bandwidth_mbps": 212.3444481824435,
+      "kind": "inter_plane",
+      "link_id": 21,
+      "propagation_s": 0.003,
+      "u": 6,
+      "v": 61
+    },
+    {
+      "bandwidth_mbps": 487.81767070954777,
+      "kind": "intra_plane",
+      "link_id": 22,
+      "propagation_s": 0.003,
+      "u": 7,
+      "v": 8
+    },
+    {
+      "bandwidth_mbps": 268.72786923637494,
+      "kind": "inter_plane",
+      "link_id": 23,
+      "propagation_s": 0.003,
+      "u": 7,
+      "v": 18
+    },
+    {
+      "bandwidth_mbps": 277.89735150724107,
+      "kind": "inter_plane",
+      "link_id": 24,
+      "propagation_s": 0.003,
+      "u": 7,
+      "v": 62
+    },
+    {
+      "bandwidth_mbps": 453.09908961372486,
+      "kind": "intra_plane",
+      "link_id": 25,
+      "propagation_s": 0.003,
+      "u": 8,
+      "v": 9
+    },
+    {
+      "bandwidth_mbps": 242.577225321897,
+      "kind": "inter_plane",
+      "link_id": 26,
+      "propagation_s": 0.003,
+      "u": 8,
+      "v": 19
+    },
+    {
+      "bandwidth_mbps": 276.001595161507,
+      "kind": "inter_plane",
+      "link_id": 27,
+      "propagation_s": 0.003,
+      "u": 8,
+      "v": 63
+    },
+    {
+      "bandwidth_mbps": 477.173795085676,
+      "kind": "intra_plane",
+      "link_id": 28,
+      "propagation_s": 0.003,
+      "u": 9,
+      "v": 10
+    },
+    {
+      "bandwidth_mbps": 234.4698719633654,
+      "kind": "inter_plane",
+      "link_id": 29,
+      "propagation_s": 0.003,
+      "u": 9,
+      "v": 20
+    },
+    {
+      "bandwidth_mbps": 206.68759344048024,
+      "kind": "inter_plane",
+      "link_id": 30,
+      "propagation_s": 0.003,
+      "u": 9,
+      "v": 64
+    },
+    {
+      "bandwidth_mbps": 222.54438395333477,
+      "kind": "inter_plane",
+      "link_id": 31,
+      "propagation_s": 0.003,
+      "u": 10,
+      "v": 21
+    },
+    {
+      "bandwidth_mbps": 212.82722237900418,
+      "kind": "inter_plane",
+      "link_id": 32,
+      "propagation_s": 0.003,
+      "u": 10,
+      "v": 65
+    },
+    {
+      "bandwidth_mbps": 422.3726135758106,
+      "kind": "intra_plane",
+      "link_id": 33,
+      "propagation_s": 0.003,
+      "u": 11,
+      "v": 12
+    },
+    {
+      "bandwidth_mbps": 447.20765770436276,
+      "kind": "intra_plane",
+      "link_id": 34,
+      "propagation_s": 0.003,
+      "u": 11,
+      "v": 21
+    },
+    {
+      "bandwidth_mbps": 264.523399457195,
+      "kind": "inter_plane",
+      "link_id": 35,
+      "propagation_s": 0.003,
+      "u": 11,
+      "v": 22
+    },
+    {
+      "bandwidth_mbps": 506.598743683214,
+      "kind": "intra_plane",
+      "link_id": 36,
+      "propagation_s": 0.003,
+      "u": 12,
+      "v": 13
+    },
+    {
+      "bandwidth_mbps": 258.26161623057817,
+      "kind": "inter_plane",
+      "link_id": 37,
+      "propagation_s": 0.003,
+      "u": 12,
+      "v": 23
+    },
+    {
+      "bandwidth_mbps": 582.5028372573094,
+      "kind": "intra_plane",
+      "link_id": 38,
+      "propagation_s": 0.003,
+      "u": 13,
+      "v": 14
+    },
+    {
+      "bandwidth_mbps": 280.7316269017047,
+      "kind": "inter_plane",
+      "link_id": 39,
+      "propagation_s": 0.003,
+      "u": 13,
+      "v": 24
+    },
+    {
+      "bandwidth_mbps": 563.9878969955018,
+      "kind": "intra_plane",
+      "link_id": 40,
+      "propagation_s": 0.003,
+      "u": 14,
+      "v": 15
+    },
+    {
+      "bandwidth_mbps": 284.2997880200336,
+      "kind": "inter_plane",
+      "link_id": 41,
+      "propagation_s": 0.003,
+      "u": 14,
+      "v": 25
+    },
+    {
+      "bandwidth_mbps": 439.813190871852,
+      "kind": "intra_plane",
+      "link_id": 42,
+      "propagation_s": 0.003,
+      "u": 15,
+      "v": 16
+    },
+    {
+      "bandwidth_mbps": 271.91120871088316,
+      "kind": "inter_plane",
+      "link_id": 43,
+      "propagation_s": 0.003,
+      "u": 15,
+      "v": 26
+    },
+    {
+      "bandwidth_mbps": 400.90352078965907,
+      "kind": "intra_plane",
+      "link_id": 44,
+      "propagation_s": 0.003,
+      "u": 16,
+      "v": 17
+    },
+    {
+      "bandwidth_mbps": 266.0890669854564,
+      "kind": "inter_plane",
+      "link_id": 45,
+      "propagation_s": 0.003,
+      "u": 16,
+      "v": 27
+    },
+    {
+      "bandwidth_mbps": 496.09323844254203,
+      "kind": "intra_plane",
+      "link_id": 46,
+      "propagation_s": 0.003,
+      "u": 17,
+      "v": 18
+    },
+    {
+      "bandwidth_mbps": 296.26815609210036,
+      "kind": "inter_plane",
+      "link_id": 47,
+      "propagation_s": 0.003,
+      "u": 17,
+      "v": 28
+    },
+    {
+      "bandwidth_mbps": 493.1658974295003,
+      "kind": "intra_plane",
+      "link_id": 48,
+      "propagation_s": 0.003,
+      "u": 18,
+      "v": 19
+    },
+    {
+      "bandwidth_mbps": 286.56569303171773,
+      "kind": "inter_plane",
+      "link_id": 49,
+      "propagation_s": 0.003,
+      "u": 18,
+      "v": 29
+    },
+    {
+      "bandwidth_mbps": 561.8784969199896,
+      "kind": "intra_plane",
+      "link_id": 50,
+      "propagation_s": 0.003,
+      "u": 19,
+      "v": 20
+    },
+    {
+      "bandwidth_mbps": 253.99007160382592,
+      "kind": "inter_plane",
+      "link_id": 51,
+      "propagation_s": 0.003,
+      "u": 19,
+      "v": 30
+    },
+    {
+      "bandwidth_mbps": 414.43359895723984,
+      "kind": "intra_plane",
+      "link_id": 52,
+      "propagation_s": 0.003,
+      "u": 20,
+      "v": 21
+    },
+    {
+      "bandwidth_mbps": 235.7682826121044,
+      "kind": "inter_plane",
+      "link_id": 53,
+      "propagation_s": 0.003,
+      "u": 20,
+      "v": 31
+    },
+    {
+      "bandwidth_mbps": 205.80317898238013,
+      "kind": "inter_plane",
+      "link_id": 54,
+      "propagation_s": 0.003,
+      "u": 21,
+      "v": 32
+    },
+    {
+      "bandwidth_mbps": 424.7068844757833,
+      "kind": "intra_plane",
+      "link_id": 55,
+      "propagation_s": 0.003,
+      "u": 22,
+      "v": 23
+    },
+    {
+      "bandwidth_mbps": 469.76912721691355,
+      "kind": "intra_plane",
+      "link_id": 56,
+      "propagation_s": 0.003,
+      "u": 22,
+      "v": 32
+    },
+    {
+      "bandwidth_mbps": 284.0154757438458,
+      "kind": "inter_plane",
+      "link_id": 57,
+      "propagation_s": 0.003,
+      "u": 22,
+      "v": 33
+    },
+    {
+      "bandwidth_mbps": 492.42893229368383,
+      "kind": "intra_plane",
+      "link_id": 58,
+      "propagation_s": 0.003,
+      "u": 23,
+      "v": 24
+    },
+    {
+      "bandwidth_mbps": 295.4592242540169,
+      "kind": "inter_plane",
+      "link_id": 59,
+      "propagation_s": 0.003,
+      "u": 23,
+      "v": 34
+    },
+    {
+      "bandwidth_mbps": 519.2493611722294,
+      "kind": "intra_plane",
+      "link_id": 60,
+      "propagation_s": 0.003,
+      "u": 24,
+      "v": 25
+    },
+    {
+      "bandwidth_mbps": 274.842953508599,
+      "kind": "inter_plane",
+      "link_id": 61,
+      "propagation_s": 0.003,
+      "u": 24,
+      "v": 35
+    },
+    {
+      "bandwidth_mbps": 416.12399549801296,
+      "kind": "intra_plane",
+      "link_id": 62,
+      "propagation_s": 0.003,
+      "u": 25,
+      "v": 26
+    },
+    {
+      "bandwidth_mbps": 244.9356493349682,
+      "kind": "inter_plane",
+      "link_id": 63,
+      "propagation_s": 0.003,
+      "u": 25,
+      "v": 36
+    },
+    {
+      "bandwidth_mbps": 474.62359088672326,
+      "kind": "intra_plane",
+      "link_id": 64,
+      "propagation_s": 0.003,
+      "u": 26,
+      "v": 27
+    },
+    {
+      "bandwidth_mbps": 212.0605303520648,
+      "kind": "inter_plane",
+      "link_id": 65,
+      "propagation_s": 0.003,
+      "u": 26,
+      "v": 37
+    },
+    {
+      "bandwidth_mbps": 518.2517474388738,
+      "kind": "intra_plane",
+      "link_id": 66,
+      "propagation_s": 0.003,
+      "u": 27,
+      "v": 28
+    },
+    {
+      "bandwidth_mbps": 226.36881640955608,
+      "kind": "inter_plane",
+      "link_id": 67,
+      "propagation_s": 0.003,
+      "u": 27,
+      "v": 38
+    },
+    {
+      "bandwidth_mbps": 528.1542822377265,
+      "kind": "intra_plane",
+      "link_id": 68,
+      "propagation_s": 0.003,
+      "u": 28,
+      "v": 29
+    },
+    {
+      "bandwidth_mbps": 225.13054791467107,
+      "kind": "inter_plane",
+      "link_id": 69,
+      "propagation_s": 0.003,
+      "u": 28,
+      "v": 39
+    },
+    {
+      "bandwidth_mbps": 582.9114086728357,
+      "kind": "intra_plane",
+      "link_id": 70,
+      "propagation_s": 0.003,
+      "u": 29,
+      "v": 30
+    },
+    {
+      "bandwidth_mbps": 210.6083755757735,
+      "kind": "inter_plane",
+      "link_id": 71,
+      "propagation_s": 0.003,
+      "u": 29,
+      "v": 40
+    },
+    {
+      "bandwidth_mbps": 530.0883453132071,
+      "kind": "intra_plane",
+      "link_id": 72,
+      "propagation_s": 0.003,
+      "u": 30,
+      "v": 31
+    },
+    {
+      "bandwidth_mbps": 250.38277834776676,
+      "kind": "inter_plane",
+      "link_id": 73,
+      "propagation_s": 0.003,
+      "u": 30,
+      "v": 41
+    },
+    {
+      "bandwidth_mbps": 514.9246671948704,
+      "kind": "intra_plane",
+      "link_id": 74,
+      "propagation_s": 0.003,
+      "u": 31,
+      "v": 32
+    },
+    {
+      "bandwidth_mbps": 281.4230564152679,
+      "kind": "inter_plane",
+      "link_id": 75,
+      "propagation_s": 0.003,
+      "u": 31,
+      "v": 42
+    },
+    {
+      "bandwidth_mbps": 293.25930144708894,
+      "kind": "inter_plane",
+      "link_id": 76,
+      "propagation_s": 0.003,
+      "u": 32,
+      "v": 43
+    },
+    {
+      "bandwidth_mbps": 583.7289934611927,
+      "kind": "intra_plane",
+      "link_id": 77,
+      "propagation_s": 0.003,
+      "u": 33,
+      "v": 34
+    },
+    {
+      "bandwidth_mbps": 501.5262649880095,
+      "kind": "intra_plane",
+      "link_id": 78,
+      "propagation_s": 0.003,
+      "u": 33,
+      "v": 43
+    },
+    {
+      "bandwidth_mbps": 299.2075887823564,
+      "kind": "inter_plane",
+      "link_id": 79,
+      "propagation_s": 0.003,
+      "u": 33,
+      "v": 44
+    },
+    {
+      "bandwidth_mbps": 452.32052770675745,
+      "kind": "intra_plane",
+      "link_id": 80,
+      "propagation_s": 0.003,
+      "u": 34,
+      "v": 35
+    },
+    {
+      "bandwidth_mbps": 209.42847656564197,
+      "kind": "inter_plane",
+      "link_id": 81,
+      "propagation_s": 0.003,
+      "u": 34,
+      "v": 45
+    },
+    {
+      "bandwidth_mbps": 465.8051816832976,
+      "kind": "intra_plane",
+      "link_id": 82,
+      "propagation_s": 0.003,
+      "u": 35,
+      "v": 36
+    },
+    {
+      "bandwidth_mbps": 263.0725903194371,
+      "kind": "inter_plane",
+      "link_id": 83,
+      "propagation_s": 0.003,
+      "u": 35,
+      "v": 46
+    },
+    {
+      "bandwidth_mbps": 568.1028301072683,
+      "kind": "intra_plane",
+      "link_id": 84,
+      "propagation_s": 0.003,
+      "u": 36,
+      "v": 37
+    },
+    {
+      "bandwidth_mbps": 285.0572894255204,
+      "kind": "inter_plane",
+      "link_id": 85,
+      "propagation_s": 0.003,
+      "u": 36,
+      "v": 47
+    },
+    {
+      "bandwidth_mbps": 409.23725572396586,
+      "kind": "intra_plane",
+      "link_id": 86,
+      "propagation_s": 0.003,
+      "u": 37,
+      "v": 38
+    },
+    {
+      "bandwidth_mbps": 251.99511919072376,
+      "kind": "inter_plane",
+      "link_id": 87,
+      "propagation_s": 0.003,
+      "u": 37,
+      "v": 48
+    },
+    {
+      "bandwidth_mbps": 494.893619284138,
+      "kind": "intra_plane",
+      "link_id": 88,
+      "propagation_s": 0.003,
+      "u": 38,
+      "v": 39
+    },
+    {
+      "bandwidth_mbps": 209.0995518886703,
+      "kind": "inter_plane",
+      "link_id": 89,
+      "propagation_s": 0.003,
+      "u": 38,
+      "v": 49
+    },
+    {
+      "bandwidth_mbps": 588.3049075342115,
+      "kind": "intra_plane",
+      "link_id": 90,
+      "propagation_s": 0.003,
+      "u": 39,
+      "v": 40
+    },
+    {
+      "bandwidth_mbps": 245.71811170833803,
+      "kind": "inter_plane",
+      "link_id": 91,
+      "propagation_s": 0.003,
+      "u": 39,
+      "v": 50
+    },
+    {
+      "bandwidth_mbps": 506.4948921273798,
+      "kind": "intra_plane",
+      "link_id": 92,
+      "propagation_s": 0.003,
+      "u": 40,
+      "v": 41
+    },
+    {
+      "bandwidth_mbps": 248.9068096191633,
+      "kind": "inter_plane",
+      "link_id": 93,
+      "propagation_s": 0.003,
+      "u": 40,
+      "v": 51
+    },
+    {
+      "bandwidth_mbps": 482.7673682115894,
+      "kind": "intra_plane",
+      "link_id": 94,
+      "propagation_s": 0.003,
+      "u": 41,
+      "v": 42
+    },
+    {
+      "bandwidth_mbps": 211.64104930936236,
+      "kind": "inter_plane",
+      "link_id": 95,
+      "propagation_s": 0.003,
+      "u": 41,
+      "v": 52
+    },
+    {
+      "bandwidth_mbps": 531.4076483965407,
+      "kind": "intra_plane",
+      "link_id": 96,
+      "propagation_s": 0.003,
+      "u": 42,
+      "v": 43
+    },
+    {
+      "bandwidth_mbps": 275.6662589102795,
+      "kind": "inter_plane",
+      "link_id": 97,
+      "propagation_s": 0.003,
+      "u": 42,
+      "v": 53
+    },
+    {
+      "bandwidth_mbps": 222.9750201358045,
+      "kind": "inter_plane",
+      "link_id": 98,
+      "propagation_s": 0.003,
+      "u": 43,
+      "v": 54
+    },
+    {
+      "bandwidth_mbps": 556.9850743219197,
+      "kind": "intra_plane",
+      "link_id": 99,
+      "propagation_s": 0.003,
+      "u": 44,
+      "v": 45
+    },
+    {
+      "bandwidth_mbps": 584.5944132074612,
+      "kind": "intra_plane",
+      "link_id": 100,
+      "propagation_s": 0.003,
+      "u": 44,
+      "v": 54
+    },
+    {
+      "bandwidth_mbps": 294.2155154346439,
+      "kind": "inter_plane",
+      "link_id": 101,
+      "propagation_s": 0.003,
+      "u": 44,
+      "v": 55
+    },
+    {
+      "bandwidth_mbps": 424.990877805566,
+      "kind": "intra_plane",
+      "link_id": 102,
+      "propagation_s": 0.003,
+      "u": 45,
+      "v": 46
+    },
+    {
+      "bandwidth_mbps": 278.69081659534527,
+      "kind": "inter_plane",
+      "link_id": 103,
+      "propagation_s": 0.003,
+      "u": 45,
+      "v": 56
+    },
+    {
+      "bandwidth_mbps": 509.5354910931731,
+      "kind": "intra_plane",
+      "link_id": 104,
+      "propagation_s": 0.003,
+      "u": 46,
+      "v": 47
+    },
+    {
+      "bandwidth_mbps": 258.4352280784849,
+      "kind": "inter_plane",
+      "link_id": 105,
+      "propagation_s": 0.003,
+      "u": 46,
+      "v": 57
+    },
+    {
+      "bandwidth_mbps": 475.20977879932445,
+      "kind": "intra_plane",
+      "link_id": 106,
+      "propagation_s": 0.003,
+      "u": 47,
+      "v": 48
+    },
+    {
+      "bandwidth_mbps": 236.3214559682642,
+      "kind": "inter_plane",
+      "link_id": 107,
+      "propagation_s": 0.003,
+      "u": 47,
+      "v": 58
+    },
+    {
+      "bandwidth_mbps": 492.53565180200707,
+      "kind": "intra_plane",
+      "link_id": 108,
+      "propagation_s": 0.003,
+      "u": 48,
+      "v": 49
+    },
+    {
+      "bandwidth_mbps": 239.76667555349866,
+      "kind": "inter_plane",
+      "link_id": 109,
+      "propagation_s": 0.003,
+      "u": 48,
+      "v": 59
+    },
+    {
+      "bandwidth_mbps": 570.6339481420467,
+      "kind": "intra_plane",
+      "link_id": 110,
+      "propagation_s": 0.003,
+      "u": 49,
+      "v": 50
+    },
+    {
+      "bandwidth_mbps": 267.2609572424726,
+      "kind": "inter_plane",
+      "link_id": 111,
+      "propagation_s": 0.003,
+      "u": 49,
+      "v": 60
+    },
+    {
+      "bandwidth_mbps": 582.6094559263292,
+      "kind": "intra_plane",
+      "link_id": 112,
+      "propagation_s": 0.003,
+      "u": 50,
+      "v": 51
+    },
+    {
+      "bandwidth_mbps": 288.51000936734624,
+      "kind": "inter_plane",
+      "link_id": 113,
+      "propagation_s": 0.003,
+      "u": 50,
+      "v": 61
+    },
+    {
+      "bandwidth_mbps": 473.7501632730347,
+      "kind": "intra_plane",
+      "link_id": 114,
+      "propagation_s": 0.003,
+      "u": 51,
+      "v": 52
+    },
+    {
+      "bandwidth_mbps": 205.43948201353356,
+      "kind": "inter_plane",
+      "link_id": 115,
+      "propagation_s": 0.003,
+      "u": 51,
+      "v": 62
+    },
+    {
+      "bandwidth_mbps": 462.59776993601906,
+      "kind": "intra_plane",
+      "link_id": 116,
+      "propagation_s": 0.003,
+      "u": 52,
+      "v": 53
+    },
+    {
+      "bandwidth_mbps": 222.14168859091785,
+      "kind": "inter_plane",
+      "link_id": 117,
+      "propagation_s": 0.003,
+      "u": 52,
+      "v": 63
+    },
+    {
+      "bandwidth_mbps": 598.0263244368135,
+      "kind": "intra_plane",
+      "link_id": 118,
+      "propagation_s": 0.003,
+      "u": 53,
+      "v": 54
+    },
+    {
+      "bandwidth_mbps": 232.5231199627902,
+      "kind": "inter_plane",
+      "link_id": 119,
+      "propagation_s": 0.003,
+      "u": 53,
+      "v": 64
+    },
+    {
+      "bandwidth_mbps": 256.50732168241234,
+      "kind": "inter_plane",
+      "link_id": 120,
+      "propagation_s": 0.003,
+      "u": 54,
+      "v": 65
+    },
+    {
+      "bandwidth_mbps": 539.2988866088256,
+      "kind": "intra_plane",
+      "link_id": 121,
+      "propagation_s": 0.003,
+      "u": 55,
+      "v": 56
+    },
+    {
+      "bandwidth_mbps": 465.8151464767043,
+      "kind": "intra_plane",
+      "link_id": 122,
+      "propagation_s": 0.003,
+      "u": 55,
+      "v": 65
+    },
+    {
+      "bandwidth_mbps": 432.67731089729233,
+      "kind": "intra_plane",
+      "link_id": 123,
+      "propagation_s": 0.003,
+      "u": 56,
+      "v": 57
+    },
+    {
+      "bandwidth_mbps": 440.3787852377964,
+      "kind": "intra_plane",
+      "link_id": 124,
+      "propagation_s": 0.003,
+      "u": 57,
+      "v": 58
+    },
+    {
+      "bandwidth_mbps": 410.1195528044556,
+      "kind": "intra_plane",
+      "link_id": 125,
+      "propagation_s": 0.003,
+      "u": 58,
+      "v": 59
+    },
+    {
+      "bandwidth_mbps": 541.8450214683673,
+      "kind": "intra_plane",
+      "link_id": 126,
+      "propagation_s": 0.003,
+      "u": 59,
+      "v": 60
+    },
+    {
+      "bandwidth_mbps": 483.1873342173051,
+      "kind": "intra_plane",
+      "link_id": 127,
+      "propagation_s": 0.003,
+      "u": 60,
+      "v": 61
+    },
+    {
+      "bandwidth_mbps": 555.5064494561708,
+      "kind": "intra_plane",
+      "link_id": 128,
+      "propagation_s": 0.003,
+      "u": 61,
+      "v": 62
+    },
+    {
+      "bandwidth_mbps": 517.0545117496242,
+      "kind": "intra_plane",
+      "link_id": 129,
+      "propagation_s": 0.003,
+      "u": 62,
+      "v": 63
+    },
+    {
+      "bandwidth_mbps": 470.8764135798916,
+      "kind": "intra_plane",
+      "link_id": 130,
+      "propagation_s": 0.003,
+      "u": 63,
+      "v": 64
+    },
+    {
+      "bandwidth_mbps": 474.9208366350803,
+      "kind": "intra_plane",
+      "link_id": 131,
+      "propagation_s": 0.003,
+      "u": 64,
+      "v": 65
+    }
+  ],
+  "nodes": [
+    {
+      "battery_capacity_wh": 82.60856519222293,
+      "compute_gflops": 74.6044843256933,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.47272998658638976,
+      "memory_capacity_bytes": 8589934592,
+      "node": 0,
+      "provider": 0,
+      "solar_power_w": 17.350935446813498,
+      "sunlight_phase_s": 1395.982223265913
+    },
+    {
+      "battery_capacity_wh": 119.05324330594277,
+      "compute_gflops": 66.76704532717527,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5154148576179796,
+      "memory_capacity_bytes": 8589934592,
+      "node": 1,
+      "provider": 0,
+      "solar_power_w": 17.062713074507116,
+      "sunlight_phase_s": 4181.886155434329
+    },
+    {
+      "battery_capacity_wh": 80.85484493570529,
+      "compute_gflops": 66.64405329475886,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4528824742061387,
+      "memory_capacity_bytes": 8589934592,
+      "node": 2,
+      "provider": 0,
+      "solar_power_w": 19.797157594057765,
+      "sunlight_phase_s": 1279.4537831678713
+    },
+    {
+      "battery_capacity_wh": 119.21796747189242,
+      "compute_gflops": 75.14192126207934,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5288690773399521,
+      "memory_capacity_bytes": 8589934592,
+      "node": 3,
+      "provider": 0,
+      "solar_power_w": 11.701691838439306,
+      "sunlight_phase_s": 2936.2380982297827
+    },
+    {
+      "battery_capacity_wh": 115.71968172023128,
+      "compute_gflops": 74.99585943410322,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.537320559601167,
+      "memory_capacity_bytes": 8589934592,
+      "node": 4,
+      "provider": 0,
+      "solar_power_w": 11.469236327900761,
+      "sunlight_phase_s": 4979.265747784478
+    },
+    {
+      "battery_capacity_wh": 92.64820760069937,
+      "compute_gflops": 70.87203327267135,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3759224654884817,
+      "memory_capacity_bytes": 8589934592,
+      "node": 5,
+      "provider": 0,
+      "solar_power_w": 14.133679244891173,
+      "sunlight_phase_s": 4703.5905051581
+    },
+    {
+      "battery_capacity_wh": 112.0856559920309,
+      "compute_gflops": 81.32868348500536,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5020555903968731,
+      "memory_capacity_bytes": 8589934592,
+      "node": 6,
+      "provider": 0,
+      "solar_power_w": 12.127681540810306,
+      "sunlight_phase_s": 2347.149910504706
+    },
+    {
+      "battery_capacity_wh": 95.09592521714114,
+      "compute_gflops": 95.46939497069211,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4399776784002672,
+      "memory_capacity_bytes": 8589934592,
+      "node": 7,
+      "provider": 0,
+      "solar_power_w": 17.13875494466897,
+      "sunlight_phase_s": 306.4505181841949
+    },
+    {
+      "battery_capacity_wh": 106.25641327855706,
+      "compute_gflops": 79.83765708748412,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4957593951224093,
+      "memory_capacity_bytes": 8589934592,
+      "node": 8,
+      "provider": 0,
+      "solar_power_w": 16.453038208484173,
+      "sunlight_phase_s": 904.634874466755
+    },
+    {
+      "battery_capacity_wh": 111.81909405631168,
+      "compute_gflops": 77.6658878740896,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.40655794143840485,
+      "memory_capacity_bytes": 8589934592,
+      "node": 9,
+      "provider": 0,
+      "solar_power_w": 13.551087159149905,
+      "sunlight_phase_s": 525.393140150692
+    },
+    {
+      "battery_capacity_wh": 100.02927899160115,
+      "compute_gflops": 95.88865228811441,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5147494885886269,
+      "memory_capacity_bytes": 8589934592,
+      "node": 10,
+      "provider": 0,
+      "solar_power_w": 14.972470186193437,
+      "sunlight_phase_s": 4310.622201884725
+    },
+    {
+      "battery_capacity_wh": 103.52388128225408,
+      "compute_gflops": 78.06952507305024,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.46395041337251164,
+      "memory_capacity_bytes": 8589934592,
+      "node": 11,
+      "provider": 0,
+      "solar_power_w": 16.35527164213175,
+      "sunlight_phase_s": 668.6352002398669
+    },
+    {
+      "battery_capacity_wh": 112.80833127732747,
+      "compute_gflops": 75.59310191423948,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4407162588012809,
+      "memory_capacity_bytes": 8589934592,
+      "node": 12,
+      "provider": 0,
+      "solar_power_w": 18.52885243963176,
+      "sunlight_phase_s": 2637.4523735508706
+    },
+    {
+      "battery_capacity_wh": 98.03296008168135,
+      "compute_gflops": 85.33117397294882,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3733758148921667,
+      "memory_capacity_bytes": 8589934592,
+      "node": 13,
+      "provider": 0,
+      "solar_power_w": 18.720547254071462,
+      "sunlight_phase_s": 1075.2424638476941
+    },
+    {
+      "battery_capacity_wh": 107.82743922340873,
+      "compute_gflops": 73.42193747350427,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.37386437277842205,
+      "memory_capacity_bytes": 8589934592,
+      "node": 14,
+      "provider": 0,
+      "solar_power_w": 18.449518026246388,
+      "sunlight_phase_s": 499.2715080626366
+    },
+    {
+      "battery_capacity_wh": 109.82516871206772,
+      "compute_gflops": 76.7832830982716,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.35767411258422194,
+      "memory_capacity_bytes": 8589934592,
+      "node": 15,
+      "provider": 0,
+      "solar_power_w": 18.47719208590636,
+      "sunlight_phase_s": 3271.0673161695554
+    },
+    {
+      "battery_capacity_wh": 99.46011521298098,
+      "compute_gflops": 68.48302204454492,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.39357401782199153,
+      "memory_capacity_bytes": 8589934592,
+      "node": 16,
+      "provider": 0,
+      "solar_power_w": 13.297779933234759,
+      "sunlight_phase_s": 2169.776745906814
+    },
+    {
+      "battery_capacity_wh": 104.19830663555292,
+      "compute_gflops": 77.57852391688236,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5005011783828925,
+      "memory_capacity_bytes": 8589934592,
+      "node": 17,
+      "provider": 0,
+      "solar_power_w": 19.858643039258993,
+      "sunlight_phase_s": 2225.098371281495
+    },
+    {
+      "battery_capacity_wh": 106.22955997680519,
+      "compute_gflops": 82.09465866010385,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5460443299756881,
+      "memory_capacity_bytes": 8589934592,
+      "node": 18,
+      "provider": 0,
+      "solar_power_w": 17.19602980371733,
+      "sunlight_phase_s": 2787.2748806333298
+    },
+    {
+      "battery_capacity_wh": 116.00431877185358,
+      "compute_gflops": 88.65676486208423,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5312664043032763,
+      "memory_capacity_bytes": 8589934592,
+      "node": 19,
+      "provider": 0,
+      "solar_power_w": 10.0539998231521,
+      "sunlight_phase_s": 5581.44328453849
+    },
+    {
+      "battery_capacity_wh": 99.94114455221104,
+      "compute_gflops": 72.904770515277,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4460178310915644,
+      "memory_capacity_bytes": 8589934592,
+      "node": 20,
+      "provider": 0,
+      "solar_power_w": 10.007646962903502,
+      "sunlight_phase_s": 2847.5246866997563
+    },
+    {
+      "battery_capacity_wh": 118.51288851796744,
+      "compute_gflops": 81.69980496807017,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.35077540729903045,
+      "memory_capacity_bytes": 8589934592,
+      "node": 21,
+      "provider": 0,
+      "solar_power_w": 10.632884013761,
+      "sunlight_phase_s": 4643.047152784998
+    },
+    {
+      "battery_capacity_wh": 84.54838803635486,
+      "compute_gflops": 79.46817628464211,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5132936153124331,
+      "memory_capacity_bytes": 8589934592,
+      "node": 22,
+      "provider": 1,
+      "solar_power_w": 16.462504031617566,
+      "sunlight_phase_s": 3951.488609937573
+    },
+    {
+      "battery_capacity_wh": 97.20203353122163,
+      "compute_gflops": 91.8079282106987,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4106622403518376,
+      "memory_capacity_bytes": 8589934592,
+      "node": 23,
+      "provider": 1,
+      "solar_power_w": 17.92078981596301,
+      "sunlight_phase_s": 3017.638531776549
+    },
+    {
+      "battery_capacity_wh": 88.86598937952475,
+      "compute_gflops": 88.58556396722996,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5304103161391607,
+      "memory_capacity_bytes": 8589934592,
+      "node": 24,
+      "provider": 1,
+      "solar_power_w": 19.585555464287527,
+      "sunlight_phase_s": 1867.3236771748836
+    },
+    {
+      "battery_capacity_wh": 115.51313236959487,
+      "compute_gflops": 88.02194253172533,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4929124604665844,
+      "memory_capacity_bytes": 8589934592,
+      "node": 25,
+      "provider": 1,
+      "solar_power_w": 12.845790348718488,
+      "sunlight_phase_s": 1852.5669805028342
+    },
+    {
+      "battery_capacity_wh": 100.05472885198944,
+      "compute_gflops": 95.99900640230672,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4653945739290346,
+      "memory_capacity_bytes": 8589934592,
+      "node": 26,
+      "provider": 1,
+      "solar_power_w": 19.93757217772918,
+      "sunlight_phase_s": 2537.4038133922672
+    },
+    {
+      "battery_capacity_wh": 81.30294467916036,
+      "compute_gflops": 80.5462349585806,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.39389801999937196,
+      "memory_capacity_bytes": 8589934592,
+      "node": 27,
+      "provider": 1,
+      "solar_power_w": 16.24791594680275,
+      "sunlight_phase_s": 1406.647380396832
+    },
+    {
+      "battery_capacity_wh": 83.47505499054255,
+      "compute_gflops": 92.46311471581605,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5134814540091825,
+      "memory_capacity_bytes": 8589934592,
+      "node": 28,
+      "provider": 1,
+      "solar_power_w": 10.259725570419995,
+      "sunlight_phase_s": 2294.4074496521466
+    },
+    {
+      "battery_capacity_wh": 110.52500423177014,
+      "compute_gflops": 89.25783565797548,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4081648299598012,
+      "memory_capacity_bytes": 8589934592,
+      "node": 29,
+      "provider": 1,
+      "solar_power_w": 14.520337047392694,
+      "sunlight_phase_s": 235.49889460402903
+    },
+    {
+      "battery_capacity_wh": 80.3487473190991,
+      "compute_gflops": 90.35637429167107,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.35826105299060285,
+      "memory_capacity_bytes": 8589934592,
+      "node": 30,
+      "provider": 1,
+      "solar_power_w": 17.82575877051663,
+      "sunlight_phase_s": 3118.068547352279
+    },
+    {
+      "battery_capacity_wh": 106.09152211173388,
+      "compute_gflops": 86.44411808812751,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.42786391600999774,
+      "memory_capacity_bytes": 8589934592,
+      "node": 31,
+      "provider": 1,
+      "solar_power_w": 18.91103122093567,
+      "sunlight_phase_s": 3842.645376752765
+    },
+    {
+      "battery_capacity_wh": 99.59536987644037,
+      "compute_gflops": 94.22746281938089,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5236315915967136,
+      "memory_capacity_bytes": 8589934592,
+      "node": 32,
+      "provider": 1,
+      "solar_power_w": 14.29474769540495,
+      "sunlight_phase_s": 1538.186064324308
+    },
+    {
+      "battery_capacity_wh": 94.80821382893984,
+      "compute_gflops": 93.91777775638306,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3932010436426841,
+      "memory_capacity_bytes": 8589934592,
+      "node": 33,
+      "provider": 1,
+      "solar_power_w": 15.111084600436502,
+      "sunlight_phase_s": 3142.0554379081073
+    },
+    {
+      "battery_capacity_wh": 93.70781705765512,
+      "compute_gflops": 77.15919157620702,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5278872366849353,
+      "memory_capacity_bytes": 8589934592,
+      "node": 34,
+      "provider": 1,
+      "solar_power_w": 18.812606552969285,
+      "sunlight_phase_s": 2300.8502538829393
+    },
+    {
+      "battery_capacity_wh": 107.18709999829358,
+      "compute_gflops": 77.69344966787264,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3929546736221553,
+      "memory_capacity_bytes": 8589934592,
+      "node": 35,
+      "provider": 1,
+      "solar_power_w": 16.824618408799896,
+      "sunlight_phase_s": 3268.270576662873
+    },
+    {
+      "battery_capacity_wh": 118.42009804777487,
+      "compute_gflops": 89.11049973257244,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3596764384863136,
+      "memory_capacity_bytes": 8589934592,
+      "node": 36,
+      "provider": 1,
+      "solar_power_w": 11.939800809718635,
+      "sunlight_phase_s": 5196.347457813984
+    },
+    {
+      "battery_capacity_wh": 99.15326856444776,
+      "compute_gflops": 66.09386911063406,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4250931180516126,
+      "memory_capacity_bytes": 8589934592,
+      "node": 37,
+      "provider": 1,
+      "solar_power_w": 13.663467216062717,
+      "sunlight_phase_s": 4995.975006550934
+    },
+    {
+      "battery_capacity_wh": 110.01972538875873,
+      "compute_gflops": 95.42576602751967,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5032338480988726,
+      "memory_capacity_bytes": 8589934592,
+      "node": 38,
+      "provider": 1,
+      "solar_power_w": 19.214473323740428,
+      "sunlight_phase_s": 3294.800239368113
+    },
+    {
+      "battery_capacity_wh": 108.53518147952146,
+      "compute_gflops": 90.39441177657993,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4346191054925324,
+      "memory_capacity_bytes": 8589934592,
+      "node": 39,
+      "provider": 1,
+      "solar_power_w": 16.364349848515758,
+      "sunlight_phase_s": 2093.2861671160654
+    },
+    {
+      "battery_capacity_wh": 110.20987162263594,
+      "compute_gflops": 71.9101639997585,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.40964427063073955,
+      "memory_capacity_bytes": 8589934592,
+      "node": 40,
+      "provider": 1,
+      "solar_power_w": 14.087618223039112,
+      "sunlight_phase_s": 5595.349477753036
+    },
+    {
+      "battery_capacity_wh": 107.89745658303397,
+      "compute_gflops": 93.54639772429421,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3584388361608132,
+      "memory_capacity_bytes": 8589934592,
+      "node": 41,
+      "provider": 1,
+      "solar_power_w": 17.716583260565983,
+      "sunlight_phase_s": 5682.0223658771565
+    },
+    {
+      "battery_capacity_wh": 108.99665174493704,
+      "compute_gflops": 91.92738864342246,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4519334376197932,
+      "memory_capacity_bytes": 8589934592,
+      "node": 42,
+      "provider": 1,
+      "solar_power_w": 19.41671611121404,
+      "sunlight_phase_s": 1151.509141911361
+    },
+    {
+      "battery_capacity_wh": 117.22620963581319,
+      "compute_gflops": 72.12773044059026,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4361191419244081,
+      "memory_capacity_bytes": 8589934592,
+      "node": 43,
+      "provider": 1,
+      "solar_power_w": 19.1732812596189,
+      "sunlight_phase_s": 4074.0425081074495
+    },
+    {
+      "battery_capacity_wh": 110.20557057929267,
+      "compute_gflops": 84.25223375582148,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.44165171925549995,
+      "memory_capacity_bytes": 8589934592,
+      "node": 44,
+      "provider": 2,
+      "solar_power_w": 10.272899500259086,
+      "sunlight_phase_s": 3987.3419195012575
+    },
+    {
+      "battery_capacity_wh": 84.56528306702539,
+      "compute_gflops": 90.16428950217147,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3813192620989623,
+      "memory_capacity_bytes": 8589934592,
+      "node": 45,
+      "provider": 2,
+      "solar_power_w": 17.191830329933843,
+      "sunlight_phase_s": 4747.4160095102425
+    },
+    {
+      "battery_capacity_wh": 115.59685410258464,
+      "compute_gflops": 88.94262237342002,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.45897671205359775,
+      "memory_capacity_bytes": 8589934592,
+      "node": 46,
+      "provider": 2,
+      "solar_power_w": 12.748664425894056,
+      "sunlight_phase_s": 4603.139927092576
+    },
+    {
+      "battery_capacity_wh": 93.88251991156997,
+      "compute_gflops": 72.44988525275468,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.44684809386330293,
+      "memory_capacity_bytes": 8589934592,
+      "node": 47,
+      "provider": 2,
+      "solar_power_w": 19.635160892286123,
+      "sunlight_phase_s": 889.5948316826684
+    },
+    {
+      "battery_capacity_wh": 96.39938810035609,
+      "compute_gflops": 90.46032460448814,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3803142700085699,
+      "memory_capacity_bytes": 8589934592,
+      "node": 48,
+      "provider": 2,
+      "solar_power_w": 12.750324190787667,
+      "sunlight_phase_s": 5033.472874192547
+    },
+    {
+      "battery_capacity_wh": 109.0178212538723,
+      "compute_gflops": 86.89706301997178,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.45524249657118704,
+      "memory_capacity_bytes": 8589934592,
+      "node": 49,
+      "provider": 2,
+      "solar_power_w": 14.755653676530747,
+      "sunlight_phase_s": 4952.8937329325
+    },
+    {
+      "battery_capacity_wh": 84.8398197282208,
+      "compute_gflops": 64.4965005393612,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.48007275847064923,
+      "memory_capacity_bytes": 8589934592,
+      "node": 50,
+      "provider": 2,
+      "solar_power_w": 18.411791948716242,
+      "sunlight_phase_s": 3623.657799762786
+    },
+    {
+      "battery_capacity_wh": 107.2161971475426,
+      "compute_gflops": 70.14613512254473,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.37413719383476146,
+      "memory_capacity_bytes": 8589934592,
+      "node": 51,
+      "provider": 2,
+      "solar_power_w": 13.999332196703975,
+      "sunlight_phase_s": 5823.428744571696
+    },
+    {
+      "battery_capacity_wh": 116.72103287270622,
+      "compute_gflops": 85.12331344634099,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4945206887245678,
+      "memory_capacity_bytes": 8589934592,
+      "node": 52,
+      "provider": 2,
+      "solar_power_w": 15.392322151234241,
+      "sunlight_phase_s": 5180.768172491805
+    },
+    {
+      "battery_capacity_wh": 101.21268325854203,
+      "compute_gflops": 93.13330773403509,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.532715689999962,
+      "memory_capacity_bytes": 8589934592,
+      "node": 53,
+      "provider": 2,
+      "solar_power_w": 19.316083338105983,
+      "sunlight_phase_s": 1301.5602862260334
+    },
+    {
+      "battery_capacity_wh": 110.52984722447334,
+      "compute_gflops": 73.49204994674199,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.36195209022473096,
+      "memory_capacity_bytes": 8589934592,
+      "node": 54,
+      "provider": 2,
+      "solar_power_w": 14.745434056064187,
+      "sunlight_phase_s": 3262.185270088769
+    },
+    {
+      "battery_capacity_wh": 99.84136415608148,
+      "compute_gflops": 70.28483816920203,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.385032852066347,
+      "memory_capacity_bytes": 8589934592,
+      "node": 55,
+      "provider": 2,
+      "solar_power_w": 15.725897910198777,
+      "sunlight_phase_s": 5778.199256147988
+    },
+    {
+      "battery_capacity_wh": 91.2948080478651,
+      "compute_gflops": 83.20208083942298,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5120900064772136,
+      "memory_capacity_bytes": 8589934592,
+      "node": 56,
+      "provider": 2,
+      "solar_power_w": 15.522017523078032,
+      "sunlight_phase_s": 1036.9608920421902
+    },
+    {
+      "battery_capacity_wh": 115.00722274373496,
+      "compute_gflops": 78.31019924397368,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.41109681432096734,
+      "memory_capacity_bytes": 8589934592,
+      "node": 57,
+      "provider": 2,
+      "solar_power_w": 14.118491397379195,
+      "sunlight_phase_s": 5220.024440975213
+    },
+    {
+      "battery_capacity_wh": 103.32403880516082,
+      "compute_gflops": 70.8271729255048,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.47547834933688815,
+      "memory_capacity_bytes": 8589934592,
+      "node": 58,
+      "provider": 2,
+      "solar_power_w": 17.973853885357798,
+      "sunlight_phase_s": 1926.3514021501653
+    },
+    {
+      "battery_capacity_wh": 101.2339265609665,
+      "compute_gflops": 67.12460149863855,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.3610752419080635,
+      "memory_capacity_bytes": 8589934592,
+      "node": 59,
+      "provider": 2,
+      "solar_power_w": 13.5272931181595,
+      "sunlight_phase_s": 365.0729745301283
+    },
+    {
+      "battery_capacity_wh": 98.3405353332029,
+      "compute_gflops": 70.98997819550603,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5314009832602907,
+      "memory_capacity_bytes": 8589934592,
+      "node": 60,
+      "provider": 2,
+      "solar_power_w": 18.533533279357908,
+      "sunlight_phase_s": 3543.8405647267004
+    },
+    {
+      "battery_capacity_wh": 101.5791593179765,
+      "compute_gflops": 90.65970889181683,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.41018275195359605,
+      "memory_capacity_bytes": 8589934592,
+      "node": 61,
+      "provider": 2,
+      "solar_power_w": 16.12724698550283,
+      "sunlight_phase_s": 4529.561307373289
+    },
+    {
+      "battery_capacity_wh": 94.30992536088618,
+      "compute_gflops": 68.93616339978273,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.48772117392142733,
+      "memory_capacity_bytes": 8589934592,
+      "node": 62,
+      "provider": 2,
+      "solar_power_w": 19.066557922109542,
+      "sunlight_phase_s": 595.8954526363301
+    },
+    {
+      "battery_capacity_wh": 116.9396001954772,
+      "compute_gflops": 69.5226484315929,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5499905444271367,
+      "memory_capacity_bytes": 8589934592,
+      "node": 63,
+      "provider": 2,
+      "solar_power_w": 14.992453723074048,
+      "sunlight_phase_s": 57.62246886681234
+    },
+    {
+      "battery_capacity_wh": 116.17177231599973,
+      "compute_gflops": 95.31218210346236,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.4602743977966916,
+      "memory_capacity_bytes": 8589934592,
+      "node": 64,
+      "provider": 2,
+      "solar_power_w": 19.54970463393024,
+      "sunlight_phase_s": 1156.4555823082158
+    },
+    {
+      "battery_capacity_wh": 81.55157482116006,
+      "compute_gflops": 68.08119634554899,
+      "compute_power_w": 160.0,
+      "initial_soc": 0.5312313904317768,
+      "memory_capacity_bytes": 8589934592,
+      "node": 65,
+      "provider": 2,
+      "solar_power_w": 17.949120103958723,
+      "sunlight_phase_s": 1301.0224983912562
+    }
+  ],
+  "placement": {
+    "L0E0": [
+      2,
+      24,
+      49
+    ],
+    "L0E1": [
+      8,
+      26,
+      64
+    ],
+    "L0E2": [
+      15,
+      27,
+      55
+    ],
+    "L0E3": [
+      17,
+      41,
+      47
+    ],
+    "L0E4": [
+      7,
+      30,
+      65
+    ],
+    "L0E5": [
+      11,
+      38,
+      50
+    ],
+    "L0E6": [
+      14,
+      33,
+      46
+    ],
+    "L0E7": [
+      12,
+      43,
+      57
+    ],
+    "L10E0": [
+      20,
+      23,
+      60
+    ],
+    "L10E1": [
+      21,
+      31,
+      56
+    ],
+    "L10E2": [
+      1,
+      34,
+      54
+    ],
+    "L10E3": [
+      16,
+      28,
+      59
+    ],
+    "L10E4": [
+      13,
+      29,
+      51
+    ],
+    "L10E5": [
+      4,
+      37,
+      61
+    ],
+    "L10E6": [
+      6,
+      42,
+      48
+    ],
+    "L10E7": [
+      10,
+      36,
+      63
+    ],
+    "L11E0": [
+      2,
+      24,
+      49
+    ],
+    "L11E1": [
+      8,
+      26,
+      64
+    ],
+    "L11E2": [
+      15,
+      27,
+      55
+    ],
+    "L11E3": [
+      17,
+      41,
+      47
+    ],
+    "L11E4": [
+      7,
+      30,
+      65
+    ],
+    "L11E5": [
+      11,
+      38,
+      50
+    ],
+    "L11E6": [
+      14,
+      33,
+      46
+    ],
+    "L11E7": [
+      12,
+      43,
+      57
+    ],
+    "L12E0": [
+      9,
+      25,
+      44
+    ],
+    "L12E1": [
+      0,
+      35,
+      62
+    ],
+    "L12E2": [
+      19,
+      22,
+      45
+    ],
+    "L12E3": [
+      3,
+      40,
+      52
+    ],
+    "L12E4": [
+      5,
+      32,
+      53
+    ],
+    "L12E5": [
+      18,
+      39,
+      58
+    ],
+    "L12E6": [
+      20,
+      23,
+      60
+    ],
+    "L12E7": [
+      21,
+      31,
+      56
+    ],
+    "L13E0": [
+      1,
+      34,
+      54
+    ],
+    "L13E1": [
+      16,
+      28,
+      59
+    ],
+    "L13E2": [
+      13,
+      29,
+      51
+    ],
+    "L13E3": [
+      4,
+      37,
+      61
+    ],
+    "L13E4": [
+      6,
+      42,
+      48
+    ],
+    "L13E5": [
+      10,
+      36,
+      63
+    ],
+    "L13E6": [
+      2,
+      24,
+      49
+    ],
+    "L13E7": [
+      8,
+      26,
+      64
+    ],
+    "L14E0": [
+      15,
+      27,
+      55
+    ],
+    "L14E1": [
+      17,
+      41,
+      47
+    ],
+    "L14E2": [
+      7,
+      30,
+      65
+    ],
+    "L14E3": [
+      11,
+      38,
+      50
+    ],
+    "L14E4": [
+      14,
+      33,
+      46
+    ],
+    "L14E5": [
+      12,
+      43,
+      57
+    ],
+    "L14E6": [
+      9,
+      25,
+      44
+    ],
+    "L14E7": [
+      0,
+      35,
+      62
+    ],
+    "L15E0": [
+      19,
+      22,
+      45
+    ],
+    "L15E1": [
+      3,
+      40,
+      52
+    ],
+    "L15E2": [
+      5,
+      32,
+      53
+    ],
+    "L15E3": [
+      18,
+      39,
+      58
+    ],
+    "L15E4": [
+      20,
+      23,
+      60
+    ],
+    "L15E5": [
+      21,
+      31,
+      56
+    ],
+    "L15E6": [
+      1,
+      34,
+      54
+    ],
+    "L15E7": [
+      16,
+      28,
+      59
+    ],
+    "L16E0": [
+      13,
+      29,
+      51
+    ],
+    "L16E1": [
+      4,
+      37,
+      61
+    ],
+    "L16E2": [
+      6,
+      42,
+      48
+    ],
+    "L16E3": [
+      10,
+      36,
+      63
+    ],
+    "L16E4": [
+      2,
+      24,
+      49
+    ],
+    "L16E5": [
+      8,
+      26,
+      64
+    ],
+    "L16E6": [
+      15,
+      27,
+      55
+    ],
+    "L16E7": [
+      17,
+      41,
+      47
+    ],
+    "L17E0": [
+      7,
+      30,
+      65
+    ],
+    "L17E1": [
+      11,
+      38,
+      50
+    ],
+    "L17E2": [
+      14,
+      33,
+      46
+    ],
+    "L17E3": [
+      12,
+      43,
+      57
+    ],
+    "L17E4": [
+      9,
+      25,
+      44
+    ],
+    "L17E5": [
+      0,
+      35,
+      62
+    ],
+    "L17E6": [
+      19,
+      22,
+      45
+    ],
+    "L17E7": [
+      3,
+      40,
+      52
+    ],
+    "L18E0": [
+      5,
+      32,
+      53
+    ],
+    "L18E1": [
+      18,
+      39,
+      58
+    ],
+    "L18E2": [
+      20,
+      23,
+      60
+    ],
+    "L18E3": [
+      21,
+      31,
+      56
+    ],
+    "L18E4": [
+      1,
+      34,
+      54
+    ],
+    "L18E5": [
+      16,
+      28,
+      59
+    ],
+    "L18E6": [
+      13,
+      29,
+      51
+    ],
+    "L18E7": [
+      4,
+      37,
+      61
+    ],
+    "L19E0": [
+      6,
+      42,
+      48
+    ],
+    "L19E1": [
+      10,
+      36,
+      63
+    ],
+    "L19E2": [
+      2,
+      24,
+      49
+    ],
+    "L19E3": [
+      8,
+      26,
+      64
+    ],
+    "L19E4": [
+      15,
+      27,
+      55
+    ],
+    "L19E5": [
+      17,
+      41,
+      47
+    ],
+    "L19E6": [
+      7,
+      30,
+      65
+    ],
+    "L19E7": [
+      11,
+      38,
+      50
+    ],
+    "L1E0": [
+      9,
+      25,
+      44
+    ],
+    "L1E1": [
+      0,
+      35,
+      62
+    ],
+    "L1E2": [
+      19,
+      22,
+      45
+    ],
+    "L1E3": [
+      3,
+      40,
+      52
+    ],
+    "L1E4": [
+      5,
+      32,
+      53
+    ],
+    "L1E5": [
+      18,
+      39,
+      58
+    ],
+    "L1E6": [
+      20,
+      23,
+      60
+    ],
+    "L1E7": [
+      21,
+      31,
+      56
+    ],
+    "L20E0": [
+      14,
+      33,
+      46
+    ],
+    "L20E1": [
+      12,
+      43,
+      57
+    ],
+    "L20E2": [
+      9,
+      25,
+      44
+    ],
+    "L20E3": [
+      0,
+      35,
+      62
+    ],
+    "L20E4": [
+      19,
+      22,
+      45
+    ],
+    "L20E5": [
+      3,
+      40,
+      52
+    ],
+    "L20E6": [
+      5,
+      32,
+      53
+    ],
+    "L20E7": [
+      18,
+      39,
+      58
+    ],
+    "L21E0": [
+      20,
+      23,
+      60
+    ],
+    "L21E1": [
+      21,
+      31,
+      56
+    ],
+    "L21E2": [
+      1,
+      34,
+      54
+    ],
+    "L21E3": [
+      16,
+      28,
+      59
+    ],
+    "L21E4": [
+      13,
+      29,
+      51
+    ],
+    "L21E5": [
+      4,
+      37,
+      61
+    ],
+    "L21E6": [
+      6,
+      42,
+      48
+    ],
+    "L21E7": [
+      10,
+      36,
+      63
+    ],
+    "L22E0": [
+      2,
+      24,
+      49
+    ],
+    "L22E1": [
+      8,
+      26,
+      64
+    ],
+    "L22E2": [
+      15,
+      27,
+      55
+    ],
+    "L22E3": [
+      17,
+      41,
+      47
+    ],
+    "L22E4": [
+      7,
+      30,
+      65
+    ],
+    "L22E5": [
+      11,
+      38,
+      50
+    ],
+    "L22E6": [
+      14,
+      33,
+      46
+    ],
+    "L22E7": [
+      12,
+      43,
+      57
+    ],
+    "L23E0": [
+      9,
+      25,
+      44
+    ],
+    "L23E1": [
+      0,
+      35,
+      62
+    ],
+    "L23E2": [
+      19,
+      22,
+      45
+    ],
+    "L23E3": [
+      3,
+      40,
+      52
+    ],
+    "L23E4": [
+      5,
+      32,
+      53
+    ],
+    "L23E5": [
+      18,
+      39,
+      58
+    ],
+    "L23E6": [
+      20,
+      23,
+      60
+    ],
+    "L23E7": [
+      21,
+      31,
+      56
+    ],
+    "L24E0": [
+      1,
+      34,
+      54
+    ],
+    "L24E1": [
+      16,
+      28,
+      59
+    ],
+    "L24E2": [
+      13,
+      29,
+      51
+    ],
+    "L24E3": [
+      4,
+      37,
+      61
+    ],
+    "L24E4": [
+      6,
+      42,
+      48
+    ],
+    "L24E5": [
+      10,
+      36,
+      63
+    ],
+    "L24E6": [
+      2,
+      24,
+      49
+    ],
+    "L24E7": [
+      8,
+      26,
+      64
+    ],
+    "L25E0": [
+      15,
+      27,
+      55
+    ],
+    "L25E1": [
+      17,
+      41,
+      47
+    ],
+    "L25E2": [
+      7,
+      30,
+      65
+    ],
+    "L25E3": [
+      11,
+      38,
+      50
+    ],
+    "L25E4": [
+      14,
+      33,
+      46
+    ],
+    "L25E5": [
+      12,
+      43,
+      57
+    ],
+    "L25E6": [
+      9,
+      25,
+      44
+    ],
+    "L25E7": [
+      0,
+      35,
+      62
+    ],
+    "L26E0": [
+      19,
+      22,
+      45
+    ],
+    "L26E1": [
+      3,
+      40,
+      52
+    ],
+    "L26E2": [
+      5,
+      32,
+      53
+    ],
+    "L26E3": [
+      18,
+      39,
+      58
+    ],
+    "L26E4": [
+      20,
+      23,
+      60
+    ],
+    "L26E5": [
+      21,
+      31,
+      56
+    ],
+    "L26E6": [
+      1,
+      34,
+      54
+    ],
+    "L26E7": [
+      16,
+      28,
+      59
+    ],
+    "L27E0": [
+      13,
+      29,
+      51
+    ],
+    "L27E1": [
+      4,
+      37,
+      61
+    ],
+    "L27E2": [
+      6,
+      42,
+      48
+    ],
+    "L27E3": [
+      10,
+      36,
+      63
+    ],
+    "L27E4": [
+      2,
+      24,
+      49
+    ],
+    "L27E5": [
+      8,
+      26,
+      64
+    ],
+    "L27E6": [
+      15,
+      27,
+      55
+    ],
+    "L27E7": [
+      17,
+      41,
+      47
+    ],
+    "L28E0": [
+      7,
+      30,
+      65
+    ],
+    "L28E1": [
+      11,
+      38,
+      50
+    ],
+    "L28E2": [
+      14,
+      33,
+      46
+    ],
+    "L28E3": [
+      12,
+      43,
+      57
+    ],
+    "L28E4": [
+      9,
+      25,
+      44
+    ],
+    "L28E5": [
+      0,
+      35,
+      62
+    ],
+    "L28E6": [
+      19,
+      22,
+      45
+    ],
+    "L28E7": [
+      3,
+      40,
+      52
+    ],
+    "L29E0": [
+      5,
+      32,
+      53
+    ],
+    "L29E1": [
+      18,
+      39,
+      58
+    ],
+    "L29E2": [
+      20,
+      23,
+      60
+    ],
+    "L29E3": [
+      21,
+      31,
+      56
+    ],
+    "L29E4": [
+      1,
+      34,
+      54
+    ],
+    "L29E5": [
+      16,
+      28,
+      59
+    ],
+    "L29E6": [
+      13,
+      29,
+      51
+    ],
+    "L29E7": [
+      4,
+      37,
+      61
+    ],
+    "L2E0": [
+      1,
+      34,
+      54
+    ],
+    "L2E1": [
+      16,
+      28,
+      59
+    ],
+    "L2E2": [
+      13,
+      29,
+      51
+    ],
+    "L2E3": [
+      4,
+      37,
+      61
+    ],
+    "L2E4": [
+      6,
+      42,
+      48
+    ],
+    "L2E5": [
+      10,
+      36,
+      63
+    ],
+    "L2E6": [
+      2,
+      24,
+      49
+    ],
+    "L2E7": [
+      8,
+      26,
+      64
+    ],
+    "L30E0": [
+      6,
+      42,
+      48
+    ],
+    "L30E1": [
+      10,
+      36,
+      63
+    ],
+    "L30E2": [
+      2,
+      24,
+      49
+    ],
+    "L30E3": [
+      8,
+      26,
+      64
+    ],
+    "L30E4": [
+      15,
+      27,
+      55
+    ],
+    "L30E5": [
+      17,
+      41,
+      47
+    ],
+    "L30E6": [
+      7,
+      30,
+      65
+    ],
+    "L30E7": [
+      11,
+      38,
+      50
+    ],
+    "L31E0": [
+      14,
+      33,
+      46
+    ],
+    "L31E1": [
+      12,
+      43,
+      57
+    ],
+    "L31E2": [
+      9,
+      25,
+      44
+    ],
+    "L31E3": [
+      0,
+      35,
+      62
+    ],
+    "L31E4": [
+      19,
+      22,
+      45
+    ],
+    "L31E5": [
+      3,
+      40,
+      52
+    ],
+    "L31E6": [
+      5,
+      32,
+      53
+    ],
+    "L31E7": [
+      18,
+      39,
+      58
+    ],
+    "L3E0": [
+      15,
+      27,
+      55
+    ],
+    "L3E1": [
+      17,
+      41,
+      47
+    ],
+    "L3E2": [
+      7,
+      30,
+      65
+    ],
+    "L3E3": [
+      11,
+      38,
+      50
+    ],
+    "L3E4": [
+      14,
+      33,
+      46
+    ],
+    "L3E5": [
+      12,
+      43,
+      57
+    ],
+    "L3E6": [
+      9,
+      25,
+      44
+    ],
+    "L3E7": [
+      0,
+      35,
+      62
+    ],
+    "L4E0": [
+      19,
+      22,
+      45
+    ],
+    "L4E1": [
+      3,
+      40,
+      52
+    ],
+    "L4E2": [
+      5,
+      32,
+      53
+    ],
+    "L4E3": [
+      18,
+      39,
+      58
+    ],
+    "L4E4": [
+      20,
+      23,
+      60
+    ],
+    "L4E5": [
+      21,
+      31,
+      56
+    ],
+    "L4E6": [
+      1,
+      34,
+      54
+    ],
+    "L4E7": [
+      16,
+      28,
+      59
+    ],
+    "L5E0": [
+      13,
+      29,
+      51
+    ],
+    "L5E1": [
+      4,
+      37,
+      61
+    ],
+    "L5E2": [
+      6,
+      42,
+      48
+    ],
+    "L5E3": [
+      10,
+      36,
+      63
+    ],
+    "L5E4": [
+      2,
+      24,
+      49
+    ],
+    "L5E5": [
+      8,
+      26,
+      64
+    ],
+    "L5E6": [
+      15,
+      27,
+      55
+    ],
+    "L5E7": [
+      17,
+      41,
+      47
+    ],
+    "L6E0": [
+      7,
+      30,
+      65
+    ],
+    "L6E1": [
+      11,
+      38,
+      50
+    ],
+    "L6E2": [
+      14,
+      33,
+      46
+    ],
+    "L6E3": [
+      12,
+      43,
+      57
+    ],
+    "L6E4": [
+      9,
+      25,
+      44
+    ],
+    "L6E5": [
+      0,
+      35,
+      62
+    ],
+    "L6E6": [
+      19,
+      22,
+      45
+    ],
+    "L6E7": [
+      3,
+      40,
+      52
+    ],
+    "L7E0": [
+      5,
+      32,
+      53
+    ],
+    "L7E1": [
+      18,
+      39,
+      58
+    ],
+    "L7E2": [
+      20,
+      23,
+      60
+    ],
+    "L7E3": [
+      21,
+      31,
+      56
+    ],
+    "L7E4": [
+      1,
+      34,
+      54
+    ],
+    "L7E5": [
+      16,
+      28,
+      59
+    ],
+    "L7E6": [
+      13,
+      29,
+      51
+    ],
+    "L7E7": [
+      4,
+      37,
+      61
+    ],
+    "L8E0": [
+      6,
+      42,
+      48
+    ],
+    "L8E1": [
+      10,
+      36,
+      63
+    ],
+    "L8E2": [
+      2,
+      24,
+      49
+    ],
+    "L8E3": [
+      8,
+      26,
+      64
+    ],
+    "L8E4": [
+      15,
+      27,
+      55
+    ],
+    "L8E5": [
+      17,
+      41,
+      47
+    ],
+    "L8E6": [
+      7,
+      30,
+      65
+    ],
+    "L8E7": [
+      11,
+      38,
+      50
+    ],
+    "L9E0": [
+      14,
+      33,
+      46
+    ],
+    "L9E1": [
+      12,
+      43,
+      57
+    ],
+    "L9E2": [
+      9,
+      25,
+      44
+    ],
+    "L9E3": [
+      0,
+      35,
+      62
+    ],
+    "L9E4": [
+      19,
+      22,
+      45
+    ],
+    "L9E5": [
+      3,
+      40,
+      52
+    ],
+    "L9E6": [
+      5,
+      32,
+      53
+    ],
+    "L9E7": [
+      18,
+      39,
+      58
+    ]
+  }
+}

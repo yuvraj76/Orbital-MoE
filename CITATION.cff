@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and record the exact software commit or release used for your experiments."
+type: software
+title: "Orbital MoE"
+authors:
+  - family-names: Sahni
+    given-names: Yuvraj
+  - family-names: Cao
+    given-names: Jiannong
+  - family-names: Yang
+    given-names: Lei
+abstract: "Trace-driven simulator and reproducibility materials for Multi-Provider Orbital Mixture-of-Experts Inference: Architecture, Challenges, and Opportunities."
+keywords:
+  - satellite networks
+  - mixture of experts
+  - distributed inference
+  - discrete-event simulation

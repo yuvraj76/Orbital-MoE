@@ -1,0 +1,3 @@
+# Preserve the exact bytes of all manifest-bound files on add and checkout.
+* -text
+*.gz binary

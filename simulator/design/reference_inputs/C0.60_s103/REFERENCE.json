@@ -1,0 +1,46 @@
+{
+  "artifact_hashes": {
+    "arrivals.csv.gz": "97688cb51321cd0957414dd4ae5e2649c0f29735392d870bba9ab436bf4c7ec5",
+    "config.json": "2d51cdfcce02c9de81152db309fa3a27aa1313a48550a4878c72d121de49167d",
+    "metadata.json": "0c1a667bcd1a56064d5de2afe3b0cf33c8a52716c88fffb57b5bcf3a11221e71",
+    "resource_tables.json": "67c480c131b00ec79ba438aa02d7934f2748dccf8681df2e902668897f218e30",
+    "static_memory.json": "6999f9e26df5ea29081391c25451eade28aedb2152d07f2f14792503eb4b7c62",
+    "trace_audit.json": "99b79c0afaa1e7ba4ed304faed2ec57bbc4cd11c6adf192c0bdb0fabf32ba74c"
+  },
+  "case": "C0.60",
+  "expected_input_binding": {
+    "matched_input_sha256": "cb8b50ac15c4b5436b48d5b2e0276bf6f54d3fa705088e8aa9b999fe567d65a7",
+    "matched_inputs": {
+      "arrival_stream_digest": "0c70a572c0950b2929988926be6ee4000a678022f7e1f05fea3a3f63deadd152",
+      "battery_resource_hash": "a653c097dcdaf5b2bb6a350a0492841ccb5eaf9c6ba1f7ba3550ce2e5fb64e4d",
+      "compute_resource_hash": "84d0f35a70335f139c46407ce40f6e671fc0d26fd7c9d091e67315113d37e469",
+      "controller_hash": "cbb6bdb0e75324f3614641d428804028b5eb6389befa08018351c3c3c2a58223",
+      "link_resource_hash": "15a2fc76a5aa79b15f2e39785e97ceb794634f1571af39bc459a5e1ef6d8576c",
+      "max_requests": null,
+      "physical_config_sha256": "291a52097573a26f5a9234c8ed13de297d86e6d5afee11a41b81954f96b8d155",
+      "physical_resource_hash": "71007a9a1f7aa4d8191f410c0329eab19159d55538b49836599db3502a0fc618",
+      "placement_hash": "ccfb9451d61001db396752488cd14008bf35b4999fcd59571b0dd7057f205312",
+      "provider_membership_hash": "19ccb112f7cac9f3b0904a56211ed879bc19044db5a480ffadb925c2a5bdb751",
+      "rate_rpm": 1.0,
+      "request_count": 310,
+      "seed": 103,
+      "trace_sha256": "ce1909e812873ac3f0de87dae1c0bbf196add945b8fa298696123aa0a4c41513"
+    }
+  },
+  "expected_request_identity_sha256": "2b3724107444f3aee053f727da7e9121dc1e0d3a9c75d59c89f4429916f79a74",
+  "input_id": "C0.60_s103",
+  "rate_rpm": 1.0,
+  "request_identity_fields": [
+    "request_id",
+    "arrival_s",
+    "deadline_s",
+    "source_node",
+    "home_provider",
+    "template_id",
+    "trace_id",
+    "stages_total",
+    "kv_bytes"
+  ],
+  "request_identity_rule": "sha256 of JSON sorted keys and compact separators, list sorted integer request_id; all9 listed immutable fields kept as archived CSV strings",
+  "seed": 103
+}

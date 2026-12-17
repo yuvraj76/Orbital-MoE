@@ -1,0 +1,125 @@
+{
+  "battery": {
+    "background_power_w": 8.0,
+    "capacity_wh": [
+      80.0,
+      120.0
+    ],
+    "crossing_time_tolerance_s": 1e-05,
+    "eclipse_fraction": 0.36,
+    "initial_soc": [
+      0.35,
+      0.55
+    ],
+    "operation_admission_guard_wh": 0.0001,
+    "orbit_period_s": 6030.0,
+    "recheck_s": 1.0,
+    "reserve_fraction": 0.2,
+    "runtime_energy_tolerance_wh": 2e-06,
+    "rx_power_w": 6.0,
+    "solar_power_w": [
+      10.0,
+      20.0
+    ],
+    "tx_power_w": 10.0
+  },
+  "compute": {
+    "active_power_w": 160.0,
+    "heterogeneity": {
+      "enabled": true,
+      "high_multiplier": 1.2,
+      "low_multiplier": 0.8
+    },
+    "nominal_gflops": 80.0
+  },
+  "experiment": {
+    "arrival_horizon_s": 18090.0,
+    "common_random_namespace": "iridium_66_physical_v1",
+    "deadline_s": 250.0,
+    "max_rate_rpm": 12.0,
+    "policies": [
+      "federated_quota_protected_fifo"
+    ],
+    "rates_rpm": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      10.0,
+      12.0
+    ],
+    "seeds": [
+      101,
+      102,
+      103
+    ]
+  },
+  "memory": {
+    "capacity_bytes": 8589934592,
+    "kv_bytes_per_context_token": 131072
+  },
+  "model": {
+    "common_weight_bytes": 3211272192,
+    "expert_weight_bytes": 176160768,
+    "expert_weight_storage_bits": 4,
+    "experts_per_layer": 8,
+    "layers": 32,
+    "top_k": 2
+  },
+  "name": "ieee-network-p3-bandwidth-2x-hotspot60",
+  "profile": "iridium_66_provider_sweep",
+  "providers": {
+    "control_delay_s": 0.0,
+    "control_energy_j": 0.0,
+    "controller_selection": "unweighted_hop_medoid",
+    "cooperation_scope": "physical_boundary_peers",
+    "count": 3,
+    "remote_information": "compact_service_quote"
+  },
+  "revision": {
+    "information": {
+      "cache_refresh_s": 0.0,
+      "control_message_bytes": 128,
+      "control_round_trip_s": 0.0,
+      "quote_ttl_s": 5.0
+    },
+    "quota": {
+      "burst_window_s": 2.0,
+      "foreign_compute_fraction": 0.01,
+      "foreign_energy_guard_fraction": 0.05,
+      "local_backlog_limit_s": 0.5
+    }
+  },
+  "scenario": {
+    "bandwidth_multiplier": 2.0,
+    "provider_demand": {
+      "hotspot_provider": 0,
+      "hotspot_share": 0.6
+    }
+  },
+  "topology": {
+    "inter_plane_bandwidth_mbps": [
+      400.0,
+      600.0
+    ],
+    "intra_plane_bandwidth_mbps": [
+      800.0,
+      1200.0
+    ],
+    "mode": "ring_planes",
+    "num_planes": 6,
+    "propagation_s": 0.003,
+    "provider_by_plane": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "satellites_per_plane": 11
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "cases": [
+    "B45",
+    "B60",
+    "B75"
+  ],
+  "catalog_sha256": "7bbec2f35fbc49fcf21c1ab9f758e45dff0ec61958447e213cb24776ec6bd45b",
+  "files": {
+    "link_resources.csv.gz": {
+      "bytes": 1121693,
+      "rows": 16632,
+      "sha256": "073242c3fffe1cacd9d20c419901e4cdd646a90c3bd3aa139de82bad7a41a2e8",
+      "source_member": "analysis/link_resources.csv.gz",
+      "source_member_sha256": "073242c3fffe1cacd9d20c419901e4cdd646a90c3bd3aa139de82bad7a41a2e8",
+      "transformations": []
+    },
+    "node_resources.csv.gz": {
+      "bytes": 1051635,
+      "rows": 8316,
+      "sha256": "a726b8fbdbb5a5681d89acba8876885cdd3ea9c5b0429f6bd64c67ce7b42e959",
+      "source_member": "analysis/node_resources.csv.gz",
+      "source_member_sha256": "a726b8fbdbb5a5681d89acba8876885cdd3ea9c5b0429f6bd64c67ce7b42e959",
+      "transformations": []
+    },
+    "request_records.csv.gz": {
+      "bytes": 3077388,
+      "rows": 74286,
+      "sha256": "70f13adf321fd40f4eae444612c4c2b84e75882aecef8a24d975fc72c0392b72",
+      "source_member": "analysis/request_records.csv.gz",
+      "source_member_sha256": "70f13adf321fd40f4eae444612c4c2b84e75882aecef8a24d975fc72c0392b72",
+      "transformations": []
+    }
+  },
+  "record_level_cells": 126,
+  "reference_catalog_sha256": "012168214a1c7441c834353e0ca073f1228de16b067263383ce73a0a9aea6735",
+  "schema": "orbital_moe_figure2_records_v1",
+  "seeds": [
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "source_extraction_sha256": "916511335fd9c4d111d917d9eaba828bd7a6b77faca614c963423c32c14253ff",
+  "source_plan_sha256": "112fede5daa575e4d744cfffe363f85fc4e72d730ce6daca83af6f22e383091a",
+  "source_sha256": "4ddaed20e4427c789df87ba35fecd254a827b2f12d7e5dcad8abecce83c8fb3e"
+}
