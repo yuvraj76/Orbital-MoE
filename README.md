@@ -11,6 +11,25 @@ When demand concentrates at one satellite provider, its neighbors can help execu
 
 At 90% of requests originating at P0, Protected MPO gains **14.7 percentage points** over Local-only while completing every P1 and P2 request in the ten seeds. MPO-NoProtection gains **42.8 points**, with 86.2% and 84.6% completion at P1 and P2. The figures show pointwise 95% confidence intervals. [Numerical data and definitions](paper/expected/README.md)
 
+## Release and licensing
+
+Version **1.0.0** identifies the public reproducibility release prepared for
+the revised IEEE Network manuscript. See [release notes](RELEASE_NOTES.md)
+and [citation information](CITATION.cff). The simulator and original
+software documentation are distributed under the [MIT License](LICENSE);
+the trace bank, research records, numerical results, and figures are
+separate research artifacts. See [licensing scope](LICENSE_SCOPE.md)
+and [data sources and reuse](DATA_SOURCES.md) for the applicable distinctions.
+
+Use the official release tag `v1.0.0` or record the exact checkout commit
+when reporting reproduced results.
+
+To check the full distribution on Linux before running experiments:
+
+~~~bash
+python3 -B verify_package.py --strict
+~~~
+
 ## Linux quick start
 
 Use an unpacked release or a clean clone on Linux. Run the commands from the directory containing this README. The numerical workflow and simulator use the Python standard library. They run offline on a CPU with the bundled traces.

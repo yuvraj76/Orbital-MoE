@@ -13,20 +13,32 @@
       "sha256": "965750c71dec9f00065e17ca36ea5f930ad05ccd2e5ab408173a54e6efb87a44"
     },
     "CITATION.cff": {
-      "bytes": 604,
-      "sha256": "e70f760a4a3e63fa21ad016c7121cb954bab9a331f559b4a212b809dc6806238"
+      "bytes": 813,
+      "sha256": "a6eef92f7d6246902f2b28570eb0f625a468704585c2f560d4e1ed7f6f590337"
     },
     "DATA_SOURCES.md": {
-      "bytes": 5197,
-      "sha256": "8813999cf1b85114edaac329e882fe6f27a90d318e8787ce85978401ef7f711b"
+      "bytes": 6465,
+      "sha256": "3549737edcef843cbe0a74f1dfdd1947c2d4805ce07089f0920913adf550d814"
+    },
+    "LICENSE": {
+      "bytes": 1081,
+      "sha256": "2304cd6523b0b7d70572fe1cd4b25d5f277fbd1b767e5132fb92cb7fb8f5943a"
+    },
+    "LICENSE_SCOPE.md": {
+      "bytes": 2206,
+      "sha256": "a2f5bc8e2dc9c007424ab3634e1d1d9cb7dcc53d9c9349660492e3d68a7403c1"
     },
     "METHODS.md": {
       "bytes": 10016,
       "sha256": "5ded5424c8cf56f10189d71316a51f8cc0474140fedd32d4d3870ccb94abba09"
     },
     "README.md": {
-      "bytes": 6059,
-      "sha256": "a1c25181b49d5232c959e8c6918f6d1ca27e635e010f3c1d567b06b3d21ef3a8"
+      "bytes": 6827,
+      "sha256": "7d6fe3c39a848793d7f24ea0e776a27e8b4a296ab9c8999ca0f2d8b37d3ff145"
+    },
+    "RELEASE_NOTES.md": {
+      "bytes": 2052,
+      "sha256": "14ded7bc3dd70b810b1fabb296e1b35d6d0d730b4c1be0f0f99d488548912317"
     },
     "docs/CONFIGURATION.md": {
       "bytes": 9989,

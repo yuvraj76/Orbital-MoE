@@ -1,7 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying paper and record the exact software commit or release used for your experiments."
+message: "Please cite the accompanying paper and record the exact software commit or release used for your experiments. The MIT license applies to original software and associated documentation; see LICENSE_SCOPE.md for research artifacts."
 type: software
 title: "Orbital MoE"
+version: "1.0.0"
+repository-code: "https://github.com/yuvraj76/Orbital-MoE"
+license: MIT
 authors:
   - family-names: Sahni
     given-names: Yuvraj
