@@ -11,6 +11,20 @@ When demand concentrates at one satellite provider, its neighbors can help execu
 
 At 90% of requests originating at P0, Protected MPO gains **14.7 percentage points** over Local-only while completing every P1 and P2 request in the ten seeds. MPO-NoProtection gains **42.8 points**, with 86.2% and 84.6% completion at P1 and P2. The figures show pointwise 95% confidence intervals. [Numerical data and definitions](paper/expected/README.md)
 
+## Reproduce the six-condition Table III
+
+The [v1.0.0 release](https://github.com/yuvraj76/Orbital-MoE/releases/tag/v1.0.0) contains all the numerical results used in the revised manuscript. Its original LaTeX export shows five conditions and four service costs. The [additional table script](paper/rebuild_table_iii.py) on this branch includes the light-load results at 0.5 requests/min and the estimated control traffic. The simulator, configurations, traces and recorded runs are unchanged.
+
+Run the [Linux quick start](#linux-quick-start) below. From the repository root, use the same results directory and a new output directory.
+
+~~~bash
+python3 -B paper/rebuild_table_iii.py ../orbital-numbers ../orbital-table-iii
+~~~
+
+The script checks all 102 reported values and writes `table_iii_6_conditions.csv` and `table_iii_6_conditions.tex` in the new directory. The LaTeX table uses `booktabs`. The [paper guide](paper/README.md#six-condition-table-iii) explains the calculations.
+
+**Using the original tag?** Keep that checkout intact. Download [the standalone script](paper/rebuild_table_iii.py) from this branch and save it **outside** your checkout. Run it with Python 3.12, the path to your existing reproduction output and a new destination. There is no need to rerun simulations.
+
 ## Release and licensing
 
 Version **1.0.0** identifies the public reproducibility release prepared for
@@ -42,7 +56,7 @@ Use CPython 3.12 as the reference environment. Allow a few minutes for the first
 
 | Directory | What to look for |
 | --- | --- |
-| `paper/` | Table III in CSV and LaTeX, figure coordinates, per-seed data, and hotspot metrics |
+| `paper/` | Five-condition Table III export, figure coordinates, per-seed data, and hotspot metrics |
 | `study/` | Recomputed study cells, 580 matched observations, 232 summaries, and 160 paired contrasts |
 | `replay/` | One fresh, isolated request under each of the six policies, compared with the same requests in the recorded runs |
 
